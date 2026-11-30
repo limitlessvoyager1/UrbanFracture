@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "entry": "dist/downtown360.html",
+  "excluded": [
+    "style310.js",
+    "airport-view309.js",
+    "airport-weather312.js",
+    "airport-view312.js",
+    "reina312-data.js",
+    "reina-view312.js",
+    "reina-dive313-data.js",
+    "reina-view313.js",
+    "unique311-data.js",
+    "unique-view311.js"
+  ],
+  "source": "Review entry exclusions from tools/orion384/build.py",
+  "builderSHA256": "ff4509a61c50c4e4a429b00af8d04df49a3947e8102e232129dff3e00fb6b4e2",
+  "approved": false
+}

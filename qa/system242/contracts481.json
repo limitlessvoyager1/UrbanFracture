@@ -1,0 +1,465 @@
+{
+  "schema": 1,
+  "id": "qa481",
+  "runtimeBaseline": "77d10010412f438d15c6d3c461c32332e2be1a63",
+  "priorRuntime": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+  "scope": "QA-only remediation following separately authorized Flint480 visual commit; frozen originals/failures retained; historical replay never substitutes for current execution.",
+  "contracts": [
+    {
+      "id": "worker-regular233",
+      "original": "tests/workers233-regular.cjs",
+      "originalSha256": "18be7570bb20a6b94cd322b31fa0dc8feea78227c3c3b145c9c3a06026f6d7b0",
+      "command": [
+        "node",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-regular.cjs"
+      ],
+      "current": "tools/qa481/worker-suite.cjs",
+      "replayCommit": null,
+      "currentChecks": [],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts",
+        "repair479-grips",
+        "repair480-grip"
+      ],
+      "reason": "Use current production adapter instead of importing unrelated obsolete Orion205 test; retain worker assertions. Current integration assumptions are explicitly documented in the integration contract.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/worker-regular233.log",
+        "sha256": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4"
+      },
+      "currentSha256": "eaa0fd869d2ac539e31dbd96bddf8b709eff217a7418798bf4ec7cb73c6a6ea5"
+    },
+    {
+      "id": "worker-heavy233",
+      "original": "tests/workers233-heavy.cjs",
+      "originalSha256": "297e32df0bdd43d916d53d17212b68131ccf86d6963407010ff21d81242b9b0a",
+      "command": [
+        "node",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-heavy.cjs"
+      ],
+      "current": "tools/qa481/worker-suite.cjs",
+      "replayCommit": null,
+      "currentChecks": [],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts",
+        "repair479-grips",
+        "repair480-grip"
+      ],
+      "reason": "Use current production adapter instead of importing unrelated obsolete Orion205 test; retain worker assertions. Current integration assumptions are explicitly documented in the integration contract.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/worker-heavy233.log",
+        "sha256": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4"
+      },
+      "currentSha256": "eaa0fd869d2ac539e31dbd96bddf8b709eff217a7418798bf4ec7cb73c6a6ea5"
+    },
+    {
+      "id": "worker-grabs233",
+      "original": "tests/workers233-grabs.cjs",
+      "originalSha256": "b4b16e7fa92e6afb4ce745cbb24848763e88840f7623f5c0ffaa35ae1fa492fa",
+      "command": [
+        "node",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-grabs.cjs"
+      ],
+      "current": "tools/qa481/worker-suite.cjs",
+      "replayCommit": null,
+      "currentChecks": [],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts",
+        "repair479-grips",
+        "repair480-grip"
+      ],
+      "reason": "Use current production adapter instead of importing unrelated obsolete Orion205 test; retain worker assertions. Current integration assumptions are explicitly documented in the integration contract.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/worker-grabs233.log",
+        "sha256": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4"
+      },
+      "currentSha256": "eaa0fd869d2ac539e31dbd96bddf8b709eff217a7418798bf4ec7cb73c6a6ea5"
+    },
+    {
+      "id": "worker-integration233",
+      "original": "tests/workers233-integration.cjs",
+      "originalSha256": "7031c12a7c2995bff4d37210623dba8397c9249dd1009c7d87a86f6dc899ea0c",
+      "command": [
+        "node",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-integration.cjs"
+      ],
+      "current": "tools/qa481/worker-suite.cjs",
+      "replayCommit": null,
+      "currentChecks": [],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts",
+        "repair479-grips",
+        "repair480-grip"
+      ],
+      "reason": "Current native fixture retains all worker combat/crew/progression assertions. Update superseded233Baylor-unimplemented and pending-Spectre metadata assumptions to the explicit237scripted-boss and316canonical Talon-alias contracts, with admission/accidental-roster and duplicate-alias negative checks.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/worker-integration233.log",
+        "sha256": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4"
+      },
+      "currentSha256": "eaa0fd869d2ac539e31dbd96bddf8b709eff217a7418798bf4ec7cb73c6a6ea5",
+      "updatedAssumption": {
+        "original": "assert.equal(g.spawnFinancialEnemy('torranceBaylor',480,450),null);",
+        "basis": [
+          "dist/baylor237.js: implemented:true, boss:true, directorEligible:false, scriptedOnly:true, cost99",
+          "dist/encounter222.js: eligible() rejects boss/scripted/director-ineligible independently of roster inclusion",
+          "AGENTS.md Build237 explicitly supersedes unimplemented Baylor; no adaptive Baylor.",
+          "AGENTS.md Build316 and dist/pcbi316.js canonicalize Spectre aliases to160HP HEAVY_BOSS Talon, nonenumerable aliases, gated ordinary factory."
+        ],
+        "scope": "Current QA admission contract only, not a change to the generic factory or game",
+        "originalSpectre": [
+          "maxHP100",
+          "displayName Spectre",
+          "grabClass REGULAR"
+        ]
+      },
+      "intermediateFailure": {
+        "testedCommit": "57af965039e1c0bec03a3e507b80e2c342796714",
+        "runId": "20261121T234854315Z-ed9363e6",
+        "status": "failed",
+        "log": "qa/system242/frozen481/worker-integration-current-spawn.log",
+        "sha256": "894b4b3f89150762621555de2551d858c1abe4cb331e7b2011dd01f9610b8cc4"
+      },
+      "aliasExplorationFailure": {
+        "kind": "standalone uncommitted QA-adapter exploration; original frozen assertion exposed after Baylor clarification",
+        "runtimeBaseline": "77d10010412f438d15c6d3c461c32332e2be1a63",
+        "status": "failed",
+        "log": "qa/system242/frozen481/worker-integration-current-alias.log",
+        "sha256": "d1c18fbe5c0ffe3800d81504780e30294c78b931b3341cad9a888d13c5d0786b"
+      }
+    },
+    {
+      "id": "worker-reaction246",
+      "original": "tests/worker-reaction246.py",
+      "originalSha256": "227eb8b28d9d6ab6e60821ef9ad6081c86864d7e2fd1b6ab2c8e8f56af51a872",
+      "command": [
+        "python",
+        "tools/qa481/worker-reaction.py"
+      ],
+      "current": "tools/qa481/worker-reaction.py",
+      "replayCommit": null,
+      "currentChecks": [],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts",
+        "repair479-grips",
+        "repair480-grip"
+      ],
+      "reason": "Portable historical Git paths and explicit complete478/479 worker-art contract; retain historical negative controls.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/worker-reaction246.log",
+        "sha256": "08dc1479366b62ea560e7741d8a30a3d65affbbf1dfefa49b566fe34d34aa7d1"
+      },
+      "currentSha256": "b2a6042e4baf20ff81b3cbab79d373d7da14a0f14b7a696c8c69e76144cc259a"
+    },
+    {
+      "id": "qa460-door",
+      "original": "tests/qa460-door.cjs",
+      "originalSha256": "20dad165f2d43a93f03d077339bc537ce0ab700680fbae0d76ab291ac0a6f99f",
+      "command": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "qa460-door"
+      ],
+      "current": "tools/qa481/bridge.cjs",
+      "replayCommit": "919b558a752f8469b58aba1e73779d4d987e2053",
+      "currentChecks": [
+        [
+          "node",
+          "tools/qa481/portals.cjs"
+        ]
+      ],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts",
+        "qa481-portals"
+      ],
+      "reason": "Original one-change snapshot is superseded by explicit subsequent user-authorized visual repairs; replay original only at its authored source and require exact pinned current runtime plus current invariants.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/qa460-door.log",
+        "sha256": "b598cd51bf4474adbb658084b78dfa437ce9eda5bcf53c3a7d167776684f0681"
+      },
+      "currentSha256": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db"
+    },
+    {
+      "id": "repair461-gates",
+      "original": "tests/repair461-gates.cjs",
+      "originalSha256": "51030aa76768545debc420bdd23fc3c4e6c4e30e95c51e8f6a43114f5a7f62d9",
+      "command": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair461-gates"
+      ],
+      "current": "tools/qa481/bridge.cjs",
+      "replayCommit": "6b754a6fccb9688eb3ee5dba1ee1bdc99de36d76",
+      "currentChecks": [
+        [
+          "node",
+          "tools/qa481/portals.cjs"
+        ]
+      ],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts",
+        "qa481-portals"
+      ],
+      "reason": "Original one-change snapshot is superseded by explicit subsequent user-authorized visual repairs; replay original only at its authored source and require exact pinned current runtime plus current invariants.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/repair461-gates.log",
+        "sha256": "9c6ca7584ea08ddb5d5015b1548d6b8623ccb1c46a35a4e0fed72841ea174bb7"
+      },
+      "currentSha256": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db"
+    },
+    {
+      "id": "audit472-preservation",
+      "original": "tests/audit472-preservation.cjs",
+      "originalSha256": "bd1335c5be6f187038d3b81f53c6fc8762372b443881d25954963b2742d0871a",
+      "command": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "audit472-preservation"
+      ],
+      "current": "tools/qa481/bridge.cjs",
+      "replayCommit": "3d363aa594c0dcfd4e7c58a39fd9fd2401a983cb",
+      "currentChecks": [],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts"
+      ],
+      "reason": "Original one-change snapshot is superseded by explicit subsequent user-authorized visual repairs; replay original only at its authored source and require exact pinned current runtime plus current invariants.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/audit472-preservation.log",
+        "sha256": "c311f79c7c494feeb0f69ba0191c23f5ec1fbd964d1445c491e7d212fe3cdc0f"
+      },
+      "currentSha256": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db"
+    },
+    {
+      "id": "repair476-preservation",
+      "original": "tests/repair476-preservation.cjs",
+      "originalSha256": "2e34e2372ac000bd7d4a22700397891ed2ca5247a197f467212b1cb4391c115d",
+      "command": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair476-preservation"
+      ],
+      "current": "tools/qa481/bridge.cjs",
+      "replayCommit": "d5a82a716c0e9299c00c3b447fece77224be4a85",
+      "currentChecks": [
+        [
+          "node",
+          "tests/repair476-sky.cjs"
+        ]
+      ],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts"
+      ],
+      "reason": "Original one-change snapshot is superseded by explicit subsequent user-authorized visual repairs; replay original only at its authored source and require exact pinned current runtime plus current invariants.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/repair476-preservation.log",
+        "sha256": "33319cbadfe06bbc13aae6517c07395eea589cf6311abf7e259f2ca0579b7f0c"
+      },
+      "currentSha256": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db"
+    },
+    {
+      "id": "repair477-preservation",
+      "original": "tests/repair477-preservation.cjs",
+      "originalSha256": "caefeff36c670fc4eb6f65d2c3840775a94b6a6a0140ddd80512057a659cf324",
+      "command": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair477-preservation"
+      ],
+      "current": "tools/qa481/bridge.cjs",
+      "replayCommit": "1c0e77433100393640d4e76397d965d22f5df528",
+      "currentChecks": [
+        [
+          "node",
+          "tests/repair477-layers.cjs"
+        ]
+      ],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts"
+      ],
+      "reason": "Original one-change snapshot is superseded by explicit subsequent user-authorized visual repairs; replay original only at its authored source and require exact pinned current runtime plus current invariants.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/repair477-preservation.log",
+        "sha256": "3a515672b8acdfc1488ed9a8d6f00c0e1ff176e9ab84820ecb1ae5e3f3ebb7ac"
+      },
+      "currentSha256": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db"
+    },
+    {
+      "id": "repair478-floor",
+      "original": "tests/repair478-floor.cjs",
+      "originalSha256": "db62144fbf40515bf48fd9959cb67b19a1c93e9fe44e6d08911c1fef14f88a5f",
+      "command": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair478-floor"
+      ],
+      "current": "tools/qa481/bridge.cjs",
+      "replayCommit": "2eb9c269b3602bf06b67df214df64178b62b8b49",
+      "currentChecks": [
+        [
+          "node",
+          "tools/qa481/floor.cjs"
+        ],
+        [
+          "node",
+          "tests/repair479-press.cjs"
+        ]
+      ],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts",
+        "repair479-press",
+        "repair479-grips"
+      ],
+      "reason": "Original one-change snapshot is superseded by explicit subsequent user-authorized visual repairs; replay original only at its authored source and require exact pinned current runtime plus current invariants.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+        "runId": "20261121T223701075Z-86157a5c",
+        "kind": "immutable QA242 run",
+        "log": "qa/system242/frozen481/repair478-floor.log",
+        "sha256": "e2efcdfbd38596b4a6ffc33e20686d0f739fc2ccbf1fdf24d94f966cbd1a78e8"
+      },
+      "currentSha256": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db"
+    },
+    {
+      "id": "repair478-preservation",
+      "original": "tests/repair478-preservation.cjs",
+      "originalSha256": "e264d0b0f71dd4c9ccb8934b2f1c3a6477d2280680354eadd75aacba8f606398",
+      "command": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair478-preservation"
+      ],
+      "current": "tools/qa481/bridge.cjs",
+      "replayCommit": "2eb9c269b3602bf06b67df214df64178b62b8b49",
+      "currentChecks": [],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts"
+      ],
+      "reason": "Original one-change snapshot is superseded by explicit subsequent user-authorized visual repairs; replay original only at its authored source and require exact pinned current runtime plus current invariants.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "77d10010412f438d15c6d3c461c32332e2be1a63",
+        "runId": null,
+        "kind": "standalone original-test reproduction after separately authorized Flint visual correction",
+        "log": "qa/system242/frozen481/repair478-preservation.log",
+        "sha256": "bac4f07695daaec3edb14a07a6dee355587cfc3b56dfc13a27f54af5f563e16b"
+      },
+      "currentSha256": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db"
+    },
+    {
+      "id": "repair479-preservation",
+      "original": "tests/repair479-preservation.cjs",
+      "originalSha256": "fa04903db791d306e566165f2a98714084e7c89ac27032ee8462b02a1021258c",
+      "command": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair479-preservation"
+      ],
+      "current": "tools/qa481/bridge.cjs",
+      "replayCommit": "e093b316619b234fa42c935a7fe9a3a87a834d44",
+      "currentChecks": [],
+      "companions": [
+        "qa481-production",
+        "qa481-contracts"
+      ],
+      "reason": "Original one-change snapshot is superseded by explicit subsequent user-authorized visual repairs; replay original only at its authored source and require exact pinned current runtime plus current invariants.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "77d10010412f438d15c6d3c461c32332e2be1a63",
+        "runId": null,
+        "kind": "standalone original-test reproduction after separately authorized Flint visual correction",
+        "log": "qa/system242/frozen481/repair479-preservation.log",
+        "sha256": "6b8008b3243392ce23543072dc76295b10f25ca772fa68107304bc0564daf7f2"
+      },
+      "currentSha256": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db"
+    }
+  ],
+  "frozenSources": {
+    "tests/workers233-fixture.cjs": "104ca0d210d3b8376b87af4cd973e3d759890225b1671608d6b48ee9660fed59",
+    "tests/docks231-fixture.cjs": "2815d89f6b0cc3f8a79946c93886a3248ffa72c01ab628631d1b7488845fe86f",
+    "tests/prison224-fixture.cjs": "f48bdca4fee0383376629c37e13d9f7c8408d321e6112704a6add21e0ddab904",
+    "tests/grab223-fixture.cjs": "8c5bbaac63a02ae266422847f03c0bd14c723303ecf68643659dceff0e9df021",
+    "tests/encounter222-fixture.cjs": "747ce7ec4bb0e45f160e0f7036bfbb42d87f49ce697c9065791d3d49f48dd5e3",
+    "tests/orion205-foundation.cjs": "5221f3ae27060cf5df8bdc604cfcb14e419d347f5c12f76d08d2e60cc0018433",
+    "tests/metadata342.py": "15c4e10f698f1f48dd08b48d22218381eac27946ba5e0c025d2ae6cb01b05bc1",
+    "tools/resolution342/data.cjs": "edec3e46c6dfc24b1929a34366529b78ea7c3383be94e3a35cbc343937e981e9",
+    "qa/system242/workers246-reference.json": "125302204b18537e2caee667583b48b6bb16ea0518353e91b6eadaf923b1e4fd",
+    "reports246/worker-metadata-corrections.json": "54d9abc5c8130579fda61c07c8b225f0bdea1470b6b80228433ce29aefb54335",
+    "reports478/worker-import.json": "8fe17e845531197c1465e3295275891b409527a64d93776a2f131d1e7ad25ff2"
+  },
+  "approval": {
+    "gameCertified": false,
+    "ownerEvidence": "pending"
+  },
+  "unresolved": [
+    "Real filesystem containment cannot be exercised in this session: EPERM; must run exact final candidate outside restricted host.",
+    "Prior477 complete renderer capture timeout remains unclaimed; full release, owner/manual/art/hardware/performance gates are separate.",
+    "Full initial impact selection260was not run; registry prerequisite and pilot coverage require review."
+  ],
+  "implementation": {
+    "tools/qa481/workers.cjs": "707ca1e355a2aa43ceaf0922b7f59336e6965cb8a8728f56abc5461da8411183",
+    "tools/qa481/worker-suite.cjs": "eaa0fd869d2ac539e31dbd96bddf8b709eff217a7418798bf4ec7cb73c6a6ea5",
+    "tools/qa481/worker-reaction.py": "b2a6042e4baf20ff81b3cbab79d373d7da14a0f14b7a696c8c69e76144cc259a",
+    "tools/qa481/replay.cjs": "ea65aeaa22dd50991eb3e7a8dc8f5ac2839abae7bfa0e3e0ff792db81c23c866",
+    "tools/qa481/bridge.cjs": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db",
+    "tools/qa481/floor.cjs": "b5bb22e0d0e1d6e664291d9e4ea603a34c7f389fc4ea4d70eb12f3bf972c1788",
+    "tools/qa481/portals.cjs": "1188f132bbfa53c5350d31350e3b3a2bdbc6797ff3da25ef4dc3f3a3963627b0",
+    "tools/qa481/preserved.cjs": "e0010f84dd026e1431dc4cce4ffdad4158ac40605b02dba4f1e88d37740759b5",
+    "tools/qa481/production.json": "c7b6ced36fd6d882f6a11afcbc3eadd07fae81ccaa5b7dde0f8ade3997988d03",
+    "tools/qa481/verify-origin.cjs": "c3f74a59e1084bd52453023e9dab71df7ff1c3839c9780493ea7ce39e02ad901"
+  }
+}

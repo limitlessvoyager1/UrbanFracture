@@ -1,0 +1,7 @@
+# Build568 publication and full-character audit prerequisite
+
+Preserve exact Build567 source53c4b6c1 (Hitch, Wanderers, full Practice roster and campaign additions). Rebuild the installed loader from actual dist modules, never the stale565 packet or a hand-picked incomplete set. Keep all seven verified size/contact modules and the game360 participant priority, all canonical artwork and all3new verified assets. Verify every installed module against actual dist, atomic activation, exact567 fallback and remote bodies. Keep prior failed delivery receipt and broad QA results.
+
+Fresh source-bound contact proofs retain56identities/53legal/3Bulkheads immune,1120front/224ankle samples,212punch raster/424ankle raster,168Native clock cases, thirteen renderer modules, both facings, cold image decode, Native/RNG preservation and five-hero size order. New Hitch/Wanderer normal art is checked independently; no full action/paired acceptance inferred. Full audit inventory requires actual production-order9heroes/72enemies including11civilians, Kiyomi and Gunner. Exported definitions/placeholders and untested matchups are labelled explicitly, not certified.
+
+Generated Forest spine sources remain HOLD/unregistered due cutout artifacts and missing contact/root validation. Preserve Native501 damage, clocks and all other artwork. All four committed throw families and remaining Gunner/priority enemy choreography remain open. Do not claim full audit complete, art/hardware/performance acceptance, stable release or stack merge.

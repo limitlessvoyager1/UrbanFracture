@@ -1,0 +1,30 @@
+{
+  "ownerRequest": "Reina grip/contact repair and shorter ground pose",
+  "generatedWith": "built-in image_gen",
+  "rearReference": "artwork/assets/repair587/reina-grip.png",
+  "groundReference": "artwork/assets/reina383/motion.webp cells20-27",
+  "import": "Only rear-knee640square and first two ground cells; uniform import, fixed anchor metadata; existing source art retained",
+  "files": {
+    "source-art/reina592/rear-knee-master.png": {
+      "sha256": "e9a99c973b4468f036cd130f3996fcf476ed2bba3cbb7febe28f99652c83c870",
+      "bytes": 1106920
+    },
+    "source-art/reina592/recovery-reference.png": {
+      "sha256": "d4a5b7e09a63d294ab3d15528ffbc965dd01307574f7de35b6d49f1bf6fc3fbb",
+      "bytes": 337731
+    },
+    "source-art/reina592/recovery-master.png": {
+      "sha256": "2772bcbc0640984452c025bdde64d343e46f65b658cf59dd031fd219769beb69",
+      "bytes": 469491
+    },
+    "artwork/assets/repair592/reina-rear-knee.png": {
+      "sha256": "e3337e55707559dd3f3253495474285882f394cacf7ddcbfb8c346d9bdd73bf9",
+      "bytes": 259628
+    },
+    "artwork/assets/repair592/reina-ground.png": {
+      "sha256": "7408ecf72e159c4d36a5eb59f02b6d1cdb26d6db5df67927586226d62d9972ac",
+      "bytes": 65313
+    }
+  },
+  "visualCertification": false
+}

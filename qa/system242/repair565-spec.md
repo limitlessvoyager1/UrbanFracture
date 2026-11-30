@@ -1,0 +1,11 @@
+# Expanded roster grab/contact repair565
+
+Preserve the verified five-hero size order and Native286 admission,190-frame action clock,3/7/4damage events, release, boundaries, input and Director policies. Three Bulkheads remain grab-immune; record rejected admission, never override boss protection to manufacture presentation coverage.
+
+Route legally active Native286 participants before newer identity dispatchers. Keep standalone identity dispatchers intact. Capture the current shipped enemy identity and ground pose, including Jack and Reina costume scopes. Reuse the existing cached hero-boss visual actor; repeated capture must not manufacture Native actors. Register floor orientation by reviewed identity, not the generic enemy type. Use true flat ground/pain poses for Lockwarden/Harrow/Wraith with one anatomical scale per identity and three source frames; retain exact originals and provenance. No frame-height normalization or gameplay damage/meter changes.
+
+Keep contact/ground roots in both facings. Dorian may take a bounded48-unit presentation-only ankle step instead of36; no Native displacement or standing-scale change. Adjacent knee layers overlap and feather at their shared joint. Derive floor limits from the actual painted alpha contour and use the actual boot socket for torsion.
+
+Required evidence:56factory roster,53legal identities and3immune;1120front samples (1060rendered/60immune phase samples),224ankle samples (212rendered/12immune),212actual fist raster endpoints,424actual ankle raster/ground samples at99/119/125/136 in both facings;168Native clock cases (159legal/9immune) at30/60/120Hz. Validate painted hand/boot alpha, Native/RNG preservation, body floor bounds, real source ownership and fresh source/image SHA pins. Rerun lineup,240standalone states, crossbow36, knife18, Orion16, independent stomp304 and held4. A prototype/reloaded or stale receipt cannot pass acceptance.
+
+Manual artistic and full-motion inspection, hardware and performance certification remain separate. Retain the original396front/88ankle failure receipts, rejected visual iterations and broad224-suite73pass/136fail/15blocked report. No failure waiver, stack merge or deployment approval is inferred.

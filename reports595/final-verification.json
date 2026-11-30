@@ -1,0 +1,33 @@
+{
+  "candidate": 595,
+  "publication": "Local only; not pushed, deployed or merged",
+  "baselineLiveBuild": 590,
+  "baselineLiveCommit": "a18fa13dde49fb11102f5062fac205c95302412d",
+  "qaRun": "reports242/runs/20261129T232449059Z-dbe8655b/report.json",
+  "qaReportSHA256": "1349db03f1811ff69deaa811461dd6ab9380a8bc136c41af97089a7c72dabb50",
+  "counts": {
+    "executed": 20,
+    "passed": 16,
+    "failed": 4,
+    "blocked": 0,
+    "notExecuted": 748,
+    "needsReview": 0
+  },
+  "sourceChangedDuringTests": false,
+  "failedSuites": [
+    "reap575-legacy279",
+    "reap575-legacy-r2",
+    "reap575-animations",
+    "reap575-legacy-spacing"
+  ],
+  "currentSuite": "passed",
+  "originalMarcusTests": "16/16 passed unchanged",
+  "currentRepairTests": 47,
+  "nativeCases": 1872,
+  "started": 1848,
+  "unchangedRejections": 24,
+  "renderedStates": 332,
+  "fullVisualCertification": false,
+  "merge": false,
+  "deployment": false
+}

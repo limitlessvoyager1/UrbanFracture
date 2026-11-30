@@ -1,0 +1,4 @@
+'use strict';
+// Read-only baseline control in a separate Node process; no working files restored/overwritten.
+const fs=require('node:fs'),p=require('node:path'),cp=require('node:child_process'),root=p.resolve(__dirname,'../..'),revision='962e8724452bb9560cb580e3f6d5f433ec329b87',files=Object.keys(JSON.parse(fs.readFileSync(p.join(root,'reports514/source-deltas.json'))).changes),raw=fs.readFileSync,blobs=new Map(files.map(file=>[file,cp.execFileSync('git',['show',revision+':'+file],{cwd:root,maxBuffer:30000000})]));
+fs.readFileSync=function(file,options){if(typeof file==='string'){const key=p.relative(root,p.resolve(file)).replaceAll('\\','/'),b=blobs.get(key);if(b){const encoding=typeof options==='string'?options:options?.encoding;return encoding?b.toString(encoding):Buffer.from(b);}}return raw.apply(this,arguments);};

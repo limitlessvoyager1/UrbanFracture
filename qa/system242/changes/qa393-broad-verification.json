@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "qa393-broad-verification",
+  "description": "Complete initial QA, repair obsolete control/item/preservation/render contracts without changing runtime bytes, retain original failures plus corrective evidence, prepare private playtest.",
+  "files": [
+    "qa/system242/suites.json",
+    "reports393/REPORT.md",
+    "tests/combat-controller134.test.cjs",
+    "tests/diagnostics307-input.cjs",
+    "tests/fighter-render-prerequisites.cjs",
+    "tests/grounded-crop-surfaces.cjs",
+    "tests/quality308.cjs",
+    "tests/recording306-view.cjs",
+    "tests/reserve320.cjs",
+    "tests/style310-mechanics.cjs",
+    "tools/grounded-surfaces/reference-process.cjs",
+    "tools/grounded-surfaces/source.cjs",
+    "tools/grounded-surfaces/verify.cjs",
+    "tools/hospital315/render.cjs",
+    "tools/nightshade351/render.cjs",
+    "tools/qa392/preservation.json",
+    "tools/recording312/reina-test.cjs",
+    "tools/recording313/view.cjs"
+  ],
+  "features": [
+    "qa242"
+  ],
+  "entities": {
+    "characters": [
+      "all"
+    ],
+    "moves": [
+      "all"
+    ],
+    "systems": [
+      "qa242",
+      "controller",
+      "source-preservation",
+      "rendering",
+      "items"
+    ],
+    "levels": [
+      "all"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "performance": false,
+    "visual": false,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": []
+}

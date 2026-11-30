@@ -1,0 +1,40 @@
+{
+  "crowdSHA256": "46c1e33586f6a2aaaa126132729833d188afa3ddcdcf9877da3cddd99e85af1d",
+  "suites": {
+    "reina583-owner": [
+      "node",
+      "tools/reina591/owner-suite.cjs"
+    ],
+    "reina584-frame-audit": [
+      "node",
+      "tools/reina591/historical-fixture.cjs",
+      "tests/reina584-frames.cjs"
+    ],
+    "reina590-delivery": [
+      "node",
+      "tools/reina592/delivery-history.cjs"
+    ],
+    "reina591-current": [
+      "node",
+      "tools/reina592/retained-suite.cjs",
+      "reina591-current"
+    ],
+    "reina592-repair": [
+      "node",
+      "tools/reina593/retained-suite.cjs"
+    ],
+    "reina592-delivery": [
+      "node",
+      "tools/reina593/delivery-history.cjs"
+    ],
+    "reina593-current": [
+      "node",
+      "--test",
+      "tests/reina593-grip.cjs",
+      "tests/reina593-evidence.cjs",
+      "tests/reina592-ground-texture.cjs"
+    ]
+  },
+  "view582SHA256": "8f584e536235100392bd8bdc462f8f7bb1a44612d21be367c45bd5b5f2d06151",
+  "edgeSHA256": "f2623127718277a47a030931932b59b810e89faf01a694f510cea8dddd9fc5db"
+}

@@ -7,7 +7,7 @@ function seconds(p){if(['reina','forest','niko'].includes(p.type))return 1;if(ad
 function state(p){return p.charge130??={state:'Idle',held:false,age:0,ready:false,releaseReceived:false,cue:false,stored:false};}
 function clearOld(p){p.attackGesture=null;p.dragonCharge121=null;p.forestCharge125=null;p.dragonLatch121=false;p.forestChargeLatch125=false;}
 function clearPose(g){const p=g.player;if(p.act?.name==='chargeHold130')p.act=null;if(p.forestPose125?.charge130)p.forestPose125=null;}
-function cancel(g,reason='canceled'){const p=g.player,q=state(p);if(live(q)){q.state='Canceled';q.reason=reason;q.changedAt=g.chargeClock130||0;q.ready=false;q.stored=false;q.age=0;q.action=null;q.held=false;g.event('chargeCanceled130',{hero:p.type,reason});}clearPose(g);clearOld(p);p.blitzUntil=-1;p.lastTapAt=-10;p.prevMoveX=0;p.chargeLatch130=!!p.physicalAttack;p.novaQueued=false;g.buffer=null;}
+function cancel(g,reason='canceled'){const p=g.player,q=state(p);if(live(q)){q.state='Canceled';q.reason=reason;q.changedAt=g.chargeClock130||0;q.ready=false;q.stored=false;q.age=0;q.action=null;q.held=false;q.nikoTap=null;g.event('chargeCanceled130',{hero:p.type,reason});}clearPose(g);clearOld(p);p.blitzUntil=-1;p.lastTapAt=-10;p.prevMoveX=0;p.chargeLatch130=!!p.physicalAttack;p.novaQueued=false;g.buffer=null;}
 function press(g,input){const p=g.player;g.chargeDispatch130=true;p.forestPress125=true;try{if(p.type==='nova'&&p.act?.name==='combo'){if(p.act.combo<5)p.novaQueued=true;}else g.command('attack',input);}finally{g.chargeDispatch130=false;p.forestPress125=false;}}
 function available(g){return !N.Companion126||N.Companion126.available(g);}
 function store(g,q,reason){clearPose(g);q.state='FullyCharged';q.ready=true;q.stored=true;q.held=false;q.reason=reason;g.fx(g.player.x,g.player.y-150,reason+' · CHARGE STORED',C.colors[g.player.type]);g.event('chargeUnavailable130',{hero:g.player.type,reason});}
@@ -23,12 +23,19 @@ function execute(g,q){const p=g.player;if(p.act&&p.act.name!=='chargeHold130'||p
  q.state='Executing';q.action=p.act;q.lastDuration=q.age;q.age=0;q.ready=false;q.stored=false;q.reason=null;q.held=false;p.act.charged130=true;g.event('chargeRelease130',{hero:p.type,move:C.names[p.type]});return true;}
 P.reset=function(...args){const r=old.reset.apply(this,args);this.chargeClock130=0;state(this.player);return r;};
 P.attackInput=function(down,input={}){const p=this.player;if(!!down===!!p.physicalAttack)return;if(down&&p.type==='broxton'&&this.time>p.blitzUntil)this.directionInput((input.right?1:0)-(input.left?1:0));p.physicalAttack=!!down;const q=state(p);q.held=!!down;
- if(!down){p.chargeLatch130=false;clearOld(p);if(q.state==='Canceled'){q.held=false;return;}if(!live(q))return;q.releaseReceived=true;q.releaseAt=this.chargeClock130||0;if(q.age+1e-7>=seconds(p)&&q.ready){q.state='Releasing';execute(this,q);}else{clearPose(this);q.state='Idle';q.age=0;q.ready=false;q.stored=false;}return;}
+ if(!down){p.chargeLatch130=false;clearOld(p);if(q.state==='Canceled'){q.held=false;return;}if(!live(q))return;
+ const tap=q.nikoTap;q.nikoTap=null;q.releaseReceived=true;q.releaseAt=this.chargeClock130||0;if(q.age+1e-7>=seconds(p)&&q.ready){q.state='Releasing';execute(this,q);}else{clearPose(this);q.state='Idle';q.age=0;q.ready=false;q.stored=false;if(tap)press(this,tap);}return;}
  if(p.chargeLatch130)return;if(!this.playing||p.hp<=0||scene(this))return;
  if(q.stored){q.held=true;q.reason=null;return;}
  const eligible=!p.stun&&!p.down&&!p.jump&&!p.hold&&!p.heldBy&&(!p.blocking||p.type==='reina'&&!input.block)&&!input.block&&this.time>p.blitzUntil&&(!p.act||ordinary(p.act)||p.type==='reina'&&!p.act.charged130)&&!(p.type==='nova'&&(this.time<(p.hypeUntil||0)||!N.HYPE_TEST_UNLIMITED&&p.hypeUsed));
- p.attackCanceled=false;press(this,{...input,attack:true});clearOld(p);
- if(!eligible)return;Object.assign(q,{state:'Charging',held:true,pressedAt:this.chargeClock130||0,age:0,ready:false,cue:false,releaseReceived:false,stored:false,action:null,reason:null,zone:this.zone,route:[this.uptown,this.hotelRoute,this.hotelKitchen].join('|')});};
+ const nikoCharge=eligible&&p.type==='niko'&&!p.act&&p.cd<=0&&!input.down&&!p.heldWeapon248
+   &&!p.counter248&&!p.counterReady186&&p.catchUntil<this.time&&!p.nextNikoCombo185
+   &&!(p.chain185?.until>this.time&&p.chain185.n<4)&&!p.sticky166&&!p.shock;
+ p.attackCanceled=false;
+ if(!nikoCharge)press(this,{...input,attack:true});
+ clearOld(p);
+ if(!eligible||p.type==='niko'&&!nikoCharge)return;
+ Object.assign(q,{state:'Charging',held:true,nikoTap:nikoCharge?{...input,attack:false}:null,pressedAt:this.chargeClock130||0,age:0,ready:false,cue:false,releaseReceived:false,stored:false,action:null,reason:null,zone:this.zone,route:[this.uptown,this.hotelRoute,this.hotelKitchen].join('|')});};
 P.cancelCharge=function(){cancel(this,'input canceled');};
 P.command=function(key,input={}){const p=this.player,q=state(p);if(live(q)){
  if(['jump','dodge','grab','special'].includes(key)){cancel(this,key);return old.command.call(this,key,input);}
@@ -49,14 +56,14 @@ P.tick=function(dt,input={}){const p=this.player,q=state(p);if(!!input.attack!==
  else{
  if(q.held&&!q.stored)q.age=Math.max(0,this.chargeClock130-q.pressedAt);
  if(q.age+1e-7>=seconds(p)&&!q.cue){q.ready=q.cue=true;q.state=q.releaseReceived?'Releasing':'FullyCharged';q.pulseAt=this.chargeClock130;q.alertUntil=this.time+.45;this.event('chargeReady130',{hero:p.type});this.effects.push({kind:'chargeReady130',x:p.x,y:p.y-75,life:.32,total:.32,color:C.colors[p.type]});}
- if(q.held&&!q.stored&&q.age>=C.anticipation&&!p.act&&p.cd<=0){this.start(p,'chargeHold130',999,999);p.blocking=false;p.catchUntil=-1;this.buffer=null;}
+ if(q.held&&!q.stored&&q.age>=(p.type==='niko'?0:C.anticipation)&&!p.act&&p.cd<=0){this.start(p,'chargeHold130',999,999);p.blocking=false;p.catchUntil=-1;this.buffer=null;}
  if(p.type==='nova'&&q.ready&&q.held&&!q.stored){q.state='Releasing';execute(this,q);}else if(q.state==='Releasing')execute(this,q);
  if(p.type==='nova'&&q.held){for(const e of this.enemies)if(e.hp>0&&!e.dormant&&!e.down&&!e.flight&&!e.heldBy&&Math.abs(e.x-p.x)<420){e.think=0;e.cd=Math.min(e.cd,.12);e.guarding=0;e.aggroX=p.x;e.flanking=false;}}
  }}
- if(live(q)){input={...input,run:false};p.running=false;p.runDir=0;p.blitzUntil=-1;p.lastTapAt=-10;}const planted226=p.type==='nova'&&live(q),px226=p.x,py226=p.y;if(planted226){input={...input,left:false,right:false,up:false,down:false,run:false};p.walk=0;}clearOld(p);const r=old.tick.call(this,dt,input);if(planted226&&live(q)&&!p.stun&&!p.down&&!p.heldBy){p.x=px226;p.y=py226;p.walk=0;p.running=false;}
+ if(live(q)){input={...input,run:false};p.running=false;p.runDir=0;p.blitzUntil=-1;p.lastTapAt=-10;}const planted226=(p.type==='nova'||p.type==='niko')&&live(q),px226=p.x,py226=p.y;if(planted226){input={...input,left:false,right:false,up:false,down:false,run:false};p.walk=0;}clearOld(p);const r=old.tick.call(this,dt,input);if(planted226&&live(q)&&!p.stun&&!p.down&&!p.heldBy){p.x=px226;p.y=py226;p.walk=0;p.running=false;}
  if(p.act?.name==='chargeHold130'&&!live(q))clearPose(this);
  if(live(q)&&(p.stun||p.down||p.heldBy||p.hp<=0||scene(this)))cancel(this,'interrupted');
- if(q.action){if(p.act!==q.action){N.Tornado130?.clear(this,q.action);q.state='Idle';q.action=null;}else if(q.action.t>=(p.type==='reina'?38/60:p.type==='forest'?66/60:p.type==='nova'?.6:.4))q.state='Recovering';}
+ if(q.action){if(p.act!==q.action){N.Tornado130?.clear(this,q.action);q.state='Idle';q.action=null;}else if(q.action.t>=(p.type==='reina'?(q.action.tunedTornado130?19:38)/60:p.type==='forest'?66/60:p.type==='nova'?.6:.4))q.state='Recovering';}
  if(p.type==='forest'&&q.ready&&q.held&&this.time<q.alertUntil&&available(this)&&!this.gunner125?.ai126?.task)this.gunner125.state='alert';
  if(q.state==='Canceled'&&!p.physicalAttack&&this.chargeClock130-q.changedAt>.2)q.state='Idle';return r;};
 function debug(g){const p=g.player,q=state(p);return{character:p.name,attackHeld:!!p.physicalAttack,holdDuration:q.age,percent:Math.min(100,q.age/seconds(p)*100),state:q.state,fullCharge:q.ready,releaseReceived:q.releaseReceived,animation:p.act?.name||'idle',recovery:q.state==='Recovering',stored:q.stored,reason:q.reason||null,lastDuration:q.lastDuration||0};}

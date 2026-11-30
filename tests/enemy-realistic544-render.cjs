@@ -1,0 +1,6 @@
+const fs=require('fs'),A=require('assert/strict'),crypto=require('crypto'),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const q=JSON.parse(fs.readFileSync('reports548/kevin-render-proof.json')),audit=JSON.parse(fs.readFileSync('reports548/render-audit.json'));
+for(const report of[q,audit]){A.equal(report.sourcePins['enemy-feedback-view497.js'],sha('dist/enemy-feedback-view497.js'));A.equal(report.bodyRouter.sourceSHA256,sha('dist/game360.js'));}
+A.equal(audit.rows.length,1848);A.equal(audit.failures.length,0);A.equal(new Set(audit.rows.map(x=>x.id)).size,42);A.equal(q.rows.length,72);A.equal(q.rows.filter(x=>x.label.startsWith('Bruno walk')).length,16);A.equal(q.rows.filter(x=>x.label.startsWith('walk')).length,32);A.equal(q.rows.filter(x=>x.label.startsWith('Native stab')).length,16);A.equal(q.rows.filter(x=>x.label.startsWith('recovery')).length,8);
+const reg=JSON.parse(fs.readFileSync('source-art/repair538/assets.json')).assets;for(const row of q.rows){A(row.draws.some(x=>x.source===row.expected));A.equal(q.imageResolution.images.find(x=>x.path===row.expected)?.sha256,reg[row.expected].sha256);}
+console.log('PASS41enemy presentation probes and72new family source checks; attack/grapple completeness and visual acceptance remain separate');

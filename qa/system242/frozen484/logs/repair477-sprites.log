@@ -1,0 +1,11 @@
+Error: Duplicate manifest module
+    at selectScripts (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\fighter-render\prerequisites.cjs:23:71)
+    at prereq.selectScripts (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\repair477\fixture.cjs:1:386)
+    at renderLoad (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\fighter-render\load.cjs:5:79)
+    at load (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\repair477\fixture.cjs:1:431)
+    at C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\repair477\capture.cjs:1:81
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\repair477\capture.cjs:1:622)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)

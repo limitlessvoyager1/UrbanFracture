@@ -1,0 +1,37 @@
+'use strict';
+const fs=require('fs'),path=require('path'),Module=require('module'),assert=require('assert/strict'),crypto=require('crypto');
+function fixture(before=false){
+ const file=path.join(__dirname,'fairways-rebuild.cjs'),src=fs.readFileSync(file,'utf8'),boundary=src.indexOf('(async () => {');assert(boundary>0);
+ const read=fs.readFileSync,base=path.resolve('qa/system242/repair-references/fairways441');
+ const replacements=new Map([['dist/fairways-art-view.js','fairways-art-view.before.js'],['dist/environment-view156.js','environment-view156.before.js']].map(([a,b])=>[path.resolve(a),path.join(base,b)]));
+ const m=new Module(file);m.filename=file;m.paths=Module._nodeModulePaths(__dirname);
+ try{if(before)fs.readFileSync=function(file,...args){return read(replacements.get(path.resolve(file))||file,...args);};m._compile(src.slice(0,boundary)+'\nmodule.exports={N,sb,render,canvas,c,createCanvas};',file);}finally{fs.readFileSync=read;}
+ return m.exports;
+}
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex'),keep=setInterval(()=>{},1000);
+(async()=>{
+ const old=fixture(true);await old.sb.EstatesView196.ready;const oldGame=new old.N.Brawler();old.N.Estates196.start(oldGame,4);oldGame.estatesCitizens196=[];oldGame.estatesGang196=[];
+ oldGame.environment156.setOverride({weather:'clear',hour:13});const before=hash(old.render(oldGame,true));oldGame.environment156.setOverride({hour:0});assert.equal(hash(old.render(oldGame,true)),before,'retained original renderer reproduces static exterior glass');
+ const q=fixture();await q.sb.EstatesView196.ready;const P=q.sb.FairwaysArt,F=q.N.Estates196;let bridges=0;
+ for(let k=0;k<8;k++)for(const tile of P.joins(k)){
+  const g=new q.N.Brawler();F.start(g,k);g.estatesCitizens196=[];g.estatesGang196=[];g.camera=Math.max(0,Math.min(g.zoneDefinition.end-960,tile.x-480));
+  const calls=[],native=q.c.drawImage;q.c.drawImage=function(im,...args){if(im.src?.includes('fairways-joins441/'))calls.push({im,args});return native.call(this,im,...args);};try{q.render(g);}finally{q.c.drawImage=native;}
+  const call=calls.find(a=>a.im.src.endsWith('/'+tile.name+'.webp'));assert(call,'actual native scene draws join '+tile.name);assert.equal(call.args[0],Math.round(tile.x-g.camera));assert.equal(call.args[2],160);assert.equal(call.args[3],540);
+  const c=q.createCanvas(320,1080),p=c.getContext('2d');p.drawImage(call.im,0,0);const pixels=p.getImageData(0,0,320,1080).data;
+  for(let y=0;y<1080;y++)for(let x=16;x<304;x++)assert.equal(pixels[(y*320+x)*4+3],255,'repair body is opaque; original crossfade cannot ghost through');bridges++;
+ }
+ assert.equal(bridges,14);
+ for(const camera of [0,590,1180,1340]){
+  const g=new q.N.Brawler();F.start(g,4);g.camera=camera;g.estatesCitizens196=[];g.estatesGang196=[];
+  const profile=q.sb.UrbanEnvironment156.scene(g),mask=q.createCanvas(960,540),m=mask.getContext('2d');assert(profile.windows?.panes.length);m.fillStyle='white';for(const [x,y,w,h]of profile.windows.panes)m.fillRect(x-camera,y,w,h);const M=m.getImageData(0,0,960,540).data;
+  g.environment156.setOverride({weather:'clear',windMph:0,temperatureF:65,hour:13});const day=q.render(g,true);
+  g.environment156.setOverride({weather:'heavySnow',windMph:25,temperatureF:20,hour:0});const night=q.render(g,true);let changed=0,outside=0;
+  for(let i=0;i<day.length;i+=4)if(day[i]!==night[i]||day[i+1]!==night[i+1]||day[i+2]!==night[i+2]){changed++;if(!M[i+3])outside++;}
+  assert(changed>1000,'live world state changes actual exterior pixels at camera '+camera);assert.equal(outside,0,'frames, furniture, room and floor stay sheltered');
+  assert.deepEqual(night.slice(960*430*4),day.slice(960*430*4));
+  g.environment156.setOverride({weather:'clear',windMph:0,temperatureF:65,hour:13});assert.equal(hash(q.render(g,true)),hash(day),'state A-B-A restores exact scene pixels');
+ }
+ function foregroundPixel(r){const g=new r.N.Brawler();r.N.Estates196.start(g,4);g.environment156.setOverride({weather:'heavyRain',hour:0});r.sb.UrbanEnvironment156.registerScene('fairways-club',{outdoor:false,floor:430,windows:{origin:0,worldWidth:1120,sourceWidth:1120,worldHeight:540,rowHeight:540,panes:[[100,100,40,40]]}});r.sb.UrbanEnvironmentView156.background(r.c,g,()=>{r.c.fillStyle='#888';r.c.fillRect(0,0,960,540);const paint=c=>{c.fillStyle='#ff0000';c.fillRect(105,105,20,20);};if(r.c.environmentDefer164)r.c.environmentDefer164(paint);else paint(r.c);});return [...r.c.getImageData(110,110,1,1).data];}
+ assert.notDeepEqual(foregroundPixel(old),[255,0,0,255],'retained old indoor order reproduces weather overlaying actor pixels');assert.deepEqual(foregroundPixel(q),[255,0,0,255],'shared deferred foreground stays in front of window weather');
+ console.log('PASS441 actual14 opaque joins, source-negative static-window and foreground-order proofs,4 indoor cameras with state A-B-A, glass-only changes and sheltered furniture/floor. Manual art certification remains separate.');
+})().catch(e=>{console.error(e);process.exitCode=1}).finally(()=>clearInterval(keep));

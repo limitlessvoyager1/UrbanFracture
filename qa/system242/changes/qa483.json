@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "qa483",
+  "description": "QA-only actual Canvas lab fixture, complete Flint renderer prerequisites, and explicitly versioned current production preservation; retain frozen historical records.",
+  "files": [
+    "qa/system242/suites.json",
+    "qa/system242/features.json",
+    "qa/system242/contracts483.json",
+    "qa/system242/changes/qa483.json",
+    "reports483/REPORT.md",
+    "tests/qa483-guards.cjs",
+    "tools/fighter-render/prerequisites.cjs",
+    "tools/fighter-render/manifest.json",
+    "tools/qa483/contracts.cjs",
+    "tools/qa483/current.cjs",
+    "tools/qa483/preload.cjs",
+    "tools/qa483/preserved.cjs",
+    "tools/qa483/production.json",
+    "tools/qa483/scientists.cjs",
+    "tools/qa483/verify-origin.cjs",
+    "tools/qa483/worker-reaction.py",
+    "qa/system242/frozen483/fighter-render-prerequisites.log",
+    "qa/system242/frozen483/lab-scientists166.log",
+    "qa/system242/frozen483/qa481-production.log",
+    "qa/system242/frozen483/qa460-contracts-current.log"
+  ],
+  "features": [
+    "qa242",
+    "shared-fighter-rendering",
+    "campaign-world"
+  ],
+  "entities": {
+    "characters": [
+      "all-fighters"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "qa242",
+      "fighter-rendering",
+      "asset-loading",
+      "campaign-world"
+    ],
+    "levels": [
+      "all-rendered-scenes",
+      "route74-woods",
+      "route74-stop",
+      "route74-homes",
+      "slums-street",
+      "slums-store",
+      "slums-floor1",
+      "slums-floor2",
+      "slums-floor3",
+      "slums-floor4",
+      "slums-floor5",
+      "slums-roof",
+      "slums-store-departments",
+      "slums-store-receiving",
+      "slums-loading-street",
+      "slums-marian-merge",
+      "slums-arnell-way",
+      "slums-neighbor-roof",
+      "slums-descent5",
+      "slums-descent4",
+      "slums-descent3",
+      "slums-descent2",
+      "slums-descent1",
+      "slums-marian-street",
+      "slums-tavern",
+      "slums-arnell-street",
+      "slums-colt",
+      "prison-yard",
+      "prison-recreation",
+      "prison-mess",
+      "prison-hall",
+      "prison-infirmary",
+      "prison-commissary",
+      "prison-laundry",
+      "prison-checkpoint",
+      "prison-security",
+      "prison-armory",
+      "prison-block-c",
+      "prison-block-b",
+      "prison-block-a",
+      "prison-administration",
+      "prison-warden",
+      "subway-arrival",
+      "subway-maintenance",
+      "subway-departure",
+      "subway-car",
+      "subway-tunnel",
+      "cache-store-rivermere-open",
+      "cache-store-chinese",
+      "cache-store-game-shop"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "visual": false,
+    "performance": false,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "QA483-LAB-CANVAS-FIXTURE",
+    "QA483-FLINT-OWNER",
+    "QA483-CURRENT-PRESERVATION"
+  ]
+}

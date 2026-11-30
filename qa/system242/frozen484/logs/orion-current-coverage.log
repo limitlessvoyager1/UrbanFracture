@@ -1,0 +1,1112 @@
+TAP version 13
+# Subtest: Orion current four-stage combo 30Hz dir -1
+not ok 1 - Orion current four-stage combo 30Hz dir -1
+  ---
+  duration_ms: 17.9219
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion independent combo duration
+    
+    19 !== 21
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 21
+  actual: 19
+  operator: 'strictEqual'
+  stack: |-
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:13:340
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Orion current pair grab 30Hz dir -1
+ok 2 - Orion current pair grab 30Hz dir -1
+  ---
+  duration_ms: 63.743
+  type: 'test'
+  ...
+# Subtest: Orion current pair blast 30Hz dir -1
+ok 3 - Orion current pair blast 30Hz dir -1
+  ---
+  duration_ms: 26.8945
+  type: 'test'
+  ...
+# Subtest: Orion current pair robo 30Hz dir -1
+ok 4 - Orion current pair robo 30Hz dir -1
+  ---
+  duration_ms: 27.0682
+  type: 'test'
+  ...
+# Subtest: Orion current pair piston 30Hz dir -1
+ok 5 - Orion current pair piston 30Hz dir -1
+  ---
+  duration_ms: 24.7633
+  type: 'test'
+  ...
+# Subtest: Orion current pair wallRush 30Hz dir -1
+ok 6 - Orion current pair wallRush 30Hz dir -1
+  ---
+  duration_ms: 17.0094
+  type: 'test'
+  ...
+# Subtest: Orion current pair ascension 30Hz dir -1
+ok 7 - Orion current pair ascension 30Hz dir -1
+  ---
+  duration_ms: 28.2825
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airNeutral 30Hz dir -1
+ok 8 - Orion current airborne airNeutral 30Hz dir -1
+  ---
+  duration_ms: 15.049
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airKnee 30Hz dir -1
+ok 9 - Orion current airborne airKnee 30Hz dir -1
+  ---
+  duration_ms: 13.9745
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airDown 30Hz dir -1
+ok 10 - Orion current airborne airDown 30Hz dir -1
+  ---
+  duration_ms: 14.4642
+  type: 'test'
+  ...
+# Subtest: Orion current special current 30Hz dir -1
+not ok 11 - Orion current special current 30Hz dir -1
+  ---
+  duration_ms: 10.6226
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion no startup damage
+    
+    983 !== 1000
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1000
+  actual: 983
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:518)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current special laser 30Hz dir -1
+ok 12 - Orion current special laser 30Hz dir -1
+  ---
+  duration_ms: 19.5519
+  type: 'test'
+  ...
+# Subtest: Orion current special meteor 30Hz dir -1
+not ok 13 - Orion current special meteor 30Hz dir -1
+  ---
+  duration_ms: 19.1051
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion exact isolated damage
+    
+    25 !== 22
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 22
+  actual: 25
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:1089)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current dodge 30Hz dir -1
+ok 14 - Orion current dodge 30Hz dir -1
+  ---
+  duration_ms: 8.4815
+  type: 'test'
+  ...
+# Subtest: Orion current charged System Repair 30Hz dir -1
+ok 15 - Orion current charged System Repair 30Hz dir -1
+  ---
+  duration_ms: 34.4157
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter punch 30Hz dir -1
+ok 16 - Orion current R1 counter punch 30Hz dir -1
+  ---
+  duration_ms: 18.4452
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter kick 30Hz dir -1
+ok 17 - Orion current R1 counter kick 30Hz dir -1
+  ---
+  duration_ms: 19.7642
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter short 30Hz dir -1
+ok 18 - Orion current R1 counter short 30Hz dir -1
+  ---
+  duration_ms: 14.1244
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter long 30Hz dir -1
+ok 19 - Orion current R1 counter long 30Hz dir -1
+  ---
+  duration_ms: 11.8581
+  type: 'test'
+  ...
+# Subtest: Orion current four-stage combo 30Hz dir 1
+not ok 20 - Orion current four-stage combo 30Hz dir 1
+  ---
+  duration_ms: 1.5241
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion independent combo duration
+    
+    19 !== 21
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 21
+  actual: 19
+  operator: 'strictEqual'
+  stack: |-
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:13:340
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current pair grab 30Hz dir 1
+ok 21 - Orion current pair grab 30Hz dir 1
+  ---
+  duration_ms: 19.6337
+  type: 'test'
+  ...
+# Subtest: Orion current pair blast 30Hz dir 1
+ok 22 - Orion current pair blast 30Hz dir 1
+  ---
+  duration_ms: 19.5986
+  type: 'test'
+  ...
+# Subtest: Orion current pair robo 30Hz dir 1
+ok 23 - Orion current pair robo 30Hz dir 1
+  ---
+  duration_ms: 23.1091
+  type: 'test'
+  ...
+# Subtest: Orion current pair piston 30Hz dir 1
+ok 24 - Orion current pair piston 30Hz dir 1
+  ---
+  duration_ms: 21.3079
+  type: 'test'
+  ...
+# Subtest: Orion current pair wallRush 30Hz dir 1
+ok 25 - Orion current pair wallRush 30Hz dir 1
+  ---
+  duration_ms: 14.8751
+  type: 'test'
+  ...
+# Subtest: Orion current pair ascension 30Hz dir 1
+ok 26 - Orion current pair ascension 30Hz dir 1
+  ---
+  duration_ms: 22.89
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airNeutral 30Hz dir 1
+ok 27 - Orion current airborne airNeutral 30Hz dir 1
+  ---
+  duration_ms: 10.254
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airKnee 30Hz dir 1
+ok 28 - Orion current airborne airKnee 30Hz dir 1
+  ---
+  duration_ms: 9.6253
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airDown 30Hz dir 1
+ok 29 - Orion current airborne airDown 30Hz dir 1
+  ---
+  duration_ms: 11.589
+  type: 'test'
+  ...
+# Subtest: Orion current special current 30Hz dir 1
+not ok 30 - Orion current special current 30Hz dir 1
+  ---
+  duration_ms: 7.443
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion no startup damage
+    
+    983 !== 1000
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1000
+  actual: 983
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:518)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current special laser 30Hz dir 1
+ok 31 - Orion current special laser 30Hz dir 1
+  ---
+  duration_ms: 18.8608
+  type: 'test'
+  ...
+# Subtest: Orion current special meteor 30Hz dir 1
+not ok 32 - Orion current special meteor 30Hz dir 1
+  ---
+  duration_ms: 17.2001
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion exact isolated damage
+    
+    25 !== 22
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 22
+  actual: 25
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:1089)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current dodge 30Hz dir 1
+ok 33 - Orion current dodge 30Hz dir 1
+  ---
+  duration_ms: 8.0661
+  type: 'test'
+  ...
+# Subtest: Orion current charged System Repair 30Hz dir 1
+ok 34 - Orion current charged System Repair 30Hz dir 1
+  ---
+  duration_ms: 34.5063
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter punch 30Hz dir 1
+ok 35 - Orion current R1 counter punch 30Hz dir 1
+  ---
+  duration_ms: 14.4623
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter kick 30Hz dir 1
+ok 36 - Orion current R1 counter kick 30Hz dir 1
+  ---
+  duration_ms: 17.7585
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter short 30Hz dir 1
+ok 37 - Orion current R1 counter short 30Hz dir 1
+  ---
+  duration_ms: 11.309
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter long 30Hz dir 1
+ok 38 - Orion current R1 counter long 30Hz dir 1
+  ---
+  duration_ms: 9.5064
+  type: 'test'
+  ...
+# Subtest: Orion current four-stage combo 60Hz dir -1
+not ok 39 - Orion current four-stage combo 60Hz dir -1
+  ---
+  duration_ms: 1.3013
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion independent combo duration
+    
+    19 !== 21
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 21
+  actual: 19
+  operator: 'strictEqual'
+  stack: |-
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:13:340
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current pair grab 60Hz dir -1
+ok 40 - Orion current pair grab 60Hz dir -1
+  ---
+  duration_ms: 34.9373
+  type: 'test'
+  ...
+# Subtest: Orion current pair blast 60Hz dir -1
+ok 41 - Orion current pair blast 60Hz dir -1
+  ---
+  duration_ms: 35.1089
+  type: 'test'
+  ...
+# Subtest: Orion current pair robo 60Hz dir -1
+ok 42 - Orion current pair robo 60Hz dir -1
+  ---
+  duration_ms: 39.0774
+  type: 'test'
+  ...
+# Subtest: Orion current pair piston 60Hz dir -1
+ok 43 - Orion current pair piston 60Hz dir -1
+  ---
+  duration_ms: 37.6664
+  type: 'test'
+  ...
+# Subtest: Orion current pair wallRush 60Hz dir -1
+ok 44 - Orion current pair wallRush 60Hz dir -1
+  ---
+  duration_ms: 20.4442
+  type: 'test'
+  ...
+# Subtest: Orion current pair ascension 60Hz dir -1
+ok 45 - Orion current pair ascension 60Hz dir -1
+  ---
+  duration_ms: 45.097
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airNeutral 60Hz dir -1
+ok 46 - Orion current airborne airNeutral 60Hz dir -1
+  ---
+  duration_ms: 13.9586
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airKnee 60Hz dir -1
+ok 47 - Orion current airborne airKnee 60Hz dir -1
+  ---
+  duration_ms: 14.3041
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airDown 60Hz dir -1
+ok 48 - Orion current airborne airDown 60Hz dir -1
+  ---
+  duration_ms: 17.1946
+  type: 'test'
+  ...
+# Subtest: Orion current special current 60Hz dir -1
+not ok 49 - Orion current special current 60Hz dir -1
+  ---
+  duration_ms: 10.386
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion no startup damage
+    
+    983 !== 1000
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1000
+  actual: 983
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:518)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current special laser 60Hz dir -1
+ok 50 - Orion current special laser 60Hz dir -1
+  ---
+  duration_ms: 27.3299
+  type: 'test'
+  ...
+# Subtest: Orion current special meteor 60Hz dir -1
+not ok 51 - Orion current special meteor 60Hz dir -1
+  ---
+  duration_ms: 25.2248
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion exact isolated damage
+    
+    25 !== 22
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 22
+  actual: 25
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:1089)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current dodge 60Hz dir -1
+ok 52 - Orion current dodge 60Hz dir -1
+  ---
+  duration_ms: 9.9132
+  type: 'test'
+  ...
+# Subtest: Orion current charged System Repair 60Hz dir -1
+ok 53 - Orion current charged System Repair 60Hz dir -1
+  ---
+  duration_ms: 51.4038
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter punch 60Hz dir -1
+ok 54 - Orion current R1 counter punch 60Hz dir -1
+  ---
+  duration_ms: 24.1066
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter kick 60Hz dir -1
+ok 55 - Orion current R1 counter kick 60Hz dir -1
+  ---
+  duration_ms: 23.3986
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter short 60Hz dir -1
+ok 56 - Orion current R1 counter short 60Hz dir -1
+  ---
+  duration_ms: 18.0988
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter long 60Hz dir -1
+ok 57 - Orion current R1 counter long 60Hz dir -1
+  ---
+  duration_ms: 14.4895
+  type: 'test'
+  ...
+# Subtest: Orion current four-stage combo 60Hz dir 1
+not ok 58 - Orion current four-stage combo 60Hz dir 1
+  ---
+  duration_ms: 1.8961
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion independent combo duration
+    
+    19 !== 21
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 21
+  actual: 19
+  operator: 'strictEqual'
+  stack: |-
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:13:340
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current pair grab 60Hz dir 1
+ok 59 - Orion current pair grab 60Hz dir 1
+  ---
+  duration_ms: 29.1837
+  type: 'test'
+  ...
+# Subtest: Orion current pair blast 60Hz dir 1
+ok 60 - Orion current pair blast 60Hz dir 1
+  ---
+  duration_ms: 26.312
+  type: 'test'
+  ...
+# Subtest: Orion current pair robo 60Hz dir 1
+ok 61 - Orion current pair robo 60Hz dir 1
+  ---
+  duration_ms: 28.7049
+  type: 'test'
+  ...
+# Subtest: Orion current pair piston 60Hz dir 1
+ok 62 - Orion current pair piston 60Hz dir 1
+  ---
+  duration_ms: 30.9918
+  type: 'test'
+  ...
+# Subtest: Orion current pair wallRush 60Hz dir 1
+ok 63 - Orion current pair wallRush 60Hz dir 1
+  ---
+  duration_ms: 17.2624
+  type: 'test'
+  ...
+# Subtest: Orion current pair ascension 60Hz dir 1
+ok 64 - Orion current pair ascension 60Hz dir 1
+  ---
+  duration_ms: 33.1416
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airNeutral 60Hz dir 1
+ok 65 - Orion current airborne airNeutral 60Hz dir 1
+  ---
+  duration_ms: 12.3325
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airKnee 60Hz dir 1
+ok 66 - Orion current airborne airKnee 60Hz dir 1
+  ---
+  duration_ms: 12.18
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airDown 60Hz dir 1
+ok 67 - Orion current airborne airDown 60Hz dir 1
+  ---
+  duration_ms: 14.0897
+  type: 'test'
+  ...
+# Subtest: Orion current special current 60Hz dir 1
+not ok 68 - Orion current special current 60Hz dir 1
+  ---
+  duration_ms: 8.9858
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion no startup damage
+    
+    983 !== 1000
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1000
+  actual: 983
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:518)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current special laser 60Hz dir 1
+ok 69 - Orion current special laser 60Hz dir 1
+  ---
+  duration_ms: 23.2344
+  type: 'test'
+  ...
+# Subtest: Orion current special meteor 60Hz dir 1
+not ok 70 - Orion current special meteor 60Hz dir 1
+  ---
+  duration_ms: 20.0906
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion exact isolated damage
+    
+    25 !== 22
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 22
+  actual: 25
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:1089)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current dodge 60Hz dir 1
+ok 71 - Orion current dodge 60Hz dir 1
+  ---
+  duration_ms: 7.9866
+  type: 'test'
+  ...
+# Subtest: Orion current charged System Repair 60Hz dir 1
+ok 72 - Orion current charged System Repair 60Hz dir 1
+  ---
+  duration_ms: 40.9214
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter punch 60Hz dir 1
+ok 73 - Orion current R1 counter punch 60Hz dir 1
+  ---
+  duration_ms: 26.8107
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter kick 60Hz dir 1
+ok 74 - Orion current R1 counter kick 60Hz dir 1
+  ---
+  duration_ms: 25.0216
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter short 60Hz dir 1
+ok 75 - Orion current R1 counter short 60Hz dir 1
+  ---
+  duration_ms: 16.648
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter long 60Hz dir 1
+ok 76 - Orion current R1 counter long 60Hz dir 1
+  ---
+  duration_ms: 13.7124
+  type: 'test'
+  ...
+# Subtest: Orion current four-stage combo 120Hz dir -1
+not ok 77 - Orion current four-stage combo 120Hz dir -1
+  ---
+  duration_ms: 1.18
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion independent combo duration
+    
+    19 !== 21
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 21
+  actual: 19
+  operator: 'strictEqual'
+  stack: |-
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:13:340
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current pair grab 120Hz dir -1
+ok 78 - Orion current pair grab 120Hz dir -1
+  ---
+  duration_ms: 42.1588
+  type: 'test'
+  ...
+# Subtest: Orion current pair blast 120Hz dir -1
+ok 79 - Orion current pair blast 120Hz dir -1
+  ---
+  duration_ms: 48.4129
+  type: 'test'
+  ...
+# Subtest: Orion current pair robo 120Hz dir -1
+ok 80 - Orion current pair robo 120Hz dir -1
+  ---
+  duration_ms: 49.2852
+  type: 'test'
+  ...
+# Subtest: Orion current pair piston 120Hz dir -1
+ok 81 - Orion current pair piston 120Hz dir -1
+  ---
+  duration_ms: 50.7639
+  type: 'test'
+  ...
+# Subtest: Orion current pair wallRush 120Hz dir -1
+ok 82 - Orion current pair wallRush 120Hz dir -1
+  ---
+  duration_ms: 30.6671
+  type: 'test'
+  ...
+# Subtest: Orion current pair ascension 120Hz dir -1
+ok 83 - Orion current pair ascension 120Hz dir -1
+  ---
+  duration_ms: 59.2095
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airNeutral 120Hz dir -1
+ok 84 - Orion current airborne airNeutral 120Hz dir -1
+  ---
+  duration_ms: 19.9277
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airKnee 120Hz dir -1
+ok 85 - Orion current airborne airKnee 120Hz dir -1
+  ---
+  duration_ms: 20.568
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airDown 120Hz dir -1
+ok 86 - Orion current airborne airDown 120Hz dir -1
+  ---
+  duration_ms: 25.5785
+  type: 'test'
+  ...
+# Subtest: Orion current special current 120Hz dir -1
+not ok 87 - Orion current special current 120Hz dir -1
+  ---
+  duration_ms: 15.3214
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion no startup damage
+    
+    983 !== 1000
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1000
+  actual: 983
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:518)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current special laser 120Hz dir -1
+ok 88 - Orion current special laser 120Hz dir -1
+  ---
+  duration_ms: 35.6534
+  type: 'test'
+  ...
+# Subtest: Orion current special meteor 120Hz dir -1
+not ok 89 - Orion current special meteor 120Hz dir -1
+  ---
+  duration_ms: 31.6583
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion exact isolated damage
+    
+    25 !== 22
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 22
+  actual: 25
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:1089)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current dodge 120Hz dir -1
+ok 90 - Orion current dodge 120Hz dir -1
+  ---
+  duration_ms: 13.5734
+  type: 'test'
+  ...
+# Subtest: Orion current charged System Repair 120Hz dir -1
+ok 91 - Orion current charged System Repair 120Hz dir -1
+  ---
+  duration_ms: 67.2184
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter punch 120Hz dir -1
+ok 92 - Orion current R1 counter punch 120Hz dir -1
+  ---
+  duration_ms: 31.4741
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter kick 120Hz dir -1
+ok 93 - Orion current R1 counter kick 120Hz dir -1
+  ---
+  duration_ms: 34.1088
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter short 120Hz dir -1
+ok 94 - Orion current R1 counter short 120Hz dir -1
+  ---
+  duration_ms: 25.5154
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter long 120Hz dir -1
+ok 95 - Orion current R1 counter long 120Hz dir -1
+  ---
+  duration_ms: 20.4765
+  type: 'test'
+  ...
+# Subtest: Orion current four-stage combo 120Hz dir 1
+not ok 96 - Orion current four-stage combo 120Hz dir 1
+  ---
+  duration_ms: 1.0719
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion independent combo duration
+    
+    19 !== 21
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 21
+  actual: 19
+  operator: 'strictEqual'
+  stack: |-
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:13:340
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current pair grab 120Hz dir 1
+ok 97 - Orion current pair grab 120Hz dir 1
+  ---
+  duration_ms: 35.2668
+  type: 'test'
+  ...
+# Subtest: Orion current pair blast 120Hz dir 1
+ok 98 - Orion current pair blast 120Hz dir 1
+  ---
+  duration_ms: 34.6496
+  type: 'test'
+  ...
+# Subtest: Orion current pair robo 120Hz dir 1
+ok 99 - Orion current pair robo 120Hz dir 1
+  ---
+  duration_ms: 40.461
+  type: 'test'
+  ...
+# Subtest: Orion current pair piston 120Hz dir 1
+ok 100 - Orion current pair piston 120Hz dir 1
+  ---
+  duration_ms: 45.6369
+  type: 'test'
+  ...
+# Subtest: Orion current pair wallRush 120Hz dir 1
+ok 101 - Orion current pair wallRush 120Hz dir 1
+  ---
+  duration_ms: 24.8538
+  type: 'test'
+  ...
+# Subtest: Orion current pair ascension 120Hz dir 1
+ok 102 - Orion current pair ascension 120Hz dir 1
+  ---
+  duration_ms: 49.5234
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airNeutral 120Hz dir 1
+ok 103 - Orion current airborne airNeutral 120Hz dir 1
+  ---
+  duration_ms: 16.0282
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airKnee 120Hz dir 1
+ok 104 - Orion current airborne airKnee 120Hz dir 1
+  ---
+  duration_ms: 19.1099
+  type: 'test'
+  ...
+# Subtest: Orion current airborne airDown 120Hz dir 1
+ok 105 - Orion current airborne airDown 120Hz dir 1
+  ---
+  duration_ms: 21.1144
+  type: 'test'
+  ...
+# Subtest: Orion current special current 120Hz dir 1
+not ok 106 - Orion current special current 120Hz dir 1
+  ---
+  duration_ms: 11.8248
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion no startup damage
+    
+    983 !== 1000
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1000
+  actual: 983
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:518)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current special laser 120Hz dir 1
+ok 107 - Orion current special laser 120Hz dir 1
+  ---
+  duration_ms: 34.8264
+  type: 'test'
+  ...
+# Subtest: Orion current special meteor 120Hz dir 1
+not ok 108 - Orion current special meteor 120Hz dir 1
+  ---
+  duration_ms: 31.2875
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\qa242-orion-current.cjs:11:27'
+  failureType: 'testCodeFailure'
+  error: |-
+    Orion exact isolated damage
+    
+    25 !== 22
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 22
+  actual: 25
+  operator: 'strictEqual'
+  stack: |-
+    trace (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:10:1089)
+    C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:16:623
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa242-orion-current.cjs:11:115)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Orion current dodge 120Hz dir 1
+ok 109 - Orion current dodge 120Hz dir 1
+  ---
+  duration_ms: 12.5775
+  type: 'test'
+  ...
+# Subtest: Orion current charged System Repair 120Hz dir 1
+ok 110 - Orion current charged System Repair 120Hz dir 1
+  ---
+  duration_ms: 69.4513
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter punch 120Hz dir 1
+ok 111 - Orion current R1 counter punch 120Hz dir 1
+  ---
+  duration_ms: 34.7282
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter kick 120Hz dir 1
+ok 112 - Orion current R1 counter kick 120Hz dir 1
+  ---
+  duration_ms: 36.1666
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter short 120Hz dir 1
+ok 113 - Orion current R1 counter short 120Hz dir 1
+  ---
+  duration_ms: 28.928
+  type: 'test'
+  ...
+# Subtest: Orion current R1 counter long 120Hz dir 1
+ok 114 - Orion current R1 counter long 120Hz dir 1
+  ---
+  duration_ms: 19.4399
+  type: 'test'
+  ...
+# Subtest: Orion superseded counter definition is retained without claiming current input coverage
+ok 115 - Orion superseded counter definition is retained without claiming current input coverage
+  ---
+  duration_ms: 0.1689
+  type: 'test'
+  ...
+# Subtest: Orion interruption blast
+ok 116 - Orion interruption blast
+  ---
+  duration_ms: 45.5368
+  type: 'test'
+  ...
+# Subtest: Orion interruption current
+ok 117 - Orion interruption current
+  ---
+  duration_ms: 47.3988
+  type: 'test'
+  ...
+# Subtest: Orion interruption meteor
+ok 118 - Orion interruption meteor
+  ---
+  duration_ms: 40.9315
+  type: 'test'
+  ...
+# Subtest: Orion interruption repair
+ok 119 - Orion interruption repair
+  ---
+  duration_ms: 57.8378
+  type: 'test'
+  ...
+1..119
+# tests 119
+# suites 0
+# pass 101
+# fail 18
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3215.4078

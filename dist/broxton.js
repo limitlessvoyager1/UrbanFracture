@@ -11,7 +11,7 @@ P.start=function(a,name,total,hitAt,opts={}){if(a===this.player&&a.type==='broxt
  if(name==='combo'){total=n===4?.64:.32+n*.025;hitAt=n===4?.30:.11+n*.022;opts={...opts,damage:COMBO_DAMAGE[n-1],reach:[102,108,116,124][n-1],knock:n===4};}
  if(name==='blitzKick'){name='broxDash';total=.76;hitAt=.12;a.jump=0;a.jumpVx=0;a.blitzRecovery=0;opts={damage:22,reach:94,knock:true};}
  if(name==='sword'){name='broxSpin';total=.76;hitAt=.20;opts={damage:23,reach:112,knock:true};}
- if(name==='dashSword'){name='broxGrabDash';total=.62;hitAt=.12;opts={damage:47,reach:56,armorHits:1};}
+ if(name==='dashSword'){name='broxGrabDash';total=.62;hitAt=.12;opts={damage:47,reach:70,armorHits:1};}
  if(name==='airSword'){name='broxAirPress';total=.62;hitAt=.36;opts={...opts,damage:32,reach:104,knock:true};}
  if(name==='airKick'){name='broxSuperman';total=Math.max(.32,a.jump);hitAt=.11;opts={...opts,damage:24,reach:104,knock:false};a.jumpVx=a.dir*215;}
  if(name==='neutralAirKick'){name='broxHeel';total=Math.max(.32,a.jump);hitAt=.12;opts={...opts,damage:25,reach:92,knock:true};a.jumpVx=0;}
@@ -61,12 +61,12 @@ P.broxtonLaunch=function(e,dir,damage,style,z=0,distance=150){const x=e.x,y=e.y,
 P.hitPlayerAttack=function(a){const p=this.player;if(p.type!=='broxton')return base.hitPlayerAttack.call(this,a);
  if(a.name==='broxBody'){const h=p.hold,e=h?.victim;if(!e||e!==a.victim)return;const final=!!a.grabFinish115;e.inv=0;if(final)this.release(p);this.damage(e,a.damage,p.dir,final,{force:true,grab:true,attacker:p});if(final){e.fallFrom=e.x;e.fallTo=clamp(e.x+p.dir*125,this.bounds.min,this.bounds.max);e.noBounce=true;this.shake=Math.max(this.shake,7);}else if(p.hold){p.hold.strikes++;p.hold.idle=0;}this.event('hit',{move:final?'uppercut':'headbutt'});return;}
  if(a.name==='groundKick'){const e=a.target;if(e&&e.down&&!e.groundHit&&Math.abs(e.x-p.x)<85){e.groundHit=true;e.inv=0;this.damage(e,16,p.dir,false,{ground:true,attacker:p});this.event('stomp');}return;}
- if(a.name==='broxGrabDash'){if(p.act!==a||p.hold)return;const e=this.enemies.filter(e=>e.hp>0&&!e.dormant&&!e.heldBy&&(e.x-p.x)*p.dir>-5&&(e.x-p.x)*p.dir<58&&Math.abs(e.y-p.y)<22).sort((a,b)=>Math.abs(a.x-p.x)-Math.abs(b.x-p.x))[0];if(e&&this.acquireGrab(e,false,false,true)){if(root.NeonCombat.Grab223?.deferDash(this,e))return;this.start(p,'broxPowerSlam',1.14,.70,{victim:e,damage:47});p.inv=1.2;this.event('powerGrab');}return;}
+ if(a.name==='broxGrabDash'){if(p.act!==a||p.hold)return;const e=this.enemies.filter(e=>e.hp>0&&!e.dormant&&!e.heldBy&&(e.x-p.x)*p.dir>-5&&(e.x-p.x)*p.dir<70&&Math.abs(e.y-p.y)<22).sort((a,b)=>Math.abs(a.x-p.x)-Math.abs(b.x-p.x))[0];if(e&&this.acquireGrab(e,false,true,true)){if(root.NeonCombat.Grab223?.deferDash(this,e))return;this.start(p,'broxPowerSlam',1.14,.70,{victim:e,damage:47});p.inv=1.2;this.event('powerGrab');}return;}
  if(['broxSpinThrow','broxClothesline','broxGerman','broxNelson','broxPowerSlam','broxCounterSlam'].includes(a.name)){
  const e=a.victim;if(!e)return;
  if(a.name==='broxGerman'&&a.released){if(e.hp>0&&e.down){e.inv=0;this.damage(e,12,p.dir,false,{force:true,ground:true,attacker:p});e.downAge=Math.max(.32,e.downAge);this.event('stomp');}return;}
  if(p.hold?.victim!==e)return;
- if(a.name==='broxSpinThrow'){this.broxtonLaunch(e,-p.dir,24,a.name,25,175);return;}
+ if(a.name==='broxSpinThrow'){this.broxtonLaunch(e,-p.dir,24,a.name,25,205);return;}
  if(a.name==='broxGerman'){this.broxtonLaunch(e,-p.dir,24,a.name,Math.max(30,e.grappleZ||0),80);a.released=true;a.done=false;a.hitAt=1.02;return;}
  const damage=a.name==='broxPowerSlam'?47:a.name==='broxNelson'?46:a.name==='broxCounterSlam'?30:26,ex=e.x,ey=e.y;this.release(p);e.inv=0;this.damage(e,damage,p.dir,true,{force:true,grab:true,attacker:p});e.grappleZ=0;e.grappleAngle=0;e.noBounce=true;e.downAge=.32;e.fallFrom=e.x;e.fallTo=e.x;this.land(e);this.broxtonArea(ex,ey,a.name==='broxClothesline'?22:14,a.name==='broxClothesline'?126:105,e);p.grappleZ=0;this.shake=Math.max(this.shake,8);this.event('powerSlam');return;
  }

@@ -1,0 +1,18 @@
+{
+  "ownerRequest": "Rear waist-hold hand-wrap correction",
+  "tool": "built-in image_gen",
+  "reference": "artwork/assets/repair587/reina-grip.png",
+  "prompt": "Edit only bottom-left rear standing hold: curl far elbow/wrist inward so far gripping hand wraps the target waist; preserve near hand, anatomy, loose hair, blue-white dress, weapons, legs and ground placement. Other three cells unchanged. Crisp transparent game art, no redesign.",
+  "import": "Generated1254square, bottom-left627cell imported uniformly to640. Sole606; whole-body uniform compensation518/531 matches prior518px silhouette height. Near463,311; far507,273. Only one cell ships; original art retained.",
+  "files": {
+    "source-art/reina593/rear-hold-master.png": {
+      "sha256": "7d449ffb3ba9b4c72a5262c38fe451ee52ec4375a5fa36bf840538819cae6586",
+      "bytes": 1108101
+    },
+    "artwork/assets/repair593/reina-rear-hold.png": {
+      "sha256": "182f647412c5f883ca65c94a1621f987c042d6b15622d5f40ffb9598f88f71ae",
+      "bytes": 278712
+    }
+  },
+  "visualCertification": false
+}

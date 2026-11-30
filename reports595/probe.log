@@ -1,0 +1,129 @@
+Current installed590 Native script order; all authored enemy assertions unchanged.
+PROBE595 {"down":0.7133333333333326,"dx":120.1065679424417,"dy":29.46283109590206,"primary":877,"id":877,"rush":true}
+TAP version 13
+# Subtest: measured AI favors the close combo and closes distance over dashing at mid range
+ok 1 - measured AI favors the close combo and closes distance over dashing at mid range
+  ---
+  duration_ms: 133.5717
+  type: 'test'
+  ...
+# Subtest: outside the shortened dash range Marcus approaches and cannot fall back to the old hook
+ok 2 - outside the shortened dash range Marcus approaches and cannot fall back to the old hook
+  ---
+  duration_ms: 0.7382
+  type: 'test'
+  ...
+# Subtest: Normal adds a short reengagement interval after a completed enemy attack
+ok 3 - Normal adds a short reengagement interval after a completed enemy attack
+  ---
+  duration_ms: 176.728
+  type: 'test'
+  ...
+# Subtest: Marcus stays unarmed at low HP while Kevin can still use his knife
+ok 4 - Marcus stays unarmed at low HP while Kevin can still use his knife
+  ---
+  duration_ms: 3.9039
+  type: 'test'
+  ...
+# Subtest: the combo resolves three independent contacts and cancels on interruption
+ok 5 - the combo resolves three independent contacts and cancels on interruption
+  ---
+  duration_ms: 73.453
+  type: 'test'
+  ...
+# Subtest: the hook commits direction, obeys its cooldown and whiffs off lane
+ok 6 - the hook commits direction, obeys its cooldown and whiffs off lane
+  ---
+  duration_ms: 21.8527
+  type: 'test'
+  ...
+# Subtest: hooks hit on-lane, then enter shorter recovery, and cannot hit through a wall
+ok 7 - hooks hit on-lane, then enter shorter recovery, and cannot hit through a wall
+  ---
+  duration_ms: 45.6036
+  type: 'test'
+  ...
+# Subtest: dash telegraph starts before travel and sidesteps entered 250–350 ms later avoid the hit
+ok 8 - dash telegraph starts before travel and sidesteps entered 250–350 ms later avoid the hit
+  ---
+  duration_ms: 84.3546
+  type: 'test'
+  ...
+# Subtest: Marcus rushes toward a downed hero, stops short and never starts a dash on the ground
+not ok 9 - Marcus rushes toward a downed hero, stops short and never starts a dash on the ground
+  ---
+  duration_ms: 24.1672
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\Publish548\\.sites-checkout\\tests\\marcus-ai-rework.test.cjs:185:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert(p.down>0&&Math.abs(p.x-e.x)<120)
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\Publish548\.sites-checkout\tests\marcus-ai-rework.test.cjs:190:155)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: a true throw opens one vulnerable backstep opportunity and preserves technical grab locks
+ok 10 - a true throw opens one vulnerable backstep opportunity and preserves technical grab locks
+  ---
+  duration_ms: 68.5992
+  type: 'test'
+  ...
+# Subtest: backstep rolls vary by personality and do not replace protected enemy grab rules
+ok 11 - backstep rolls vary by personality and do not replace protected enemy grab rules
+  ---
+  duration_ms: 3.286
+  type: 'test'
+  ...
+# Subtest: normal group play respects Director commitment limits
+ok 12 - normal group play respects Director commitment limits
+  ---
+  duration_ms: 1125.0216
+  type: 'test'
+  ...
+# Subtest: only a resolved whiff can trigger the extended stumble recovery
+ok 13 - only a resolved whiff can trigger the extended stumble recovery
+  ---
+  duration_ms: 45.6747
+  type: 'test'
+  ...
+# Subtest: the opener can land at the edge of the close-range decision band
+ok 14 - the opener can land at the edge of the close-range decision band
+  ---
+  duration_ms: 8.7982
+  type: 'test'
+  ...
+# Subtest: walking toward a throw-recovered Marcus can trigger a backstep in the normal tick
+ok 15 - walking toward a throw-recovered Marcus can trigger a backstep in the normal tick
+  ---
+  duration_ms: 43.8028
+  type: 'test'
+  ...
+# Subtest: the three combo contacts use distinct approved Marcus atlas poses
+ok 16 - the three combo contacts use distinct approved Marcus atlas poses
+  ---
+  duration_ms: 1.5333
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 15
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1873.7387

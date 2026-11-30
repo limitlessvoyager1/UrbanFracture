@@ -1,0 +1,14 @@
+PASS Route 74 all 21 enemies, both Fairways entrances, nine wrecks, and Slums handoff
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+4 !== 10
+
+    at renderRoute (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\route74-rebuild.cjs:114:10)
+    at async C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\route74-rebuild.cjs:200:48 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 4,
+  expected: 10,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

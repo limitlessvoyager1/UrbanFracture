@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "scope": "Versioned550 QA fixture corrections; not game/owner certification",
+  "priorReport": "reports242/runs/20261128T015353363Z-6e5bd69e/report.json",
+  "priorReportSHA256": "f130e9515487d1bb528294a8be3372ae545deb8bd313613e87cf88d2b308f602",
+  "mappings": [
+    {
+      "id": "direct-start-director-admission",
+      "original": "tests/direct-start-director-admission.cjs",
+      "originalSHA256": "4a640d35539d6a151233236a8ed87672fa37d9e86e1adfb1e5b77f08ba1fe78c",
+      "current": "tests/direct-admission550.cjs",
+      "currentSHA256": "cb589705d881d8da6c99ae8d6a9a688fdc4842c640fe9fc02281310df658ab24",
+      "command": [
+        "node",
+        "tests/direct-admission550.cjs"
+      ],
+      "reason": "Saito generic kick is rejected before admission; retain seven generic families and add actual Martial212 Saito admission plus explicit obsolete-action rejection.",
+      "failedLog": "reports242/runs/20261128T015353363Z-6e5bd69e/logs/direct-start-director-admission.log",
+      "failedLogSHA256": "303af6c55c81e329f3ae3491ef3e952f8456d71378e9a963588612789b135181"
+    },
+    {
+      "id": "qa460-contracts",
+      "original": "tests/qa460-contracts.cjs",
+      "originalSHA256": "ab0bc234bde09db0018da4a621cce15c9454b1abf49d3a675390188961c1f3e0",
+      "current": "tools/repair550/policy-contract.cjs",
+      "currentSHA256": "afa82aca9f93b759612666d3906bb60c97de08665f3f1424e1352476263ef054",
+      "command": [
+        "node",
+        "tools/repair550/policy-contract.cjs"
+      ],
+      "reason": "Honor existing explicit484 lab mapping; compare original pinned bytes through LF/CRLF only where exact original digest is recovered. Frozen originals and raw logs remain unchanged.",
+      "failedLog": "reports242/runs/20261128T015353363Z-6e5bd69e/logs/qa460-contracts.log",
+      "failedLogSHA256": "788176692f0846438f97b78ef5e7959891d9c5f1f782b8171323fd4948c41ef7"
+    }
+  ],
+  "gameCertified": false
+}

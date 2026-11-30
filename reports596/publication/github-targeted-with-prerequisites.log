@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: ground correction retains one uniform anatomical scale and floor anchor; later recovery, other costumes and protected owners delegate
+ok 1 - ground correction retains one uniform anatomical scale and floor anchor; later recovery, other costumes and protected owners delegate
+  ---
+  duration_ms: 2.1841
+  type: 'test'
+  ...
+# Subtest: texture cleanup removes disconnected registration fringe while retaining ordinary skin, blue, gold and inner opaque pixels
+ok 2 - texture cleanup removes disconnected registration fringe while retaining ordinary skin, blue, gold and inner opaque pixels
+  ---
+  duration_ms: 2.5451
+  type: 'test'
+  ...
+# Subtest: texture preparation never intercepts paint contexts or replaces the sprite dispatcher
+ok 3 - texture preparation never intercepts paint contexts or replaces the sprite dispatcher
+  ---
+  duration_ms: 1.075
+  type: 'test'
+  ...
+# Subtest: cached texture preparation preserves a complete body, input pixels and both facing transforms
+ok 4 - cached texture preparation preserves a complete body, input pixels and both facing transforms
+  ---
+  duration_ms: 341.6231
+  type: 'test'
+  ...
+# Subtest: faint compressed marker halos are removed without stripping blue cloth or opaque interior detail
+ok 5 - faint compressed marker halos are removed without stripping blue cloth or opaque interior detail
+  ---
+  duration_ms: 1.8735
+  type: 'test'
+  ...
+# Subtest: 593 registered rear hold uses equal-axis size compensation and measured sole/hand anchors only for Marcus
+ok 6 - 593 registered rear hold uses equal-axis size compensation and measured sole/hand anchors only for Marcus
+  ---
+  duration_ms: 2.8714
+  type: 'test'
+  ...
+# Subtest: 593 released rear-knee recovery retains only a previously owned visual pose, never reclaims the victim
+ok 7 - 593 released rear-knee recovery retains only a previously owned visual pose, never reclaims the victim
+  ---
+  duration_ms: 1.5404
+  type: 'test'
+  ...
+# Subtest: 593 unknown, interrupted, other-costume or never-owned knees cannot retain a grip pose
+ok 8 - 593 unknown, interrupted, other-costume or never-owned knees cannot retain a grip pose
+  ---
+  duration_ms: 10.3011
+  type: 'test'
+  ...
+# Subtest: 594 costume cleanup reaches enclosed transparent holes without deleting blue, gold, skin or interior colour
+ok 9 - 594 costume cleanup reaches enclosed transparent holes without deleting blue, gold, skin or interior colour
+  ---
+  duration_ms: 2.4109
+  type: 'test'
+  ...
+# Subtest: 594 alternate rear knee preserves its last legally owned visual body through released recovery, in both facings
+ok 10 - 594 alternate rear knee preserves its last legally owned visual body through released recovery, in both facings
+  ---
+  duration_ms: 8.2208
+  type: 'test'
+  ...
+# Subtest: 594 alternate visual recovery rejects unknown, interrupted, recaptured and costume-changed actions
+ok 11 - 594 alternate visual recovery rejects unknown, interrupted, recaptured and costume-changed actions
+  ---
+  duration_ms: 8.1927
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/446
+ok 12 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/446
+  ---
+  duration_ms: 73.8812
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/470
+ok 13 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/470
+  ---
+  duration_ms: 29.7969
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/504
+ok 14 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/504
+  ---
+  duration_ms: 22.0573
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/446
+ok 15 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/446
+  ---
+  duration_ms: 23.713
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/470
+ok 16 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/470
+  ---
+  duration_ms: 18.9073
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/504
+ok 17 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/504
+  ---
+  duration_ms: 17.9976
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/446
+ok 18 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/446
+  ---
+  duration_ms: 32.5344
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/470
+ok 19 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/470
+  ---
+  duration_ms: 31.7863
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/504
+ok 20 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/504
+  ---
+  duration_ms: 36.7361
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/446
+ok 21 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/446
+  ---
+  duration_ms: 36.8155
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/470
+ok 22 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/470
+  ---
+  duration_ms: 35.3149
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/504
+ok 23 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/504
+  ---
+  duration_ms: 34.9854
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/446
+ok 24 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/446
+  ---
+  duration_ms: 66.4974
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/470
+ok 25 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/470
+  ---
+  duration_ms: 60.387
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/504
+ok 26 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/504
+  ---
+  duration_ms: 64.395
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/446
+ok 27 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/446
+  ---
+  duration_ms: 66.9417
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/470
+ok 28 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/470
+  ---
+  duration_ms: 60.7929
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/504
+ok 29 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/504
+  ---
+  duration_ms: 59.3785
+  type: 'test'
+  ...
+# Subtest: 595 free primary must approach before waiting; support wait and protected primary recovery are preserved
+ok 30 - 595 free primary must approach before waiting; support wait and protected primary recovery are preserved
+  ---
+  duration_ms: 1.0839
+  type: 'test'
+  ...
+# Subtest: 595 fresh installed Native probes preserve all1872 action results
+ok 31 - 595 fresh installed Native probes preserve all1872 action results
+  ---
+  duration_ms: 98.4191
+  type: 'test'
+  ...
+# Subtest: 595 costume/facing captures bind the actual installed source and every output
+ok 32 - 595 costume/facing captures bind the actual installed source and every output
+  ---
+  duration_ms: 150.2283
+  type: 'test'
+  ...
+# Subtest: 595 sixteen actual released rear-knee renders retain costume/body without reacquiring a victim
+ok 33 - 595 sixteen actual released rear-knee renders retain costume/body without reacquiring a victim
+  ---
+  duration_ms: 0.7982
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/446
+ok 34 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/446
+  ---
+  duration_ms: 68.8866
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/470
+ok 35 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/470
+  ---
+  duration_ms: 31.6335
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/504
+ok 36 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/504
+  ---
+  duration_ms: 24.0377
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/446
+ok 37 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/446
+  ---
+  duration_ms: 18.8136
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/470
+ok 38 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/470
+  ---
+  duration_ms: 18.7807
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/504
+ok 39 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/504
+  ---
+  duration_ms: 15.4839
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/446
+ok 40 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/446
+  ---
+  duration_ms: 44.8715
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/470
+ok 41 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/470
+  ---
+  duration_ms: 32.6214
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/504
+ok 42 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/504
+  ---
+  duration_ms: 42.084
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/446
+ok 43 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/446
+  ---
+  duration_ms: 41.9888
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/470
+ok 44 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/470
+  ---
+  duration_ms: 36.1248
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/504
+ok 45 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/504
+  ---
+  duration_ms: 40.6287
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/446
+ok 46 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/446
+  ---
+  duration_ms: 70.1956
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/470
+ok 47 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/470
+  ---
+  duration_ms: 62.9982
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/504
+ok 48 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/504
+  ---
+  duration_ms: 73.3857
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/446
+ok 49 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/446
+  ---
+  duration_ms: 63.1933
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/470
+ok 50 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/470
+  ---
+  duration_ms: 60.5866
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/504
+ok 51 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/504
+  ---
+  duration_ms: 60.5148
+  type: 'test'
+  ...
+# Subtest: 595 separation respects walls rather than crossing them to clear the body
+ok 52 - 595 separation respects walls rather than crossing them to clear the body
+  ---
+  duration_ms: 27.8109
+  type: 'test'
+  ...
+# Subtest: 595 committed attacks, recovery and owned grapples cannot be repositioned
+ok 53 - 595 committed attacks, recovery and owned grapples cannot be repositioned
+  ---
+  duration_ms: 12.7495
+  type: 'test'
+  ...
+# Subtest: 595 downed-only eligibility excludes flights, synchronized grapples, death and other heroes
+ok 54 - 595 downed-only eligibility excludes flights, synchronized grapples, death and other heroes
+  ---
+  duration_ms: 7.716
+  type: 'test'
+  ...
+# Subtest: 595 actual natural Bruno knockdown clears before get-up without changing damage or down duration
+ok 55 - 595 actual natural Bruno knockdown clears before get-up without changing damage or down duration
+  ---
+  duration_ms: 2.6207
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1340.2964

@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+25640 !== 25100
+
+    at C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\uptown-rebuild.cjs:94:12 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 25640,
+  expected: 25100,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

@@ -1,0 +1,1578 @@
+{
+  "schema": 1,
+  "id": "qa484-current-contracts",
+  "catalogBefore": {
+    "commit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+    "sha256": "b9e81d24b96d8a3299f1251116404ebcf3983ce0dc612fb7cd460512b7f8e9f6"
+  },
+  "previousContractEvidence": {
+    "commit": "04c7c76bed3b400d1b0b6b09cde98d656f86dbd6",
+    "originalCommit": "1821f73e6c125936ed70ddb4505db9698c956d15",
+    "path": "qa/system242/contracts484.json",
+    "gitBlob": "093e7498d5a7853037c72b864454f03bc0064a30",
+    "sha256": "697be2f58d858998c3b988d6668577eb2c1b252b3bcefde05560b516643e22fe"
+  },
+  "retainedSuites": [
+    "qa483-guards"
+  ],
+  "upstreamTestChanges": [
+    {
+      "path": "tests/marcus-ai-rework.test.cjs",
+      "beforeCommit": "242b5bc96b499d0e7339329f1272fbba2066838a",
+      "beforeGitBlob": "cbcbc7ed81a5e0c5526210d8bd51a4a0d42e951f",
+      "commit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+      "gitBlob": "632ef418347c1ce3a285e354f8670f9c302f5d85",
+      "gitSha256": "6f1671fa656657fc739ab972a5ed0f034277c145cd17d9da3bc140c35f7af20c",
+      "sha256": "6f1671fa656657fc739ab972a5ed0f034277c145cd17d9da3bc140c35f7af20c",
+      "checkout": "none"
+    },
+    {
+      "path": "tests/jack-entry-input.test.cjs",
+      "beforeCommit": "242b5bc96b499d0e7339329f1272fbba2066838a",
+      "beforeGitBlob": "2c0094533c3e2f674f17a0006639e35d23f24ddf",
+      "commit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+      "gitBlob": "83e5badca5e59e5ee1f0f115263dead59a309fbb",
+      "gitSha256": "891529f57e8010e228b2b74d826e9c41d9add9b40aa57528fc04349ad7fa4012",
+      "sha256": "891529f57e8010e228b2b74d826e9c41d9add9b40aa57528fc04349ad7fa4012",
+      "checkout": "none"
+    },
+    {
+      "path": "tests/saito-offense.test.cjs",
+      "beforeCommit": "242b5bc96b499d0e7339329f1272fbba2066838a",
+      "beforeGitBlob": "b34397daf349fa20a485add5b7b079f36127db03",
+      "commit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+      "gitBlob": "886d05908a7d11f69e0b4373b25a692e26649add",
+      "gitSha256": "f3178db546cfa0e8d29acee2b5e671a420fc846c5eadf3a3f4f03b8de7ce6b2f",
+      "sha256": "f3178db546cfa0e8d29acee2b5e671a420fc846c5eadf3a3f4f03b8de7ce6b2f",
+      "checkout": "none"
+    },
+    {
+      "path": "tests/player-rise-input.test.cjs",
+      "beforeCommit": "242b5bc96b499d0e7339329f1272fbba2066838a",
+      "beforeGitBlob": null,
+      "commit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+      "gitBlob": "3c64d0b9968642576983f6ef6e3421e1329ed4ed",
+      "gitSha256": "c98f93b5474c7fa89919f33ebcb511eeef2b022eb731e5e457398c95706fe562",
+      "sha256": "c98f93b5474c7fa89919f33ebcb511eeef2b022eb731e5e457398c95706fe562",
+      "checkout": "none"
+    }
+  ],
+  "production": {
+    "receiptPath": "tools/qa484/published491.json",
+    "baselineCommit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+    "publishedSourceCommit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+    "sha256": "2dd00be9aac39a5f840e2fb1074cfed0504f0b29b9d543634e9d0d651b2d7f1f",
+    "files": 3356,
+    "negativePath": "dist/jack-taylor-data.js"
+  },
+  "bindings": [
+    {
+      "id": "orion395-native",
+      "previousCommand": [
+        "node",
+        "tests/orion395.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/orion395.cjs"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports395/native-tests.json"
+      ],
+      "generatedArtifacts": [
+        "reports395/native-tests.json"
+      ],
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "orion395-import",
+      "previousCommand": [
+        "python3",
+        "tests/orion395-import.py"
+      ],
+      "command": [
+        "python",
+        "tests/orion395-import.py"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "lab-scientists166",
+      "previousCommand": [
+        "node",
+        "tools/repair456/scientists.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa483/scientists.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "campaign224",
+      "previousCommand": [
+        "node",
+        "tools/qa242/run-prison224.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "campaign224"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports242/prison224-results.json"
+      ],
+      "generatedArtifacts": [
+        "reports484/campaign224.json"
+      ],
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "subway238",
+      "previousCommand": [
+        "node",
+        "tools/qa242/run-subway238.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "subway238"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "stadium237",
+      "previousCommand": [
+        "node",
+        "tests/stadium237.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/stadium237.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "security216-legacy",
+      "previousCommand": [
+        "node",
+        "tests/security216.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/security216.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "current216-legacy",
+      "previousCommand": [
+        "node",
+        "tests/current216.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/current216.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "broxton244-view",
+      "previousCommand": [
+        "node",
+        "tests/broxton244-view.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-regressions.cjs",
+        "broxton"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "worker-reaction246",
+      "previousCommand": [
+        "python",
+        "tools/qa481/worker-reaction.py"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-python.cjs",
+        "tools/qa483/worker-reaction.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports246/worker-reaction-components.json",
+        "reports481/worker-current.json"
+      ],
+      "generatedArtifacts": [
+        "reports246/worker-reaction-components.json",
+        "reports481/worker-current.json"
+      ],
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "weapon-proficiency249",
+      "previousCommand": [
+        "node",
+        "tests/weapons249.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/weapon-current.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "worker-regular233",
+      "previousCommand": [
+        "node",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-regular.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-regular.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "worker-heavy233",
+      "previousCommand": [
+        "node",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-heavy.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-heavy.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "worker-grabs233",
+      "previousCommand": [
+        "node",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-grabs.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-grabs.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "worker-integration233",
+      "previousCommand": [
+        "node",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-integration.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-integration.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "diagnostics307-input",
+      "previousCommand": [
+        "node",
+        "tools/qa242/diagnostics-history.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/history-current.cjs",
+        "input"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "orion-current-coverage",
+      "previousCommand": [
+        "node",
+        "--test",
+        "tests/qa242-orion-current.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/qa242-orion-current.cjs"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports242/orion-current.json"
+      ],
+      "generatedArtifacts": [
+        "reports242/orion-current.json"
+      ],
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "qa242-recovered-history",
+      "previousCommand": [
+        "node",
+        "--test",
+        "tests/qa242-recovered-history.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/history-current.cjs",
+        "history"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "orion387-hit-registration",
+      "previousCommand": [
+        "node",
+        "--test",
+        "tests/orion387-hit-registration.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/orion387-hit-registration.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "orion228-specials",
+      "previousCommand": [
+        "node",
+        "tests/orion228-specials.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/orion228-specials.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "reina393-published-render",
+      "previousCommand": [
+        "node",
+        "tools/qa242/reina393-render-audit.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "393"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports393/published-R.webp",
+        "reports393/published-L.webp",
+        "reports393/published-render.json"
+      ],
+      "generatedArtifacts": [
+        "reports484/reina393/published-render.json"
+      ],
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "reina394-published-native",
+      "previousCommand": [
+        "node",
+        "tools/qa242/reina394-render-audit.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "394"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports394/native-R.webp",
+        "reports394/native-L.webp",
+        "reports394/facade-join.webp",
+        "reports394/native.json"
+      ],
+      "generatedArtifacts": [
+        "reports484/reina394/native.json"
+      ],
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "reina395-native-contact-art",
+      "previousCommand": [
+        "node",
+        "tools/qa242/reina395-render-audit.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "395"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports-reina395/native-render.json"
+      ],
+      "generatedArtifacts": [
+        "reports484/reina395/native-render.json"
+      ],
+      "previousTimeoutMs": 600000,
+      "timeoutMs": 600000
+    },
+    {
+      "id": "reina396-native-preservation",
+      "previousCommand": [
+        "node",
+        "tests/reina396-site-native.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "396"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": null,
+      "timeoutMs": null
+    },
+    {
+      "id": "reina399-native-source",
+      "previousCommand": [
+        "node",
+        "tests/reina399-native-preservation.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "399"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 900000,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "reina399-costume-native",
+      "previousCommand": [
+        "node",
+        "tools/reina-royal-uniform/verify.cjs",
+        "reports-reina399/costume-native.json"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "costume",
+        "reports484/reina-costume-native.json"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports-reina399/costume-native.json"
+      ],
+      "generatedArtifacts": [
+        "reports484/reina-costume-native.json",
+        "reports484/reina-costume-native.json.blend.json"
+      ],
+      "previousTimeoutMs": 900000,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "chinatown235-legacy",
+      "previousCommand": [
+        "node",
+        "tests/chinatown235.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/chinatown235.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown235-view-legacy",
+      "previousCommand": [
+        "node",
+        "tests/chinatown235-view.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/chinatown235-view.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown235-campaign-legacy",
+      "previousCommand": [
+        "node",
+        "tests/chinatown235-campaign.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/chinatown235-campaign.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "district443-package-verify",
+      "previousCommand": [
+        "python",
+        "tools/district443/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports443/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "route74-rebuild-current",
+      "previousCommand": [
+        "node",
+        "tests/route74-rebuild.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "route"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "routes444-render-state",
+      "previousCommand": [
+        "node",
+        "tests/routes444.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/routes-current.cjs"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports444/render-state.json"
+      ],
+      "generatedArtifacts": [
+        "reports444/render-state.json"
+      ],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "routes444-package-verify",
+      "previousCommand": [
+        "python",
+        "tools/routes444/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "slums337-current",
+      "previousCommand": [
+        "node",
+        "tests/slums337.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/slums-current.cjs"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "routes445-package-verify",
+      "previousCommand": [
+        "python",
+        "tools/routes445/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports445/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 180000,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "hospital421-frozen-render",
+      "previousCommand": [
+        "node",
+        "tests/hospital-rebuild.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "hospital"
+      ],
+      "previousGeneratedArtifacts": null,
+      "generatedArtifacts": null,
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "levels446-package",
+      "previousCommand": [
+        "python",
+        "tools/levels446/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports446/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "hospital447-package",
+      "previousCommand": [
+        "python",
+        "tools/levels447/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports447/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "levels448-package",
+      "previousCommand": [
+        "python",
+        "tools/levels448/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports448/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "levels449-render-state",
+      "previousCommand": [
+        "node",
+        "tests/levels449.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "levels"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "levels449-glass",
+      "previousCommand": [
+        "node",
+        "tests/levels449-glass.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "glass"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "industrial449-frozen",
+      "previousCommand": [
+        "node",
+        "tests/industrial-rebuild.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "industrial"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "levels449-package",
+      "previousCommand": [
+        "python",
+        "tools/levels449/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports449/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "levels450-package",
+      "previousCommand": [
+        "python",
+        "tools/levels450/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports450/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "levels451-package",
+      "previousCommand": [
+        "python",
+        "tools/levels451/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports451/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "levels454-package",
+      "previousCommand": [
+        "python",
+        "tools/levels454/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports454/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "remaining455-package",
+      "previousCommand": [
+        "python",
+        "tools/remaining455/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports455/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair456-package",
+      "previousCommand": [
+        "python",
+        "tools/repair456/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports456/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair456-scientists",
+      "previousCommand": [
+        "node",
+        "tools/repair456/scientists.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa483/scientists.cjs"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair456-fixtures",
+      "previousCommand": [
+        "node",
+        "tests/repair456-fixtures.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/fixtures-current.cjs"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "qa460-contracts",
+      "previousCommand": [
+        "node",
+        "tests/qa460-contracts.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 120000,
+      "timeoutMs": 120000
+    },
+    {
+      "id": "qa460-door",
+      "previousCommand": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "qa460-door"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "qa460-door"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "qa460-preservation",
+      "previousCommand": [
+        "node",
+        "tests/qa460-preservation.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/door-history.cjs"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "qa460-package",
+      "previousCommand": [
+        "python",
+        "tools/qa460/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports460/package-verification.json"
+      ],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair461-gates",
+      "previousCommand": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair461-gates"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair461-gates"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair461-preservation",
+      "previousCommand": [
+        "node",
+        "tests/repair461-preservation.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "461"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "audit472-preservation",
+      "previousCommand": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "audit472-preservation"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "audit472-preservation"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "audit472-package",
+      "previousCommand": [
+        "python",
+        "tools/audit472/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair476-preservation",
+      "previousCommand": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair476-preservation"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair476-preservation"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair476-package",
+      "previousCommand": [
+        "python",
+        "tools/repair476/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 360000,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair477-preservation",
+      "previousCommand": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair477-preservation"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair477-preservation"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "repair477-package",
+      "previousCommand": [
+        "python",
+        "tools/repair477/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 180000,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair477-sprites",
+      "previousCommand": [
+        "node",
+        "tools/repair477/capture.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-regressions.cjs",
+        "sprites"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports477/visual/press-0.png",
+        "reports477/visual/press-0.94.png",
+        "reports477/visual/press-1.03.png",
+        "reports477/visual/press-1.12.png",
+        "reports477/visual/press-1.3.png",
+        "reports477/visual/press-1.6.png",
+        "reports477/visual/press-2.1.png"
+      ],
+      "generatedArtifacts": [
+        "reports484/repair477-visual/press-0.png",
+        "reports484/repair477-visual/press-0.94.png",
+        "reports484/repair477-visual/press-1.03.png",
+        "reports484/repair477-visual/press-1.12.png",
+        "reports484/repair477-visual/press-1.3.png",
+        "reports484/repair477-visual/press-1.6.png",
+        "reports484/repair477-visual/press-2.1.png"
+      ],
+      "previousTimeoutMs": 90000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "repair478-floor",
+      "previousCommand": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair478-floor"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair478-floor"
+      ],
+      "previousGeneratedArtifacts": [
+        "reports479/visual/open-press.png"
+      ],
+      "generatedArtifacts": [
+        "reports479/visual/open-press.png"
+      ],
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "repair478-preservation",
+      "previousCommand": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair478-preservation"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair478-preservation"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "repair478-package",
+      "previousCommand": [
+        "python",
+        "tools/repair478/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 180000,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair479-preservation",
+      "previousCommand": [
+        "node",
+        "tools/qa481/bridge.cjs",
+        "repair479-preservation"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair479-preservation"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "repair479-package",
+      "previousCommand": [
+        "python",
+        "tools/repair479/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 180000,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair480-preservation",
+      "previousCommand": [
+        "node",
+        "tests/repair480-preservation.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "480"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 180000,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair480-package",
+      "previousCommand": [
+        "python",
+        "tools/repair480/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 180000,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "qa481-production",
+      "previousCommand": [
+        "node",
+        "tests/qa481-production.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "qa481-contracts",
+      "previousCommand": [
+        "node",
+        "tests/qa481-contracts.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 300000,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "repair482-preservation",
+      "previousCommand": [
+        "node",
+        "tests/repair482-preservation.cjs"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/repair482-current.cjs"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 180000,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair482-package",
+      "previousCommand": [
+        "python",
+        "tools/repair482/verify.py"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 180000,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "qa483-guards",
+      "previousCommand": [
+        "node",
+        "tests/qa483-guards.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "previousGeneratedArtifacts": [],
+      "generatedArtifacts": [],
+      "previousTimeoutMs": 180000,
+      "timeoutMs": 180000
+    }
+  ],
+  "addedSuites": [
+    "qa484-contracts",
+    "qa484-contracts-history",
+    "qa484-history-current",
+    "qa484-guards",
+    "qa484-scenes",
+    "qa484-preserved-consumers",
+    "qa484-package"
+  ],
+  "frozen": {
+    "qa/system242/contracts460.json": "42c7446646aca887a56b57f2076837f8c0d028a0960d879b1c6071633491fbd8",
+    "tests/lab-fighters166.cjs": "77ce93cb83a4d6381ba69c72f65c1ec8d9b77174907866f58b75a7b9aeba77cb",
+    "tools/repair456/scientists.cjs": "6ebe986fc70032e660d74d6ea7c662160b91bd16828398c66e486f116bb336b9",
+    "qa/system242/frozen460/lab-scientists166.log": "df77a70d5339961ee2d29e35d2f3b99e20fc171c1f5bfc1faac33181f6c0a2de",
+    "tests/home339-replay.cjs": "c77e4cda47801b85e897e8e8cb514b7a00e87f1b169e87226e1f63df018d1bb8",
+    "tools/repair456/home-replay.cjs": "f65785dd586e53c35622ce5fdb93e526ded82d3e72f76a29fca1857a9e289d95",
+    "qa/system242/frozen460/home339-replay.log": "24bbff8b204e7d7e6d6af4a22aa9e37336c1d7e6d993ccd93a5cfd3224e2b555",
+    "tests/remaining455-uptown.cjs": "9d1d1c8d5f99c741724eea800c401303e6cba8a209e4c7c0e53eead182e3aaad",
+    "tools/repair456/uptown-current.cjs": "fc358c416c8b9cae2e4f7b1cd7bb1192bc21dddacbe91f68f31ac0750adccece",
+    "qa/system242/frozen460/remaining455-uptown.log": "f5c5b1ff1669486674d2f46ebcd09befb8cff172ef7db482b327c08336b9e7c9",
+    "tests/uptown-rebuild.cjs": "052843a26ed19f36f7079d1391865b8fe63327c0d931880f6e67e2840d79fb89",
+    "tools/repair456/uptown-native.cjs": "8a3e9062cd47be43d922234be5e1fb61af11583eb4ab1fdbf410c60f7c19f252",
+    "qa/system242/frozen460/uptown455-native.log": "47012a40814b7f502b450327996e944599402e3f01a0f1fe10251b15d714fb40",
+    "tests/lab-workers165.cjs": "ac9abd3de2e74fa1ca39efa05116acfd19a99158e4cd626048bf22d03b584a34",
+    "tools/repair456/worker-ground.cjs": "5f23c7f845ca0f588bb91942ef6b9ce84f721b99ab4f6f46b14ec115adb8e06d",
+    "qa/system242/frozen460/lab455-workers.log": "f53ce0acb8c6c5530b21367f212cba137a577d051afb0a3750c941fc1e6a35ab",
+    "tests/park158.cjs": "dcc24fe6c11865dac168d09ceac3a37dfcb3804e07bd2c49f1aaa52abcfb9969",
+    "tools/repair456/park.cjs": "4fe79ba8cc902dc08b1d5ed827dabf335fc9210becd77b860d826e09c97d27cb",
+    "qa/system242/frozen460/park455-frozen.log": "ec1c29a506d2f24ff6b26a3049d79b1ccdd3918334dc3bd8c36e3cf18371ddcb",
+    "tests/controller144.cjs": "08eaf1db894d1d5328e14c0f8e7559e1a2f1e955886068f7b679fff3681c1672",
+    "tools/repair456/controller.cjs": "7b4aac458e1dec0af34712f66b6fc36af26c1e510d7cbf7d9ecca6069fafcbe0",
+    "qa/system242/frozen460/controller455-frozen.log": "6280aac088283338a7c2d6caa2cf579897ffbc88f09959ddb578457f2713f0bc",
+    "qa/system242/contracts481.json": "03de66fc7883cf8ddebc75c40b7a21bfda98aeaf4602083d17d9471f1d9a6ad7",
+    "tests/workers233-fixture.cjs": "104ca0d210d3b8376b87af4cd973e3d759890225b1671608d6b48ee9660fed59",
+    "tests/docks231-fixture.cjs": "2815d89f6b0cc3f8a79946c93886a3248ffa72c01ab628631d1b7488845fe86f",
+    "tests/prison224-fixture.cjs": "f48bdca4fee0383376629c37e13d9f7c8408d321e6112704a6add21e0ddab904",
+    "tests/grab223-fixture.cjs": "8c5bbaac63a02ae266422847f03c0bd14c723303ecf68643659dceff0e9df021",
+    "tests/encounter222-fixture.cjs": "747ce7ec4bb0e45f160e0f7036bfbb42d87f49ce697c9065791d3d49f48dd5e3",
+    "tests/orion205-foundation.cjs": "5221f3ae27060cf5df8bdc604cfcb14e419d347f5c12f76d08d2e60cc0018433",
+    "tests/metadata342.py": "15c4e10f698f1f48dd08b48d22218381eac27946ba5e0c025d2ae6cb01b05bc1",
+    "tools/resolution342/data.cjs": "edec3e46c6dfc24b1929a34366529b78ea7c3383be94e3a35cbc343937e981e9",
+    "qa/system242/workers246-reference.json": "125302204b18537e2caee667583b48b6bb16ea0518353e91b6eadaf923b1e4fd",
+    "reports246/worker-metadata-corrections.json": "54d9abc5c8130579fda61c07c8b225f0bdea1470b6b80228433ce29aefb54335",
+    "reports478/worker-import.json": "8fe17e845531197c1465e3295275891b409527a64d93776a2f131d1e7ad25ff2",
+    "tools/qa481/workers.cjs": "707ca1e355a2aa43ceaf0922b7f59336e6965cb8a8728f56abc5461da8411183",
+    "tools/qa481/worker-suite.cjs": "eaa0fd869d2ac539e31dbd96bddf8b709eff217a7418798bf4ec7cb73c6a6ea5",
+    "tools/qa481/worker-reaction.py": "b2a6042e4baf20ff81b3cbab79d373d7da14a0f14b7a696c8c69e76144cc259a",
+    "tools/qa481/replay.cjs": "ea65aeaa22dd50991eb3e7a8dc8f5ac2839abae7bfa0e3e0ff792db81c23c866",
+    "tools/qa481/bridge.cjs": "8ff9028667496893742bd271aaeb26d45448ffcfe069c0b2ba4ae6092480d7db",
+    "tools/qa481/floor.cjs": "b5bb22e0d0e1d6e664291d9e4ea603a34c7f389fc4ea4d70eb12f3bf972c1788",
+    "tools/qa481/portals.cjs": "1188f132bbfa53c5350d31350e3b3a2bdbc6797ff3da25ef4dc3f3a3963627b0",
+    "tools/qa481/preserved.cjs": "e0010f84dd026e1431dc4cce4ffdad4158ac40605b02dba4f1e88d37740759b5",
+    "tools/qa481/production.json": "c7b6ced36fd6d882f6a11afcbc3eadd07fae81ccaa5b7dde0f8ade3997988d03",
+    "tools/qa481/verify-origin.cjs": "c3f74a59e1084bd52453023e9dab71df7ff1c3839c9780493ea7ce39e02ad901",
+    "tests/workers233-regular.cjs": "18be7570bb20a6b94cd322b31fa0dc8feea78227c3c3b145c9c3a06026f6d7b0",
+    "qa/system242/frozen481/worker-regular233.log": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4",
+    "tests/workers233-heavy.cjs": "297e32df0bdd43d916d53d17212b68131ccf86d6963407010ff21d81242b9b0a",
+    "qa/system242/frozen481/worker-heavy233.log": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4",
+    "tests/workers233-grabs.cjs": "b4b16e7fa92e6afb4ce745cbb24848763e88840f7623f5c0ffaa35ae1fa492fa",
+    "qa/system242/frozen481/worker-grabs233.log": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4",
+    "tests/workers233-integration.cjs": "7031c12a7c2995bff4d37210623dba8397c9249dd1009c7d87a86f6dc899ea0c",
+    "qa/system242/frozen481/worker-integration233.log": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4",
+    "tests/worker-reaction246.py": "227eb8b28d9d6ab6e60821ef9ad6081c86864d7e2fd1b6ab2c8e8f56af51a872",
+    "qa/system242/frozen481/worker-reaction246.log": "08dc1479366b62ea560e7741d8a30a3d65affbbf1dfefa49b566fe34d34aa7d1",
+    "tests/qa460-door.cjs": "20dad165f2d43a93f03d077339bc537ce0ab700680fbae0d76ab291ac0a6f99f",
+    "qa/system242/frozen481/qa460-door.log": "b598cd51bf4474adbb658084b78dfa437ce9eda5bcf53c3a7d167776684f0681",
+    "tests/repair461-gates.cjs": "51030aa76768545debc420bdd23fc3c4e6c4e30e95c51e8f6a43114f5a7f62d9",
+    "qa/system242/frozen481/repair461-gates.log": "9c6ca7584ea08ddb5d5015b1548d6b8623ccb1c46a35a4e0fed72841ea174bb7",
+    "tests/audit472-preservation.cjs": "bd1335c5be6f187038d3b81f53c6fc8762372b443881d25954963b2742d0871a",
+    "qa/system242/frozen481/audit472-preservation.log": "c311f79c7c494feeb0f69ba0191c23f5ec1fbd964d1445c491e7d212fe3cdc0f",
+    "tests/repair476-preservation.cjs": "2e34e2372ac000bd7d4a22700397891ed2ca5247a197f467212b1cb4391c115d",
+    "qa/system242/frozen481/repair476-preservation.log": "33319cbadfe06bbc13aae6517c07395eea589cf6311abf7e259f2ca0579b7f0c",
+    "tests/repair477-preservation.cjs": "caefeff36c670fc4eb6f65d2c3840775a94b6a6a0140ddd80512057a659cf324",
+    "qa/system242/frozen481/repair477-preservation.log": "3a515672b8acdfc1488ed9a8d6f00c0e1ff176e9ab84820ecb1ae5e3f3ebb7ac",
+    "tests/repair478-floor.cjs": "db62144fbf40515bf48fd9959cb67b19a1c93e9fe44e6d08911c1fef14f88a5f",
+    "qa/system242/frozen481/repair478-floor.log": "e2efcdfbd38596b4a6ffc33e20686d0f739fc2ccbf1fdf24d94f966cbd1a78e8",
+    "tests/repair478-preservation.cjs": "e264d0b0f71dd4c9ccb8934b2f1c3a6477d2280680354eadd75aacba8f606398",
+    "qa/system242/frozen481/repair478-preservation.log": "bac4f07695daaec3edb14a07a6dee355587cfc3b56dfc13a27f54af5f563e16b",
+    "tests/repair479-preservation.cjs": "fa04903db791d306e566165f2a98714084e7c89ac27032ee8462b02a1021258c",
+    "qa/system242/frozen481/repair479-preservation.log": "6b8008b3243392ce23543072dc76295b10f25ca772fa68107304bc0564daf7f2",
+    "qa/system242/contracts483.json": "9078d7783b67fbfb57c9402f9df14646d1c4b74ce6068f1f470967b42b1d4c2c",
+    "tools/qa483/contracts.cjs": "8f3f4e9e40c93f70af129c57ba0756b4ecd26a6fd43a5113dd5bb7c5c8a82fcc",
+    "tools/qa483/current.cjs": "b86b6d0e58b69680b5a3b91db4a8210df0cfa9c36d9c3e522a7fa8a19a9e5d49",
+    "tools/qa483/preload.cjs": "d7f4f1ab3396bbc1b56006f824993436b9a30cc3bbe1be83bcc989601e12979c",
+    "tools/qa483/preserved.cjs": "ec2a11c263f2738e5752a568a4e28ef0bf2f02b5659c55813c9f3e3d2054f979",
+    "tools/qa483/production.json": "5504d3d347ebe2e2974ec281dea536f22b62ee8f081fb9d83f4579cf70dc1a16",
+    "tools/qa483/scientists.cjs": "bc6b6b5a446967a72db93e8747dfd82137e0779937a54890cf9f6b9fbc0bc19c",
+    "tools/qa483/verify-origin.cjs": "1c8ec15632c24e520fccd1267c3ff3207c0ef75832485fb44903e64b6dcfc229",
+    "tools/qa483/worker-reaction.py": "12fc1abe6eea8608587fae80b5a9b282e09bef9967dfa0b86320cce95f3c92d8",
+    "qa/system242/frozen483/lab-scientists166.log": "afc6bc97a3c53ed5a3ac4154ff7713272533c324025d740e896fc0260f2b9e3b",
+    "qa/system242/frozen483/fighter-render-prerequisites.log": "9ad8d3cc7fb29ff5ccdd12482e44737446a46a5c6462919f8f22cf51d5c95daf",
+    "qa/system242/frozen483/qa481-production.log": "c584b1e27c034b96f886b8f44ce20b73b209abad0d223965960dcea794c4667d",
+    "qa/system242/frozen483/qa460-contracts-current.log": "55b9ea33d850b87bc5bc90b55c3935cd90f9b3d1aeb4e39151351d423d2fbc20",
+    "tests/qa481-production.cjs": "92c7608aaf180fc943dd43b943ad68b07f2a36871560c3f79d2a42a59730f7f2",
+    "tests/qa481-contracts.cjs": "d9730f99a1f3085cecdbc0be32b1aeebff9a9850e40da8185f7d726b0b2f19f4",
+    "tests/qa483-guards.cjs": "01f8f468a0a41fa7a56e812a398a23da3c660d9bf373cad7c84c71ea77deef77",
+    "tests/qa460-contracts.cjs": "6dba7f8b8649cd8a0405f9d7d1e4a7c656428cd64b9e65914ccec7f46b5f8a34",
+    "tests/qa242-policy.cjs": "6fb27b435a87085f29ace154223f1d958f2120451857457aa11fd1b6a514e505",
+    "tools/qa460/filesystem-containment.cjs": "4e1ce7fa8486d5ff49e158f73634f9f42c4db4e75ded2af8c58b041ed222789d",
+    "tools/qa460/policy.cjs": "4fd2a5b9a7733209090562328cdd10b3030456d95ecf93e70bf3d28be0c398de",
+    "qa/system242/frozen484/manifest.json": "013788e8d8d2b2ba5aed36ad1e19879813eb61358773927774bf6781105d961d",
+    "qa/system242/frozen484/report.json": "5cb4c4eaca84d61140cc57c857f1afb2f2efbea99e900ebd4c8dbf602a4e72ee",
+    "qa/system242/frozen484/logs/orion395-native.log": "98bbe699ffcd7b696a304c689a39e311c69e3ceecfe39428dd70da96221ffe35",
+    "qa/system242/frozen484/logs/orion395-import.log": "c61f6d396aa45851df98a1b632b9f39815316b3800aa8b9a38bb9a977aa4919f",
+    "qa/system242/frozen484/logs/campaign224.log": "4698c9166517f49a24c8d1b76aee6d14b136b38da4a02f1249d2f17bacd995ab",
+    "qa/system242/frozen484/logs/subway238.log": "24d8a5257aa10d38db9823dd8fb7f121061f270d77410ec6ab3a7b8bb7b09fa6",
+    "qa/system242/frozen484/logs/stadium237.log": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4",
+    "qa/system242/frozen484/logs/security216-legacy.log": "7f3f5c27487d1a6f9d96082a35c42048ddf25ae6c36aeaa3d54c284b1cb8b6b0",
+    "qa/system242/frozen484/logs/current216-legacy.log": "cdd8fa5c58ec457d23ed141ff35ed0c5c7044e4375ed7d8317e036d26a72e4db",
+    "qa/system242/frozen484/logs/broxton244-view.log": "925aa2738330a94511d797a5c6d9677c3efcf46ea1c1b6541ec81730742b0cc1",
+    "qa/system242/frozen484/logs/diagnostics307-input.log": "4973cee42cdd3b42c605ec51263343aa915fe58c45a30f37c9a9f1b9eeb5daa3",
+    "qa/system242/frozen484/logs/orion-current-coverage.log": "fb16f51b475ef7d0d97d9710d4c6fc661f5e7f95c9cc0dcfc695a1c892fc7290",
+    "qa/system242/frozen484/logs/qa242-recovered-history.log": "3128a9e6a85a014d7e82b3515b8a0a14db21513375088f7f96a1abd9abc8b9f3",
+    "qa/system242/frozen484/logs/orion387-hit-registration.log": "006d47470db900e295f8f24593b876d5485a3c5000ee6e6f3a783089e2b82f00",
+    "qa/system242/frozen484/logs/orion228-specials.log": "8a8e75481430081ffff50dd1ab90c89a3b31e1db827f3374fe7c46f344369477",
+    "qa/system242/frozen484/logs/reina393-published-render.log": "1c70ef705fcb2cf80e3abe04f5300a6d1e2b41a35798f9549222277ce0a0a145",
+    "qa/system242/frozen484/logs/reina394-published-native.log": "ee576ffb774aadf587b5ef0c48e1705160964bd87f6137cb981be6f9d5be65a0",
+    "qa/system242/frozen484/logs/reina395-native-contact-art.log": "3a4b1d7210607ea93a8e38fcd9bc47ee17bc55bee10f533781a06166e7e4fa0f",
+    "qa/system242/frozen484/logs/reina396-native-preservation.log": "ab341339bf89545bebb7ad32faf9c10bfa74ff89fbceba7b47bf63d9b750604a",
+    "qa/system242/frozen484/logs/reina399-native-source.log": "9300c3bb2081d81ad66a09f3671f8ceb6f6f33eda86bbc202f4ba4e72c957f30",
+    "qa/system242/frozen484/logs/reina399-costume-native.log": "718f101427ee1f4ea70c935e9cd5ba7a55838a7b987e026b78247a5b9a152b88",
+    "qa/system242/frozen484/logs/chinatown235-legacy.log": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4",
+    "qa/system242/frozen484/logs/chinatown235-view-legacy.log": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4",
+    "qa/system242/frozen484/logs/chinatown235-campaign-legacy.log": "ccfbb30a749f0941d1a1e50de07cde21cd877423b9d03e7cb4fcf4aa4ea608b4",
+    "qa/system242/frozen484/logs/district443-package-verify.log": "957ca851924e6c7b086590ed401dbc67dbcd8dcf91df3ea8e39db9e500313de5",
+    "qa/system242/frozen484/logs/route74-rebuild-current.log": "0e191ef049a73e55f9a8537167df2dad6ad806e6b156eac6ae022a3590f20790",
+    "qa/system242/frozen484/logs/routes444-render-state.log": "e7f89e9fb983941067319dddf7ac4a5b14889e566ac37c5bf0c0dfa6980092c9",
+    "qa/system242/frozen484/logs/routes444-package-verify.log": "a0d4d5b6fce0c6c85f50b16f217e929bbef25693f4705214c15ae3072ab8d718",
+    "qa/system242/frozen484/logs/routes445-package-verify.log": "bda8c8554e861c08893e21cad92184ce2c9511a48c2298f7a8ca3ee0e21be7d1",
+    "qa/system242/frozen484/logs/hospital421-frozen-render.log": "15bd530544ccf491dac101625312c2aee4e8ffa766afb84c2e8c73846b8a4f7d",
+    "qa/system242/frozen484/logs/levels448-package.log": "cd7d8705047afc266242684de3cf824e9e8fe6a358aacf074a13223e1dd2bd55",
+    "qa/system242/frozen484/logs/levels449-render-state.log": "1e3ba6f8e212cc5a4e0bd538ca33e767b913b553f3bdea31ec35d593b3257a4c",
+    "qa/system242/frozen484/logs/levels449-glass.log": "3bf280515dfdafaaa9a3409c590198d74eebbf146e8e82e19ad8ae274f9ac288",
+    "qa/system242/frozen484/logs/industrial449-frozen.log": "ebc9230e3046401263aaaf44d44bfc34b99409c50795d96d74f837735cfd8677",
+    "qa/system242/frozen484/logs/levels449-package.log": "66b840be2d60efbc3cbf1c601a08cb5b34577c37ede06b61cdfe66dac9717156",
+    "qa/system242/frozen484/logs/levels450-package.log": "a2950a450cb27cd18370e7911dca80c79b0eb1cf1fb632c72df1cf36c5187b3c",
+    "qa/system242/frozen484/logs/levels451-package.log": "4bf1596627b91e71f98fd41e4f93a81a23b05e73b20e12e716894a82e1fa10cf",
+    "qa/system242/frozen484/logs/levels454-package.log": "c5c8717d13a1b5e08587ec92cfb8d15c213813af46c02a1bde1996d261dd9ea4",
+    "qa/system242/frozen484/logs/remaining455-package.log": "c813292f70c58de3d6e552cb8ea49a553db1059cb361cfed53146f6a76965ea6",
+    "qa/system242/frozen484/logs/repair456-package.log": "adf96f53e1e19c052dff3396469c0e797a88a0f90a28028b506776d37f1e3fcb",
+    "qa/system242/frozen484/logs/repair456-scientists.log": "afc6bc97a3c53ed5a3ac4154ff7713272533c324025d740e896fc0260f2b9e3b",
+    "qa/system242/frozen484/logs/qa242-filesystem-containment.log": "eb6d8dec51345e5e0a9ac51697b8574b3bc49791adb6d62044e3b669d0be2dc5",
+    "qa/system242/frozen484/logs/qa460-preservation.log": "5c9bd0dcb5a1324bae259ee98c6f824e3d5179d6966b5149e02806be0b923ca8",
+    "qa/system242/frozen484/logs/qa460-package.log": "deb8abb59aff1a53306401ee137cb2bd21f181faaa454d6889d26a8542733298",
+    "qa/system242/frozen484/logs/repair461-preservation.log": "5a477110542b2a55cec14c0259658e2723ec5bc623e5852d29a73a6a6b32d250",
+    "qa/system242/frozen484/logs/repair477-sprites.log": "24a12fb55b3ddb41ed719a6132a372964ef8321cb618e3c25d38057484911e70",
+    "qa/system242/frozen484/logs/repair480-preservation.log": "47e9bf0e9348925ab5035f4d58aaa8c7f96781874e87ae02704c09a25a70de54",
+    "qa/system242/frozen484/candidate4f/manifest.json": "3b747cdc095aeb4c26276921f811ce1d01a5349285d163931488f711d4bc4b09",
+    "qa/system242/frozen484/candidate4f/report.json": "37408ceabc2c42453055d193ff5ed58fb97263f6d2bbcffad2d308c0dcf86565",
+    "qa/system242/frozen484/candidate4f/run-context.json": "4d90929166bb75e7c2702fdb03c0c36785d0f5726e2e854c8f980de4a223d736",
+    "qa/system242/frozen484/candidate4f/logs/weapon-proficiency249.log": "7c32d930f4bfbfabc532ad430e9ca623d512b65cbe6266b52160dc35939f8b15",
+    "qa/system242/frozen484/candidate4f/logs/routes444-render-state.log": "e7f89e9fb983941067319dddf7ac4a5b14889e566ac37c5bf0c0dfa6980092c9",
+    "qa/system242/frozen484/candidate4f/logs/slums337-current.log": "7e6558058415aa3609e34b02c23be8cba92a0e4fa2b6fe558a0fda9c0b76d795",
+    "qa/system242/frozen484/candidate4f/logs/repair456-fixtures.log": "b3f2688b8fe1140278a13c504361ce64b48eebc42823a44e8b5b6a10d89f87c8",
+    "qa/system242/frozen484/candidate4f/logs/qa242-filesystem-containment.log": "eb6d8dec51345e5e0a9ac51697b8574b3bc49791adb6d62044e3b669d0be2dc5",
+    "qa/system242/frozen484/candidate4f/logs/qa460-preservation.log": "e01339db657bddf9b959922d7b0c0b918c802ad9e2aa3912176cb32da553f352",
+    "qa/system242/frozen484/candidate4f/logs/repair477-sprites.log": "92180a87bd0dd4b1e0b7c847cb953af8a5f4a48b6025cf64ac63564cb274350b",
+    "qa/system242/frozen484/candidate4f/logs/repair482-preservation.log": "a09fc18e44bcd9a3278be17272eaf892af99092f4d4667cec3764c706f798846",
+    "qa/system242/frozen484/current491/manifest.json": "43c2cc6444b0d38e26978c46a7566d60b663034ce285d00b6ce4a7565dd31753",
+    "qa/system242/frozen484/current491/current216-legacy.log": "e86de756a444b0d7481c4ec99d1abd77015ed9af0ef1ac92750961d0896b355d",
+    "tools/qa484/production.json": "69dc4798f813e19344771e6810748ec2ac906dbbf55106c51f97dcfb57e67ac8",
+    "tools/qa484/published483.json": "5383c1ff8256bbb06063ce86cf810a52badfab2ebe3bc59ccaf45f000d413415",
+    "tools/qa484/published485.json": "ccaf684d2f6cb518d928e158ae9bf0c786aea575586d85c8034cf2c4f7171969"
+  },
+  "implementation": {
+    "tools/qa484/contract-adapter.cjs": "2c3c798d37ccf6b7ab4fbc4b3de44c1233434a3ae2d58b832a92fa9a7328fd9b",
+    "tools/qa484/contract-controller.cjs": "53c5466b081e8e4ca96e20e3c5cd6be1192e1fbf6e512725023b7bff88479163",
+    "tools/qa484/contract-inventory.cjs": "05d5da39de65dbc4d659b0649a476cf8b608afc565ba5028d81f5ad81d06ffc3",
+    "tools/qa484/contract-notes.txt": "f1797644ef184bf662c819abf5c1a765e2ed48274e40f92af8be4127b931202a",
+    "tools/qa484/contract-pins.json": "a822393027079844d598d168a966df3e5410ac079b2da91f8f9d617ea14b282c",
+    "tools/qa484/contract-preload.cjs": "da9bda408abc984a342bb631098911cc4fa2d27d865590126833e367539e421a",
+    "tools/qa484/contract-python.cjs": "e58ee44efee2b7b1b04b27d3e092c70e30fe731babc9e3d25a1a9b42f74e0f42",
+    "tools/qa484/contract-run.cjs": "30b69c835e0097cae8a49a63c8711a19791e9eb94bbf0194042b938cf1cd7f43",
+    "tools/qa484/current.cjs": "b24bff50a1110ad935dd9d33234c930cc381718f5570fcb591279e0bb3a0bc12",
+    "tools/qa484/door-history.cjs": "49eba727bd19a74aa61fe26c24f619dfe22b4d08a937e81748a4b06778989b38",
+    "tools/qa484/fixtures-current.cjs": "1bf95d4b6f73cd44c9c25b74d175c47a1b6b9f40f46c1e2407a577d173b8e0d0",
+    "tools/qa484/history-current.cjs": "7fdee4d4e555ae06677e1a836bce30fdf48e9ce5ac8f0d7c3d65eebdc46f20dc",
+    "tools/qa484/package-build.py": "ceb456ab00586a4067d8d54f9e3a5c6fdf4a86bb35160ba4d4c7776ab965bcda",
+    "tools/qa484/package-contract.json": "54de8eca91d251ef5b7d333dfa8e18e4f55fdcc695419f93a3a5ccd71df5f374",
+    "tools/qa484/package-verify.py": "ce8f30004e225db985105643ad4b0805a1b7a57669d48e1681eaf360906c929b",
+    "tools/qa484/preload.cjs": "19d8bb866b7171b52352a1faf644244aa10c4e8b21187da2f365b3b6a841fbcc",
+    "tools/qa484/preservation-current.cjs": "0dee0e24defbc74a330d2858ed87b3aeb2d445ebb45f8d01b13d58a4e53ccb3f",
+    "tools/qa484/preservation-pins.json": "e704e92009092642f386b72bf060881bbd7ea0131c3665a7ac3f909fac967800",
+    "tools/qa484/preserved.cjs": "a528af0e04ab99e4f67ccd822dd331c52fc55bc96686085746be29d76177b4c0",
+    "tools/qa484/production.json": "69dc4798f813e19344771e6810748ec2ac906dbbf55106c51f97dcfb57e67ac8",
+    "tools/qa484/published483-bridge.json": "38a43a019e5c2d56b2cb2bbb04650c2aafce4fc743250810c5fd8bc5d4b0fc4a",
+    "tools/qa484/published483.json": "5383c1ff8256bbb06063ce86cf810a52badfab2ebe3bc59ccaf45f000d413415",
+    "tools/qa484/published485-bridge.json": "dac3d3413d6d4c375cc6a1d4ec54f914972cd0d304271f889d51474380085d3d",
+    "tools/qa484/published485.json": "ccaf684d2f6cb518d928e158ae9bf0c786aea575586d85c8034cf2c4f7171969",
+    "tools/qa484/published491-bridge.json": "c60fed56be734f3e16ac65faed431e004a5eb92b78346f0fb1b111586c12fb29",
+    "tools/qa484/published491.json": "2dd00be9aac39a5f840e2fb1074cfed0504f0b29b9d543634e9d0d651b2d7f1f",
+    "tools/qa484/reina-current.cjs": "620cae0c05094433d9e86bf1765909172bbc04cb338f402b8e49ae7efdc723b7",
+    "tools/qa484/reina-roll-probe.cjs": "6dff813ee198d2c1a41ba99aa4f20efd4be012cb164b0abc7f448ed87a901cbd",
+    "tools/qa484/repair482-current.cjs": "5325a1ce602d498f1de5337cfd9b5bbfaa5007aae506f92e7e7ad54ffaa1bbd5",
+    "tools/qa484/routes-current.cjs": "1de6578bbca757fca30220a523be376851963aa98dfb9fa0ed66bc9b9ca03902",
+    "tools/qa484/scene-adapter.cjs": "64cb848b52ac14bf2d7cb192c28e1c46020bad2ad00eb872d158d5e357944a8c",
+    "tools/qa484/scene-evidence.md": "14a8faee11489b3a891e983d3782ed138ce46ef93e294327909127dc002f4106",
+    "tools/qa484/scene-frozen-hashes.json": "355f27bad950b07718b561667f1741324bea4d3058e34935c92aa17a51b13b65",
+    "tools/qa484/scene-regression-pins.json": "df1c0bf97cd7fe1d2da0f43c79b903818fe60eb18ffc0eefa5a444bbd3a76c75",
+    "tools/qa484/scene-regressions.cjs": "b30ee54931c5e367dcabba7a3083487f80bfd6c89b7c066782874b6d1c54a1bd",
+    "tools/qa484/slums-current.cjs": "69fba79b71a46b109d85ab1150a46327221af3535e89127ad34ede5449221d52",
+    "tools/qa484/weapon-current.cjs": "bb533dcaa19948adf04d8e7dc460ed36897080f4d8d62aa38bd3cc329e7424cc",
+    "tests/qa484-contracts.cjs": "6c3551d275ba8f3e5cee57df0074262d14add0810f06e5db15c2c3f33bc73948",
+    "tests/qa484-contracts-history.cjs": "8fde24cd24d90cd64c5c6be1ec22c26a8db6b634324bc05b232af193299226f0",
+    "tests/qa484-history-current.cjs": "0ba5cc44def0a4ce159081575decb3f98162e611c23ec5e293a5049c7a611a91",
+    "tests/qa484-guards.cjs": "9861cfbfe16378d6c60bf9e059a9d9a0ff9fba6144d7c503d99c3b46668fdabc",
+    "tests/qa484-scenes.cjs": "b45a91e3e9c2941e5bd69380b9f53c24f4cb5aef483e3c4b95c9b82a7eee2995",
+    "tests/qa484-preserved-consumers.cjs": "d4e23715d2724b49b187386832300f5755d02c6f348266ec8361b499a18ab502",
+    "tests/qa484-package.py": "2ab2fb505be761e75bb7cce6d0fbe0fd4674f801f4bec0b18c3080da79dafe8e",
+    "tools/fighter-render/manifest.json": "419f4634598ce65ecd27083bd6a307298fb32a9b6de886b76fb6f989cb3dfb07",
+    "tools/fighter-render/prerequisites.cjs": "a2729a0c380fa5af40043cebfc63318fa04ebd49a3d642f6bb9b944559798e99",
+    "tools/fighter-render/load.cjs": "4361097e1fb3598bf6dd927fd6f47aa493395a57211c54c58959a0d04544e5af",
+    "tools/fighter-render/package.json": "053873bd08e8fd1bd41e0d7edf233d3169d37da92e953754a1adc8d993b80053",
+    "tools/fighter-render/package-lock.json": "f3dcc2c9ff7e05d778bdce6dcae2136d91fe567aaea30bf483a1b50be5a202cb"
+  },
+  "gameCertified": false,
+  "ownerEvidence": "pending",
+  "limits": [
+    "Historical failed receipts remain failed; current execution is separate evidence.",
+    "Physical controller, art, balance, performance and full release approval remain open.",
+    "Real filesystem integration remains mandatory and can remain blocked by host policy."
+  ]
+}

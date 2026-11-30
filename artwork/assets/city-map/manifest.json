@@ -1,0 +1,1736 @@
+{
+  "source": {
+    "art": "Prime_City_Map.png",
+    "atlas": "Prime_City_Atlas.pdf",
+    "crop": [
+      0,
+      252,
+      4480,
+      2300
+    ],
+    "width": 4480,
+    "height": 2048
+  },
+  "regions": {
+    "prime-city": "Prime City",
+    "obsidian-ridge": "Obsidian Ridge"
+  },
+  "landmarks": [
+    {
+      "id": "mt-valor",
+      "number": 1,
+      "name": "Mt. Valor",
+      "region": "obsidian-ridge",
+      "position": [
+        0.81718576,
+        0.32714844
+      ],
+      "atlasRect": [
+        3628.9921875,
+        888.0,
+        3923.0078125,
+        956.0
+      ],
+      "scenes": [
+        "mt-valor-*"
+      ],
+      "districts": [
+        "mtValor"
+      ]
+    },
+    {
+      "id": "forest-road",
+      "number": 2,
+      "name": "Forest Road",
+      "region": "obsidian-ridge",
+      "position": [
+        0.80466657,
+        0.5703125
+      ],
+      "atlasRect": [
+        3572.90625,
+        1386.0,
+        3923.09375,
+        1454.0
+      ],
+      "scenes": [
+        "forest-road-*"
+      ],
+      "districts": [
+        "forestRoad"
+      ]
+    },
+    {
+      "id": "syndicate-base",
+      "number": 3,
+      "name": "Syndicate Base",
+      "region": "obsidian-ridge",
+      "position": [
+        0.70968192,
+        0.55664062
+      ],
+      "atlasRect": [
+        3147.375,
+        1358.0,
+        3560.625,
+        1426.0
+      ],
+      "scenes": [
+        "syndicate-base-*"
+      ],
+      "districts": [
+        "syndicateBase"
+      ]
+    },
+    {
+      "id": "private-airstrip",
+      "number": 4,
+      "name": "Private Airstrip",
+      "region": "obsidian-ridge",
+      "position": [
+        0.90294887,
+        0.56152344
+      ],
+      "atlasRect": [
+        4013.2109375,
+        1368.0,
+        4426.7890625,
+        1436.0
+      ],
+      "scenes": [
+        "private-airstrip-*",
+        "airstrip-*"
+      ],
+      "districts": [
+        "privateAirstrip"
+      ]
+    },
+    {
+      "id": "woodland-lab",
+      "number": 5,
+      "name": "Woodland Lab",
+      "region": "prime-city",
+      "position": [
+        0.02522321,
+        0.29199219
+      ],
+      "atlasRect": [
+        81.0,
+        816.0,
+        467.0,
+        884.0
+      ],
+      "scenes": [
+        "uptown-lab-*",
+        "woods-lab-*"
+      ],
+      "districts": []
+    },
+    {
+      "id": "uptown",
+      "number": 6,
+      "name": "Uptown",
+      "region": "prime-city",
+      "position": [
+        0.04620536,
+        0.41015625
+      ],
+      "atlasRect": [
+        175.0,
+        1058.0,
+        437.0,
+        1126.0
+      ],
+      "scenes": [
+        "uptown",
+        "uptown-mall",
+        "uptown-riverfront"
+      ],
+      "districts": [
+        "uptown"
+      ]
+    },
+    {
+      "id": "fairways-estates",
+      "number": 7,
+      "name": "Fairways Estates",
+      "region": "prime-city",
+      "position": [
+        0.10022321,
+        0.2421875
+      ],
+      "atlasRect": [
+        417.0,
+        714.0,
+        855.0,
+        782.0
+      ],
+      "scenes": [
+        "fairways-*"
+      ],
+      "districts": [
+        "estates196"
+      ]
+    },
+    {
+      "id": "route-74",
+      "number": 8,
+      "name": "Route 74",
+      "region": "prime-city",
+      "position": [
+        0.19375,
+        0.29785156
+      ],
+      "atlasRect": [
+        836.0,
+        828.0,
+        1124.0,
+        896.0
+      ],
+      "scenes": [
+        "route74-*"
+      ],
+      "districts": [
+        "route74197"
+      ]
+    },
+    {
+      "id": "reinas-home",
+      "number": 9,
+      "name": "Reina’s Home",
+      "region": "prime-city",
+      "position": [
+        0.03370536,
+        0.515625
+      ],
+      "atlasRect": [
+        119.0,
+        1274.0,
+        497.0,
+        1342.0
+      ],
+      "scenes": [
+        "hq-*",
+        "home-*"
+      ],
+      "districts": []
+    },
+    {
+      "id": "shopping-mall",
+      "number": 10,
+      "name": "Shopping Mall",
+      "region": "prime-city",
+      "position": [
+        0.034375,
+        0.61328125
+      ],
+      "atlasRect": [
+        122.0,
+        1474.0,
+        510.0,
+        1542.0
+      ],
+      "scenes": [
+        "mall-*"
+      ],
+      "districts": [
+        "mall236"
+      ]
+    },
+    {
+      "id": "slums",
+      "number": 11,
+      "name": "Slums",
+      "region": "prime-city",
+      "position": [
+        0.265625,
+        0.33300781
+      ],
+      "atlasRect": [
+        1158.0,
+        900.0,
+        1390.0,
+        968.0
+      ],
+      "scenes": [
+        "slums-*"
+      ],
+      "districts": [
+        "slums202"
+      ]
+    },
+    {
+      "id": "subway",
+      "number": 12,
+      "name": "Subway",
+      "region": "prime-city",
+      "position": [
+        0.31785714,
+        0.40527344
+      ],
+      "atlasRect": [
+        1392.0,
+        1048.0,
+        1656.0,
+        1116.0
+      ],
+      "scenes": [
+        "subway-*"
+      ],
+      "districts": [
+        "subway238"
+      ]
+    },
+    {
+      "id": "prison",
+      "number": 13,
+      "name": "Prison",
+      "region": "prime-city",
+      "position": [
+        0.33973214,
+        0.2265625
+      ],
+      "atlasRect": [
+        1490.0,
+        682.0,
+        1726.0,
+        750.0
+      ],
+      "scenes": [
+        "prison-*"
+      ],
+      "districts": [
+        "prison224"
+      ]
+    },
+    {
+      "id": "highway",
+      "number": 14,
+      "name": "Highway",
+      "region": "prime-city",
+      "position": [
+        0.42366071,
+        0.23339844
+      ],
+      "atlasRect": [
+        1866.0,
+        696.0,
+        2146.0,
+        764.0
+      ],
+      "scenes": [
+        "highway-*"
+      ],
+      "districts": [
+        "highway234"
+      ]
+    },
+    {
+      "id": "rhinos-stadium",
+      "number": 15,
+      "name": "Rhinos Stadium",
+      "region": "prime-city",
+      "position": [
+        0.48928571,
+        0.36425781
+      ],
+      "atlasRect": [
+        2160.0,
+        964.0,
+        2576.0,
+        1032.0
+      ],
+      "scenes": [
+        "stadium-*"
+      ],
+      "districts": [
+        "stadium237"
+      ]
+    },
+    {
+      "id": "government-district",
+      "number": 16,
+      "name": "Government District",
+      "region": "prime-city",
+      "position": [
+        0.32991071,
+        0.47753906
+      ],
+      "atlasRect": [
+        1446.0,
+        1196.0,
+        1950.0,
+        1264.0
+      ],
+      "scenes": [
+        "government-*"
+      ],
+      "districts": [
+        "government182"
+      ]
+    },
+    {
+      "id": "hospital",
+      "number": 17,
+      "name": "Hospital",
+      "region": "prime-city",
+      "position": [
+        0.42209821,
+        0.35058594
+      ],
+      "atlasRect": [
+        1859.0,
+        936.0,
+        2133.0,
+        1004.0
+      ],
+      "scenes": [
+        "hospital-*"
+      ],
+      "districts": [
+        "hospital314"
+      ]
+    },
+    {
+      "id": "pcbi-office",
+      "number": 18,
+      "name": "PCBI Office",
+      "region": "prime-city",
+      "position": [
+        0.40401786,
+        0.546875
+      ],
+      "atlasRect": [
+        1778.0,
+        1338.0,
+        2118.0,
+        1406.0
+      ],
+      "scenes": [
+        "feds-*",
+        "pcbi-*"
+      ],
+      "districts": [
+        "feds316"
+      ]
+    },
+    {
+      "id": "downtown",
+      "number": 19,
+      "name": "Downtown",
+      "region": "prime-city",
+      "position": [
+        0.20111607,
+        0.4453125
+      ],
+      "atlasRect": [
+        869.0,
+        1130.0,
+        1187.0,
+        1198.0
+      ],
+      "scenes": [
+        "restaurant",
+        "retail",
+        "hotel-street",
+        "condos",
+        "nightlife",
+        "alley",
+        "downtown-*"
+      ],
+      "districts": [
+        "downtown"
+      ]
+    },
+    {
+      "id": "grand-hotel",
+      "number": 20,
+      "name": "Grand Hotel",
+      "region": "prime-city",
+      "position": [
+        0.13504464,
+        0.53125
+      ],
+      "atlasRect": [
+        573.0,
+        1306.0,
+        919.0,
+        1374.0
+      ],
+      "scenes": [
+        "hotel-lobby",
+        "hotel-kitchen",
+        "hotel-alley",
+        "hotel-brick",
+        "hotel-club",
+        "hotel-vip"
+      ],
+      "districts": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "wrestling-arena",
+      "number": 21,
+      "name": "Wrestling Arena",
+      "region": "prime-city",
+      "position": [
+        0.07924107,
+        0.68457031
+      ],
+      "atlasRect": [
+        323.0,
+        1620.0,
+        749.0,
+        1688.0
+      ],
+      "scenes": [
+        "wrestling-*",
+        "arena-*"
+      ],
+      "districts": []
+    },
+    {
+      "id": "velvet-room",
+      "number": 22,
+      "name": "Velvet Room",
+      "region": "prime-city",
+      "position": [
+        0.22633929,
+        0.52832031
+      ],
+      "atlasRect": [
+        982.0,
+        1300.0,
+        1338.0,
+        1368.0
+      ],
+      "scenes": [
+        "club",
+        "velvet-room*",
+        "nightclub"
+      ],
+      "districts": []
+    },
+    {
+      "id": "financial-district",
+      "number": 23,
+      "name": "Financial District",
+      "region": "prime-city",
+      "position": [
+        0.25714286,
+        0.59472656
+      ],
+      "atlasRect": [
+        1120.0,
+        1436.0,
+        1560.0,
+        1504.0
+      ],
+      "scenes": [
+        "financial",
+        "hotel-financial",
+        "investment"
+      ],
+      "districts": [
+        "financial"
+      ]
+    },
+    {
+      "id": "union-national-bank",
+      "number": 24,
+      "name": "Union National Bank",
+      "region": "prime-city",
+      "position": [
+        0.29308036,
+        0.66894531
+      ],
+      "atlasRect": [
+        1281.0,
+        1588.0,
+        1787.0,
+        1656.0
+      ],
+      "scenes": [
+        "bank-*",
+        "bank",
+        "otis",
+        "elevator",
+        "vault-corridor",
+        "leroy"
+      ],
+      "districts": []
+    },
+    {
+      "id": "casino",
+      "number": 25,
+      "name": "Casino",
+      "region": "prime-city",
+      "position": [
+        0.21852679,
+        0.62890625
+      ],
+      "atlasRect": [
+        947.0,
+        1506.0,
+        1189.0,
+        1574.0
+      ],
+      "scenes": [
+        "casino-*"
+      ],
+      "districts": [
+        "casino192"
+      ]
+    },
+    {
+      "id": "chinatown",
+      "number": 26,
+      "name": "Chinatown",
+      "region": "prime-city",
+      "position": [
+        0.19174107,
+        0.73828125
+      ],
+      "atlasRect": [
+        827.0,
+        1730.0,
+        1145.0,
+        1798.0
+      ],
+      "scenes": [
+        "chinatown-*"
+      ],
+      "districts": [
+        "chinatown235"
+      ]
+    },
+    {
+      "id": "hydroelectric-station",
+      "number": 27,
+      "name": "Hydroelectric Station",
+      "region": "prime-city",
+      "position": [
+        0.50401786,
+        0.09179688
+      ],
+      "atlasRect": [
+        2226.0,
+        406.0,
+        2750.0,
+        474.0
+      ],
+      "scenes": [
+        "hydro-*"
+      ],
+      "districts": [
+        "hydro243"
+      ]
+    },
+    {
+      "id": "international-airport",
+      "number": 28,
+      "name": "International Airport",
+      "region": "prime-city",
+      "position": [
+        0.52901786,
+        0.21972656
+      ],
+      "atlasRect": [
+        2338.0,
+        668.0,
+        2850.0,
+        736.0
+      ],
+      "scenes": [
+        "airport-*"
+      ],
+      "districts": [
+        "airport309"
+      ]
+    },
+    {
+      "id": "private-jet",
+      "number": 29,
+      "name": "Private Jet",
+      "region": "prime-city",
+      "position": [
+        0.61741071,
+        0.31445312
+      ],
+      "atlasRect": [
+        2734.0,
+        862.0,
+        3050.0,
+        930.0
+      ],
+      "scenes": [
+        "airport-private-jet"
+      ],
+      "districts": []
+    },
+    {
+      "id": "industrial-district",
+      "number": 30,
+      "name": "Industrial District",
+      "region": "prime-city",
+      "position": [
+        0.48258929,
+        0.4765625
+      ],
+      "atlasRect": [
+        2130.0,
+        1194.0,
+        2582.0,
+        1262.0
+      ],
+      "scenes": [
+        "industrial-*"
+      ],
+      "districts": [
+        "industrial317"
+      ]
+    },
+    {
+      "id": "chemical-plant",
+      "number": 31,
+      "name": "Chemical Plant",
+      "region": "prime-city",
+      "position": [
+        0.57946429,
+        0.5625
+      ],
+      "atlasRect": [
+        2564.0,
+        1370.0,
+        2964.0,
+        1438.0
+      ],
+      "scenes": [
+        "industrial-chemical-*"
+      ],
+      "districts": []
+    },
+    {
+      "id": "smelting-plant",
+      "number": 32,
+      "name": "Smelting Plant",
+      "region": "prime-city",
+      "position": [
+        0.51272321,
+        0.64550781
+      ],
+      "atlasRect": [
+        2265.0,
+        1540.0,
+        2663.0,
+        1608.0
+      ],
+      "scenes": [
+        "industrial-smelter-*"
+      ],
+      "districts": []
+    },
+    {
+      "id": "car-assembly-plant",
+      "number": 33,
+      "name": "Car Assembly Plant",
+      "region": "prime-city",
+      "position": [
+        0.40870536,
+        0.74023438
+      ],
+      "atlasRect": [
+        1799.0,
+        1734.0,
+        2285.0,
+        1802.0
+      ],
+      "scenes": [
+        "industrial-factory-*"
+      ],
+      "districts": []
+    },
+    {
+      "id": "docks",
+      "number": 34,
+      "name": "Docks",
+      "region": "prime-city",
+      "position": [
+        0.33995536,
+        0.79492188
+      ],
+      "atlasRect": [
+        1491.0,
+        1846.0,
+        1721.0,
+        1914.0
+      ],
+      "scenes": [
+        "docks-*"
+      ],
+      "districts": [
+        "docks231"
+      ]
+    },
+    {
+      "id": "sterling-yacht",
+      "number": 35,
+      "name": "Sterling Yacht",
+      "region": "prime-city",
+      "position": [
+        0.39196429,
+        0.88574219
+      ],
+      "atlasRect": [
+        1724.0,
+        2032.0,
+        2108.0,
+        2100.0
+      ],
+      "scenes": [
+        "yacht-*"
+      ],
+      "districts": [
+        "yacht195"
+      ]
+    },
+    {
+      "id": "syndicate-research-facility",
+      "number": 36,
+      "name": "Syndicate Research Facility",
+      "region": "obsidian-ridge",
+      "position": [
+        0.84779053,
+        0.234375
+      ],
+      "atlasRect": [
+        3766.1015625,
+        698.0,
+        4173.8984375,
+        766.0
+      ],
+      "scenes": [
+        "valor-facility-*",
+        "mt-valor-laboratory"
+      ],
+      "districts": [
+        "valorFacility"
+      ]
+    },
+    {
+      "id": "lakeside-park",
+      "number": 37,
+      "name": "Lakeside Park",
+      "region": "prime-city",
+      "position": [
+        0.02834821,
+        0.34960938
+      ],
+      "atlasRect": [
+        95.0,
+        934.0,
+        477.0,
+        1002.0
+      ],
+      "scenes": [
+        "uptown-park",
+        "uptown-woods",
+        "uptown-deep-woods"
+      ],
+      "districts": []
+    }
+  ],
+  "routes": [
+    {
+      "id": "downtown--grand-hotel",
+      "source": "downtown",
+      "target": "grand-hotel",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.18071429,
+          0.48164063
+        ]
+      ],
+      "note": "Enter the Grand Hotel from the exterior stage."
+    },
+    {
+      "id": "grand-hotel--wrestling-arena",
+      "source": "grand-hotel",
+      "target": "wrestling-arena",
+      "type": "playable",
+      "direction": "both",
+      "via": [
+        [
+          0.15071429,
+          0.58632813
+        ],
+        [
+          0.13357143,
+          0.65039062
+        ]
+      ],
+      "note": "Take the rear street turnoff for the arena."
+    },
+    {
+      "id": "downtown--velvet-room",
+      "source": "downtown",
+      "target": "velvet-room",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.24357143,
+          0.48007813
+        ]
+      ],
+      "note": "Continue through Nightlife to the Velvet Room."
+    },
+    {
+      "id": "velvet-room--financial-district",
+      "source": "velvet-room",
+      "target": "financial-district",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.24857143,
+          0.57226562
+        ]
+      ],
+      "note": "Choose Financial District after Jackal Alley."
+    },
+    {
+      "id": "financial-district--union-national-bank",
+      "source": "financial-district",
+      "target": "union-national-bank",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.29142857,
+          0.63476562
+        ]
+      ],
+      "note": "Continue through Investment Row to the bank."
+    },
+    {
+      "id": "union-national-bank--hospital",
+      "source": "union-national-bank",
+      "target": "hospital",
+      "type": "transit",
+      "direction": "forward",
+      "via": [
+        [
+          0.38571429,
+          0.61445313
+        ],
+        [
+          0.405,
+          0.52070313
+        ],
+        [
+          0.415,
+          0.42539063
+        ]
+      ],
+      "note": "Take the Hospital lead from the rooftop helicopter."
+    },
+    {
+      "id": "union-national-bank--pcbi-office",
+      "source": "union-national-bank",
+      "target": "pcbi-office",
+      "type": "transit",
+      "direction": "forward",
+      "via": [
+        [
+          0.36857143,
+          0.66132813
+        ],
+        [
+          0.4,
+          0.63164063
+        ],
+        [
+          0.43071429,
+          0.57851563
+        ]
+      ],
+      "note": "Take the PCBI Office lead from the rooftop helicopter."
+    },
+    {
+      "id": "velvet-room--government-district",
+      "source": "velvet-room",
+      "target": "government-district",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.27928571,
+          0.51132813
+        ],
+        [
+          0.31142857,
+          0.46914062
+        ]
+      ],
+      "note": "Choose Government District after Jackal Alley."
+    },
+    {
+      "id": "government-district--casino",
+      "source": "government-district",
+      "target": "casino",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.33285714,
+          0.49726563
+        ],
+        [
+          0.285,
+          0.54570313
+        ],
+        [
+          0.22785714,
+          0.58007812
+        ]
+      ],
+      "note": "Exit the Government District toward the Casino."
+    },
+    {
+      "id": "casino--chinatown",
+      "source": "casino",
+      "target": "chinatown",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.24214286,
+          0.68007813
+        ],
+        [
+          0.23214286,
+          0.72226563
+        ]
+      ],
+      "note": "Finish the Casino pool encounter to enter Chinatown."
+    },
+    {
+      "id": "slums--prison",
+      "source": "slums",
+      "target": "prison",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.30428571,
+          0.26601563
+        ]
+      ],
+      "note": "Choose the prison exit after Colt Dawson."
+    },
+    {
+      "id": "slums--subway",
+      "source": "slums",
+      "target": "subway",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.28071429,
+          0.35820313
+        ],
+        [
+          0.30714286,
+          0.37695312
+        ]
+      ],
+      "note": "Choose the subway exit after Colt Dawson."
+    },
+    {
+      "id": "prison--highway",
+      "source": "prison",
+      "target": "highway",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.39571429,
+          0.21445313
+        ]
+      ],
+      "note": "Take the exit from the Warden’s Office."
+    },
+    {
+      "id": "highway--rhinos-stadium",
+      "source": "highway",
+      "target": "rhinos-stadium",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.47071429,
+          0.28789063
+        ],
+        [
+          0.49428571,
+          0.33007812
+        ]
+      ],
+      "note": "Take the Rhinos Stadium turnoff from roadworks."
+    },
+    {
+      "id": "highway--international-airport",
+      "source": "highway",
+      "target": "international-airport",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.46642857,
+          0.21757813
+        ],
+        [
+          0.51428571,
+          0.20664063
+        ]
+      ],
+      "note": "Follow Exit 18 to the airport terminal."
+    },
+    {
+      "id": "highway--hydroelectric-station",
+      "source": "highway",
+      "target": "hydroelectric-station",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.45928571,
+          0.19726562
+        ],
+        [
+          0.475,
+          0.14882813
+        ]
+      ],
+      "note": "Follow Exit 19 to the hydroelectric station."
+    },
+    {
+      "id": "international-airport--private-jet",
+      "source": "international-airport",
+      "target": "private-jet",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.58142857,
+          0.21914063
+        ],
+        [
+          0.62785714,
+          0.25195312
+        ]
+      ],
+      "note": "Board the private aircraft from the runway."
+    },
+    {
+      "id": "private-jet--private-airstrip",
+      "source": "private-jet",
+      "target": "private-airstrip",
+      "type": "transit",
+      "direction": "forward",
+      "via": [
+        [
+          0.67428571,
+          0.36445313
+        ],
+        [
+          0.68,
+          0.50507813
+        ],
+        [
+          0.68428571,
+          0.66757813
+        ],
+        [
+          0.71857143,
+          0.74882813
+        ],
+        [
+          0.78857143,
+          0.80039063
+        ],
+        [
+          0.86714286,
+          0.80039063
+        ],
+        [
+          0.93571429,
+          0.76445313
+        ],
+        [
+          0.97285714,
+          0.69101563
+        ],
+        [
+          0.97928571,
+          0.62539063
+        ],
+        [
+          0.94857143,
+          0.57695313
+        ]
+      ],
+      "note": "Fly east from Prime City to the Obsidian Ridge airstrip."
+    },
+    {
+      "id": "private-airstrip--forest-road",
+      "source": "private-airstrip",
+      "target": "forest-road",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.9,
+          0.56757813
+        ],
+        [
+          0.88428571,
+          0.57539063
+        ],
+        [
+          0.85857143,
+          0.56289063
+        ],
+        [
+          0.83928571,
+          0.54414063
+        ]
+      ],
+      "note": "Exit the airstrip checkpoint onto the westbound Forest Road."
+    },
+    {
+      "id": "forest-road--syndicate-base",
+      "source": "forest-road",
+      "target": "syndicate-base",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.79285714,
+          0.54101562
+        ],
+        [
+          0.76928571,
+          0.53476563
+        ],
+        [
+          0.755,
+          0.52070313
+        ],
+        [
+          0.73785714,
+          0.53320312
+        ]
+      ],
+      "note": "Follow the road west to the base’s main security checkpoint."
+    },
+    {
+      "id": "uptown--lakeside-park",
+      "source": "uptown",
+      "target": "lakeside-park",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.04214286,
+          0.38476562
+        ]
+      ],
+      "note": "Follow the Uptown route to Lakeside Park."
+    },
+    {
+      "id": "lakeside-park--woodland-lab",
+      "source": "lakeside-park",
+      "target": "woodland-lab",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.04714286,
+          0.32695313
+        ]
+      ],
+      "note": "From Lakeside Park, take the woods branch to the lab."
+    },
+    {
+      "id": "woodland-lab--fairways-estates",
+      "source": "woodland-lab",
+      "target": "fairways-estates",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.06285714,
+          0.27226563
+        ],
+        [
+          0.08285714,
+          0.25664063
+        ]
+      ],
+      "note": "Take the lab exit to Fairways Estates."
+    },
+    {
+      "id": "fairways-estates--route-74",
+      "source": "fairways-estates",
+      "target": "route-74",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.16142857,
+          0.25039063
+        ],
+        [
+          0.18,
+          0.26757812
+        ]
+      ],
+      "note": "Leave to Route 74 from the golf course or rear tennis court."
+    },
+    {
+      "id": "route-74--slums",
+      "source": "route-74",
+      "target": "slums",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.22142857,
+          0.32070313
+        ],
+        [
+          0.25,
+          0.31757813
+        ]
+      ],
+      "note": "Continue east from Old Garages & Homesteads."
+    },
+    {
+      "id": "uptown--sterling-yacht",
+      "source": "uptown",
+      "target": "sterling-yacht",
+      "type": "transit",
+      "direction": "forward",
+      "via": [
+        [
+          0.03142857,
+          0.45507812
+        ],
+        [
+          0.02642857,
+          0.55664062
+        ],
+        [
+          0.02857143,
+          0.70039063
+        ],
+        [
+          0.06571429,
+          0.77539062
+        ],
+        [
+          0.14642857,
+          0.83007812
+        ],
+        [
+          0.23071429,
+          0.88789063
+        ],
+        [
+          0.315,
+          0.92070312
+        ],
+        [
+          0.36071429,
+          0.92695313
+        ]
+      ],
+      "note": "Take the Lakeside Park riverfront branch to the yacht dock."
+    },
+    {
+      "id": "sterling-yacht--docks",
+      "source": "sterling-yacht",
+      "target": "docks",
+      "type": "transit",
+      "direction": "forward",
+      "via": [
+        [
+          0.36857143,
+          0.85976563
+        ],
+        [
+          0.355,
+          0.82851563
+        ]
+      ],
+      "note": "Complete the Sterling yacht encounter to reach the Docks."
+    },
+    {
+      "id": "subway--industrial-district",
+      "source": "subway",
+      "target": "industrial-district",
+      "type": "transit",
+      "direction": "forward",
+      "via": [
+        [
+          0.38142857,
+          0.41289063
+        ],
+        [
+          0.42642857,
+          0.42539063
+        ],
+        [
+          0.46357143,
+          0.45507812
+        ]
+      ],
+      "note": "Choose Industrial District / Rust Lane from the train."
+    },
+    {
+      "id": "hydroelectric-station--industrial-district",
+      "source": "hydroelectric-station",
+      "target": "industrial-district",
+      "type": "playable",
+      "direction": "forward",
+      "via": [
+        [
+          0.49642857,
+          0.17695313
+        ],
+        [
+          0.48285714,
+          0.25820313
+        ],
+        [
+          0.47571429,
+          0.37070313
+        ],
+        [
+          0.48428571,
+          0.43164062
+        ]
+      ],
+      "note": "Leave the dam crest for Rust Lane."
+    },
+    {
+      "id": "industrial-district--chemical-plant",
+      "source": "industrial-district",
+      "target": "chemical-plant",
+      "type": "playable",
+      "direction": "both",
+      "via": [
+        [
+          0.55071429,
+          0.45664063
+        ],
+        [
+          0.59071429,
+          0.47226563
+        ],
+        [
+          0.61571429,
+          0.53164063
+        ]
+      ],
+      "note": "Reach the Chemical Plant checkpoint by way of River Woods."
+    },
+    {
+      "id": "industrial-district--smelting-plant",
+      "source": "industrial-district",
+      "target": "smelting-plant",
+      "type": "playable",
+      "direction": "both",
+      "via": [
+        [
+          0.54642857,
+          0.51132813
+        ],
+        [
+          0.56,
+          0.58632813
+        ],
+        [
+          0.53428571,
+          0.63164063
+        ]
+      ],
+      "note": "Reach the Smelting Plant via the Rust Lane checkpoint."
+    },
+    {
+      "id": "industrial-district--car-assembly-plant",
+      "source": "industrial-district",
+      "target": "car-assembly-plant",
+      "type": "playable",
+      "direction": "both",
+      "via": [
+        [
+          0.51857143,
+          0.54570313
+        ],
+        [
+          0.49428571,
+          0.63007813
+        ],
+        [
+          0.47928571,
+          0.68476563
+        ],
+        [
+          0.46214286,
+          0.72382813
+        ]
+      ],
+      "note": "Use the Car Assembly approach and entrance."
+    },
+    {
+      "id": "mt-valor--syndicate-research-facility",
+      "source": "mt-valor",
+      "target": "syndicate-research-facility",
+      "type": "playable",
+      "direction": "both",
+      "via": [
+        [
+          0.85642857,
+          0.30820313
+        ],
+        [
+          0.875,
+          0.28476563
+        ],
+        [
+          0.89571429,
+          0.24882813
+        ]
+      ],
+      "note": "Clear the summit patrol to reach the lobby. The lobby returns to the summit."
+    },
+    {
+      "id": "reinas-home--uptown",
+      "source": "reinas-home",
+      "target": "uptown",
+      "type": "road",
+      "direction": "none",
+      "via": [
+        [
+          0.05357143,
+          0.48476563
+        ],
+        [
+          0.05785714,
+          0.45039063
+        ]
+      ],
+      "note": "Mapped street from Reina’s neighborhood to Uptown."
+    },
+    {
+      "id": "uptown--subway",
+      "source": "uptown",
+      "target": "subway",
+      "type": "road",
+      "direction": "none",
+      "via": [
+        [
+          0.09428571,
+          0.37851563
+        ],
+        [
+          0.16071429,
+          0.38789063
+        ],
+        [
+          0.22142857,
+          0.40976563
+        ],
+        [
+          0.265,
+          0.41132813
+        ]
+      ],
+      "note": "Mapped neighborhood connection. Follow the campaign for subway access."
+    },
+    {
+      "id": "chinatown--docks",
+      "source": "chinatown",
+      "target": "docks",
+      "type": "road",
+      "direction": "none",
+      "via": [
+        [
+          0.22928571,
+          0.74570313
+        ],
+        [
+          0.26857143,
+          0.76445313
+        ],
+        [
+          0.31071429,
+          0.77382813
+        ]
+      ],
+      "note": "Mapped waterfront roads."
+    },
+    {
+      "id": "forest-road--mt-valor-west-fork",
+      "source": "forest-road",
+      "target": "mt-valor",
+      "type": "road",
+      "direction": "none",
+      "via": [
+        [
+          0.80357143,
+          0.51289063
+        ],
+        [
+          0.78642857,
+          0.47382813
+        ],
+        [
+          0.77785714,
+          0.43007812
+        ],
+        [
+          0.77642857,
+          0.40507813
+        ],
+        [
+          0.81214286,
+          0.44726562
+        ],
+        [
+          0.83785714,
+          0.47851562
+        ],
+        [
+          0.83785714,
+          0.41914063
+        ],
+        [
+          0.83285714,
+          0.36914062
+        ]
+      ],
+      "note": "Mapped forest branch. Mt. Valor starts from its own scene entry."
+    },
+    {
+      "id": "forest-road--mt-valor-east-fork",
+      "source": "forest-road",
+      "target": "mt-valor",
+      "type": "road",
+      "direction": "none",
+      "via": [
+        [
+          0.84642857,
+          0.54882812
+        ],
+        [
+          0.85571429,
+          0.51914063
+        ],
+        [
+          0.84214286,
+          0.49257813
+        ],
+        [
+          0.82714286,
+          0.45351562
+        ],
+        [
+          0.83,
+          0.40976563
+        ],
+        [
+          0.84142857,
+          0.38789063
+        ],
+        [
+          0.83285714,
+          0.35820313
+        ]
+      ],
+      "note": "Mapped forest branch. Mt. Valor starts from its own scene entry."
+    }
+  ],
+  "artwork": {
+    "dawn": {
+      "fit": {
+        "path": "assets/city-map/dawn-fit.webp",
+        "width": 1540,
+        "height": 704,
+        "bytes": 311066,
+        "sha256": "20010a37386c9d9d7946ab7e59105a2548c043dd6ef933c81e225ae884272371"
+      },
+      "detail": {
+        "path": "assets/city-map/dawn-detail.webp",
+        "width": 2240,
+        "height": 1024,
+        "bytes": 517536,
+        "sha256": "de3f2a0eaccd05fa0bb7a768b0d33b1366a654b663af0040e81e6e810b95e76f"
+      }
+    },
+    "day": {
+      "fit": {
+        "path": "assets/city-map/day-fit.webp",
+        "width": 1540,
+        "height": 704,
+        "bytes": 315608,
+        "sha256": "45e31b61c476dc3dfcd9c83f6aa9750589e7ee1b950c28e0ecb8927f8360d195"
+      },
+      "detail": {
+        "path": "assets/city-map/day-detail.webp",
+        "width": 2240,
+        "height": 1024,
+        "bytes": 527622,
+        "sha256": "a806eb5b82615aeed4b060671deac6c797fd6127bbce70fa6527772d2eba4658"
+      }
+    },
+    "dusk": {
+      "fit": {
+        "path": "assets/city-map/dusk-fit.webp",
+        "width": 1540,
+        "height": 704,
+        "bytes": 314016,
+        "sha256": "18e27808d1760641cdd921ae5e2526dde1c51eb8bce5f495d8c4536092bdba84"
+      },
+      "detail": {
+        "path": "assets/city-map/dusk-detail.webp",
+        "width": 2240,
+        "height": 1024,
+        "bytes": 524274,
+        "sha256": "d22d43c611dab35e21225ebd1f07b555bcfde724d954acff2cb00af89e50a7db"
+      }
+    },
+    "night": {
+      "fit": {
+        "path": "assets/city-map/night-fit.webp",
+        "width": 1540,
+        "height": 704,
+        "bytes": 281768,
+        "sha256": "ac123a19f486764631cea9479f9362fb863903be14f5d152a06c664d0053396b"
+      },
+      "detail": {
+        "path": "assets/city-map/night-detail.webp",
+        "width": 2240,
+        "height": 1024,
+        "bytes": 475478,
+        "sha256": "fdd575831186f8cde4b6fd8b004eb54746dc56e592144d1008563de1dd945f5f"
+      }
+    }
+  }
+}

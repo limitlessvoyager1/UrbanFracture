@@ -18,7 +18,7 @@ const advance=P.advanceHeroAction;P.advanceHeroAction=function(p,a,dt){if(!a.bli
  }}a.blitzSample352=a.t;};
 const finish=P.finishHeroAction;P.finishHeroAction=function(p,a){if(a.blitz349){p.grappleZ=p.grappleAngle=0;delete p.blitz352Action;return;}return finish.call(this,p,a);};
 
-const damage=P.damage;P.damage=function(e,n,d,k,o={}){const out=damage.call(this,e,n,d,k,o);if(own(this)&&out&&o.damageEvent169==='throw345-missile'){const f=e.flight;if(f?.nightshade345){f.dir=Math.sign(o.missileVector350?.x)||f.dir||1;f.vx=f.dir*390;f.vy=Math.max(f.vy,100);} (this.explosions349??=[]).push({x:o.impact350?.x??e.x,y:o.impact350?.y??e.y-(e.grappleZ||0)-55,at:this.time});this.event('grenadeBlast');}return out;};
+const damage=P.damage;P.damage=function(e,n,d,k,o={}){const out=damage.call(this,e,n,d,k,o);if(own(this)&&out&&o.damageEvent169==='throw345-missile'){const f=e.flight;if(f?.nightshade345){f.dir=-f.action.dir257;f.vx=f.dir*450;f.vy=Math.max(f.vy,115);} (this.explosions349??=[]).push({x:o.impact350?.x??e.x,y:o.impact350?.y??e.y-(e.grappleZ||0)-55,at:this.time});this.event('grenadeBlast');}return out;};
 const tick=P.tick;P.tick=function(dt,i={}){const out=tick.call(this,dt,i);if(own(this)){const p=this.player;if(p.blitz352Action&&(p.act!==p.blitz352Action||p.hp<=0)){p.grappleZ=p.grappleAngle=0;delete p.blitz352Action;}this.explosions349=(this.explosions349||[]).filter(q=>this.time-q.at<.45);}return out;};
 N.NightshadeRepair349={beginBlitz,blitzPose,blitzDef};N.Blitz352={begin:beginBlitz,pose:blitzPose,geometry,definition:blitzDef,travel:280,landingFrame:44,recoveryFrames:48};
 })(globalThis);

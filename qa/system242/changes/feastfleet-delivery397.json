@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "feastfleet-delivery397",
+  "description": "Grand Hotel street delivery, mutual courier and encounter exclusion, tip and refund transactions, meal HUD and effects.",
+  "acceptanceScope": "game-change",
+  "files": [
+    "dist/assets/feastfleet397/amara-parked.webp",
+    "dist/assets/feastfleet397/amara-riding.webp",
+    "dist/assets/feastfleet397/amara-standing.webp",
+    "dist/assets/feastfleet397/jin-parked.webp",
+    "dist/assets/feastfleet397/jin-riding.webp",
+    "dist/assets/feastfleet397/jin-standing.webp",
+    "dist/assets/feastfleet397/luis-parked.webp",
+    "dist/assets/feastfleet397/luis-riding.webp",
+    "dist/assets/feastfleet397/luis-standing.webp",
+    "dist/assets/feastfleet397/malik-parked.webp",
+    "dist/assets/feastfleet397/malik-riding.webp",
+    "dist/assets/feastfleet397/malik-standing.webp",
+    "dist/assets/feastfleet397/priya-parked.webp",
+    "dist/assets/feastfleet397/priya-riding.webp",
+    "dist/assets/feastfleet397/priya-standing.webp",
+    "dist/downtown360.html",
+    "dist/feastfleet-delivery397.js",
+    "dist/feastfleet-view397.js",
+    "dist/game.js",
+    "dist/game360.js",
+    "dist/index.html",
+    "dist/phone323.js",
+    "dist/powerbomb136.js",
+    "qa/system242/changes/feastfleet-delivery397.json",
+    "qa/system242/features.json",
+    "qa/system242/suites.json",
+    "reports397/FEASTFLEET-DELIVERY.md",
+    "reports397/package-verification.json",
+    "reports397/qa-results.json",
+    "tests/civilians305.cjs",
+    "tests/feastfleet-delivery397.cjs",
+    "tests/feastfleet-phone397.cjs",
+    "tests/phone323-ui.cjs",
+    "tests/qa392-preservation.cjs",
+    "tests/quality308.cjs",
+    "tests/stats266.cjs",
+    "tools/hospital315/render.cjs",
+    "tools/qa242/current-evidence.cjs",
+    "tools/qa242/diagnostics-history.cjs",
+    "tools/qa397/preserved.cjs",
+    "tools/qa397/sources.json"
+  ],
+  "features": [
+    "qa242",
+    "weapons-resources",
+    "shared-fighter-rendering",
+    "hero-broxton"
+  ],
+  "entities": {
+    "characters": [
+      "all-fighters",
+      "broxton"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "weapons-resources",
+      "fighter-rendering",
+      "asset-loading"
+    ],
+    "levels": [
+      "all",
+      "downtown"
+    ]
+  },
+  "newContent": [
+    {
+      "id": "feastfleet-delivery397",
+      "type": "mechanic",
+      "spec": "reports397/FEASTFLEET-DELIVERY.md",
+      "suites": [
+        "feastfleet-delivery397",
+        "feastfleet-phone397"
+      ],
+      "visualScenarios": [
+        "grand-hotel-courier-handoff",
+        "feastfleet-tip-and-life-bar"
+      ]
+    }
+  ],
+  "risks": {
+    "performance": true,
+    "visual": true,
+    "physicalController": true,
+    "majorIntegration": false
+  },
+  "issues": []
+}

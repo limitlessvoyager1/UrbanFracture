@@ -1,0 +1,174 @@
+TAP version 13
+# QA242 smoke
+#   passed
+# {"report":"reports242/runs/20261129T214354888Z-d549bc7e/report.json","counts":{"executed":1,"passed":1,"failed":0,"blocked":0,"notExecuted":0,"needsReview":0},"recommendation":"Needs Review","decision":"needs-review"}
+# QA242 smoke
+#   passed
+# {"report":"reports242/runs/20261129T214355070Z-7df6fcad/report.json","counts":{"executed":1,"passed":1,"failed":0,"blocked":0,"notExecuted":0,"needsReview":0},"recommendation":"Needs Review","decision":"needs-review"}
+# QA242 unsafe
+# QA242 mutate
+#   passed
+# {"report":"reports242/runs/20261129T214355317Z-bd851eaf/report.json","counts":{"executed":1,"passed":1,"failed":0,"blocked":0,"notExecuted":0,"needsReview":0},"recommendation":"Reject","decision":"blocked"}
+# Subtest: semantic shared changes select dependent features and mandatory smoke
+ok 1 - semantic shared changes select dependent features and mandatory smoke
+  ---
+  duration_ms: 4.1476
+  type: 'test'
+  ...
+# Subtest: omitted changed files, semantic entities and affected features are rejected
+ok 2 - omitted changed files, semantic entities and affected features are rejected
+  ---
+  duration_ms: 0.6691
+  type: 'test'
+  ...
+# Subtest: unmapped content is never declared unaffected; deleted and renamed paths remain in scope
+ok 3 - unmapped content is never declared unaffected; deleted and renamed paths remain in scope
+  ---
+  duration_ms: 0.2967
+  type: 'test'
+  ...
+# Subtest: new production content needs registry, spec, source-specific suites and visual evidence
+ok 4 - new production content needs registry, spec, source-specific suites and visual evidence
+  ---
+  duration_ms: 0.3746
+  type: 'test'
+  ...
+# Subtest: major integrations select full release; pilot and bootstrap cannot certify complete policy
+ok 5 - major integrations select full release; pilot and bootstrap cannot certify complete policy
+  ---
+  duration_ms: 0.2467
+  type: 'test'
+  ...
+# Subtest: cycles, unknown suite IDs, duplicate features and traversal fail closed
+ok 6 - cycles, unknown suite IDs, duplicate features and traversal fail closed
+  ---
+  duration_ms: 0.3476
+  type: 'test'
+  ...
+# Subtest: schemas reject missing semantic fields, undeclared fields and empty declarations
+ok 7 - schemas reject missing semantic fields, undeclared fields and empty declarations
+  ---
+  duration_ms: 2.4978
+  type: 'test'
+  ...
+# Subtest: actual pilot registry and registered mandatory checks validate
+not ok 8 - actual pilot registry and registered mandatory checks validate
+  ---
+  duration_ms: 334.4517
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\Publish548\\.sites-checkout\\tests\\qa242-policy.cjs:15:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Missing registered source tests/reina592*.cjs
+    + actual - expected
+    
+    + 'blocked'
+    - 'passed'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'passed'
+  actual: 'blocked'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\Publish548\.sites-checkout\tests\qa242-policy.cjs:15:141)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: certification requires source, scope, real artifacts and authenticated approval
+ok 9 - certification requires source, scope, real artifacts and authenticated approval
+  ---
+  duration_ms: 12.1796
+  type: 'test'
+  ...
+# Subtest: GitHub approval lookup rejects forged review digest, wrong owner, stale commit and dismissed review
+ok 10 - GitHub approval lookup rejects forged review digest, wrong owner, stale commit and dismissed review
+  ---
+  duration_ms: 2.1718
+  type: 'test'
+  ...
+# Subtest: performance uses approved target, comparable samples, every metric and regression limits
+ok 11 - performance uses approved target, comparable samples, every metric and regression limits
+  ---
+  duration_ms: 0.6707
+  type: 'test'
+  ...
+# Subtest: missing rendered evidence and unapproved hardware remain blocked, not passing
+ok 12 - missing rendered evidence and unapproved hardware remain blocked, not passing
+  ---
+  duration_ms: 0.2934
+  type: 'test'
+  ...
+# Subtest: unavailable tools preserve raw status as Blocked; assertions remain Failed
+ok 13 - unavailable tools preserve raw status as Blocked; assertions remain Failed
+  ---
+  duration_ms: 0.3212
+  type: 'test'
+  ...
+# Subtest: preexisting failure attribution requires comparable base, command, environment and failure log
+ok 14 - preexisting failure attribution requires comparable base, command, environment and failure log
+  ---
+  duration_ms: 0.1667
+  type: 'test'
+  ...
+# Subtest: baseline attribution cannot trust a forged summary or an unapproved base report
+ok 15 - baseline attribution cannot trust a forged summary or an unapproved base report
+  ---
+  duration_ms: 9.95
+  type: 'test'
+  ...
+# Subtest: partial feature certification cannot be hidden by setting registry coverage complete
+ok 16 - partial feature certification cannot be hidden by setting registry coverage complete
+  ---
+  duration_ms: 0.1649
+  type: 'test'
+  ...
+# Subtest: suite evidence is immutable and generated artifacts are restored even on failed assertions
+ok 17 - suite evidence is immutable and generated artifacts are restored even on failed assertions
+  ---
+  duration_ms: 19.6483
+  type: 'test'
+  ...
+# Subtest: report containment guard rejects a linked path before any IO to its target
+ok 18 - report containment guard rejects a linked path before any IO to its target
+  ---
+  duration_ms: 1.7395
+  type: 'test'
+  ...
+# Subtest: report symlinks/junctions cannot redirect writes into gameplay or outside the workspace
+ok 19 - report symlinks/junctions cannot redirect writes into gameplay or outside the workspace # SKIP Blocked: local host denies symlink/junction fixtures; real fixture must run on supported CI
+  ---
+  duration_ms: 3.1452
+  type: 'test'
+  ...
+# Subtest: recommendations never approve incomplete, dirty, failed or pilot results
+ok 20 - recommendations never approve incomplete, dirty, failed or pilot results
+  ---
+  duration_ms: 0.1669
+  type: 'test'
+  ...
+# Subtest: impact-required render suites cannot be silently skipped by the initial profile
+ok 21 - impact-required render suites cannot be silently skipped by the initial profile
+  ---
+  duration_ms: 0.0906
+  type: 'test'
+  ...
+# Subtest: runner integration keeps previous run/logs immutable and rejects source changes during execution
+ok 22 - runner integration keeps previous run/logs immutable and rejects source changes during execution
+  ---
+  duration_ms: 934.6256
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 20
+# fail 1
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 1415.3961

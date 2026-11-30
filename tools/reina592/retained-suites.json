@@ -1,0 +1,22 @@
+{
+  "reina590-effects": [
+    "tests/reina590-effects.cjs",
+    "tests/reina590-preservation.cjs",
+    "tests/reina588-hitch.cjs",
+    "tests/reina587-cleanup.cjs",
+    "tests/reina587-grip.cjs",
+    "tests/reina583-render-owner.cjs",
+    "tests/reina582-grip.cjs",
+    "tests/reina582-crowd.cjs",
+    "tests/reina580-landing.cjs",
+    "tests/reina581-transition.cjs"
+  ],
+  "reina591-current": [
+    "tests/reina591-current.cjs",
+    "tests/reina590-effects.cjs",
+    "tests/reina590-preservation.cjs",
+    "tests/reina588-hitch.cjs",
+    "tests/reina587-grip.cjs",
+    "tests/reina587-cleanup.cjs"
+  ]
+}

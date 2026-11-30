@@ -1,0 +1,29 @@
+node:assert:150
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: Gameplay changed outside the declared FeastFleet 397 source: dist/game.js
++ actual - expected
+
++ '1d694bd0984825c394047a9d39b1451831ea2d26b15be7f354476ca938d08f19'
+- 'dda9b22a6c75a72c2260a41ffb4ab6177b610b03504c2ca89aec56f457d7017a'
+
+    at verify (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa397\preserved.cjs:15:5)
+    at Object.fromBefore (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa397\preserved.cjs:21:3)
+    at Object.verify (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa242\diagnostics-history.cjs:5:363)
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\diagnostics307-input.cjs:5:49)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at main (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa242\diagnostics-history.cjs:6:267)
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa242\diagnostics-history.cjs:7:57)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '1d694bd0984825c394047a9d39b1451831ea2d26b15be7f354476ca938d08f19',
+  expected: 'dda9b22a6c75a72c2260a41ffb4ab6177b610b03504c2ca89aec56f457d7017a',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.21.0

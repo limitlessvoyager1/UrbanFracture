@@ -16,7 +16,7 @@ P.ai=function(e,dt){if(e.type!=='boss'||e.dormant||e.alleyWaiting||e.fleeing||e.
  if(e.recovering>0){e.walk=0;return;}const p=this.player;if(p.hp<=0||p.heldBy||p.down){e.walk=0;return;}if(e.hp<=e.maxHp*.5&&e.phase<1){this.enemyAct(e,'switch',.85,.4,{phase:1,weapon:'bat',iFrames:false});return;}
  const dx=p.x-e.x,gap=Math.abs(dx),dy=p.y-e.y;e.dir=Math.sign(dx)||e.dir;
  const crowded=this.enemies.filter(o=>o!==e&&o.hp>0&&!o.dormant&&o.act&&!['switch','draw','vulnerabilityCue'].includes(o.act.name)).length>=2;
- if(!e.whistleUsed100&&e.noAlliesSince100!==undefined&&this.time-e.noAlliesSince100>15){e.whistleUsed100=true;this.jackalAttack100(e,'jackalWhistle');this.fx(e.x,e.y-145,'WHISTLE!','#e7d6ff');this.event('jackalWhistle');return;}
+ if(!this.practice278&&!e.whistleUsed100&&e.noAlliesSince100!==undefined&&this.time-e.noAlliesSince100>15){e.whistleUsed100=true;this.jackalAttack100(e,'jackalWhistle');this.fx(e.x,e.y-145,'WHISTLE!','#e7d6ff');this.event('jackalWhistle');return;}
  if(e.counterPending100&&e.cd<=0){e.counterPending100=false;if(gap<170&&Math.abs(dy)<32){this.jackalAttack100(e,'jackalBatPower');return;}}
  if(!crowded&&e.cd<=0&&p.jump>.10&&gap<115&&Math.abs(dy)<28&&this.time>=(e.antiReady100||0)&&e.recovering<=0){e.antiReady100=this.time+4.5;this.enemyAct(e,'weaponRise',1.15,.32,{antiAir:true,damage:e.weapon==='knife'?12:16,knock:true,reach:126,weapon:e.weapon,iFrames:false});return;}
  if(!crowded&&e.cd<=0&&Math.abs(dy)<32){

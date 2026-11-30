@@ -1,0 +1,27 @@
+C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa481\worker-suite.cjs:7
+const m=new Module(file);m.filename=file;m.paths=Module._nodeModulePaths(path.dirname(file));try{m._compile(source,file);}catch(error){if(record.id==='worker-integration233'&&error.expected===null&&error.actual?.type)console.error('UNRESOLVED current spawn-denial assertion: native generic factory returned '+error.actual.type+'; original assertion retained.');throw error;}
+                                                                                                                                                                                                                                                                                                                                                                         ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+160 !== 100
+
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\workers233-integration.cjs:3:1035)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa481\worker-suite.cjs:7:100)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 160,
+  expected: 100,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.21.0

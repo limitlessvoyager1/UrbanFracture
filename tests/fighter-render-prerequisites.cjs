@@ -9,7 +9,7 @@ eq(P.canvasCheck(()=>file,()=>({createCanvas:()=>({getContext:()=>({})})})).stat
 eq(P.canvasCheck(()=>file,()=>{throw Object.assign(Error('missing platform binding'),{code:'MODULE_NOT_FOUND'});}).status,'unavailable','missing native binding unavailable');
 const selected=P.selectScripts(),scripts=P.indexScripts();eq(selected.length,new Set(selected).size,'no duplicate bootstrap modules');
 ok(selected.every((f,i)=>!i||scripts.indexOf(selected[i-1])<scripts.indexOf(f)),'shipping script order');
-for(const file of P.manifest.lateRequired){ok(selected.includes(file),'late owner '+file);const m=structuredClone(P.manifest);m.renderModules=m.renderModules.filter(f=>f!==file);checks++;A.throws(()=>P.selectScripts(scripts,m),/omitted|Unreviewed/,'omitted current owner rejected');}
+for(const file of P.manifest.lateRequired){ok(selected.includes(file),'late owner '+file);const m=structuredClone(P.manifest);m.renderModules=m.renderModules.filter(f=>f!==file);m.dataModules=m.dataModules.filter(f=>f!==file);checks++;A.throws(()=>P.selectScripts(scripts,m),/omitted|Unreviewed/,'omitted current owner rejected');}
 for(const file of Object.keys(P.manifest.excludedDrawModules))ok(!selected.includes(file),'browser-only inspector excluded '+file);
 checks++;A.throws(()=>P.selectScripts(scripts.filter(f=>f!=='sprites.js')),/missing/,'missing native module fails');
 checks++;A.throws(()=>P.selectScripts([...scripts].reverse()),/boundaries/,'invalid boundaries fail');

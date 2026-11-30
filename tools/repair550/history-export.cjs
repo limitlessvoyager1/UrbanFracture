@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('fs'),path=require('path'),cp=require('child_process'),crypto=require('crypto'),out='source-art/repair550/history',repo='C:/Users/spiri/Documents/Codex/2026-11-15/ca/work/Broxton514Current/.sites-checkout';
+fs.mkdirSync(out,{recursive:true});const digest=(algorithm,b)=>crypto.createHash(algorithm).update(b).digest('hex'),objectHash=(kind,b)=>digest('sha1',Buffer.concat([Buffer.from(kind+' '+b.length+'\0'),b]));
+const manifest={scope:'Exact historical Git objects and path proofs from older local checkout. No invented baseline, no image encoding, no branch merge.',commits:{},trees:{},blobs:{},requests:{}};
+function object(kind,sha){const b=cp.execFileSync('git',['-C',repo,'cat-file',kind,sha],{maxBuffer:20*1024*1024});if(objectHash(kind,b)!==sha)throw Error('Git object mismatch');const file=out+'/'+sha+'.'+kind;fs.writeFileSync(file,b);return{b,file};}
+function tree(sha){if(manifest.trees[sha])return fs.readFileSync(manifest.trees[sha]);const o=object('tree',sha);manifest.trees[sha]=o.file;return o.b;}
+function find(b,name){let at=0;while(at<b.length){const space=b.indexOf(32,at),zero=b.indexOf(0,space),entry=b.subarray(space+1,zero).toString('utf8'),sha=b.subarray(zero+1,zero+21).toString('hex');if(entry===name)return sha;at=zero+21;}throw Error('Historical tree path missing '+name);}
+function capture(commit,file){if(!manifest.commits[commit]){const o=object('commit',commit),root=o.b.toString('utf8').match(/^tree ([a-f0-9]{40})\n/)[1];manifest.commits[commit]={file:o.file,root};}let sha=manifest.commits[commit].root;const parts=file.split('/');for(const [i,name]of parts.entries()){sha=find(tree(sha),name);if(i===parts.length-1)break;}const blob=object('blob',sha);manifest.blobs[sha]={file:blob.file,size:blob.b.length,sha256:digest('sha256',blob.b)};manifest.requests[commit+':'+file]=sha;}
+const old='2b2e5bccc126a898ad5448a82d627d351ce7723d',pin=JSON.parse(fs.readFileSync('source-art/gunner518/contact-follow518.json'));
+for(const file of ['dist/gunner505.js','dist/maul175.js','dist/forest-grab501.js','dist/game360.js','dist/nightshade-world350.js','tests/gunner173.cjs','tests/maul175.cjs',pin.file])capture(old,file);
+capture('eca88098cd9df3503f5520c0e7255d6159a0a8ef','dist/forest-grab501-view.js');
+for(const file of ['tools/repair456/home-replay.cjs','tools/repair456/uptown-native.cjs'])capture('54f15a3519f116576bf5185da0d092c762493166',file);
+fs.writeFileSync(out+'/manifest.json',JSON.stringify(manifest,null,2)+'\n');console.log(JSON.stringify({commits:Object.keys(manifest.commits).length,treeObjects:Object.keys(manifest.trees).length,sourceBlobs:Object.keys(manifest.blobs).length,requests:Object.keys(manifest.requests).length,imagesExported:0}));

@@ -1,0 +1,6 @@
+const fs=require('fs'),crypto=require('crypto');
+const totals=p=>{const q=JSON.parse(fs.readFileSync(p));return{trials:q.rows.length,cleanOverlapFrames:q.rows.reduce((n,r)=>n+r.cleanStandingOverlapFrames,0),stationaryFrames:q.rows.flatMap(r=>r.episodes).reduce((n,e)=>n+e.stationary,0),maxEpisode:Math.max(...q.rows.flatMap(r=>r.episodes).map(e=>e.frames)),directorLimitFailures:q.counts.limitFailures};};
+const crowd={before:totals('reports573/crowd-before.json'),candidate:totals('reports573/crowd-candidate.json'),final:totals('reports573/crowd-final.json'),fullCertification:false};
+fs.writeFileSync('reports573/crowd-comparison.json',JSON.stringify(crowd,null,2)+'\n');
+const q=JSON.parse(fs.readFileSync('reports573/summary.json'));q.crowd=crowd;fs.writeFileSync('reports573/summary.json',JSON.stringify(q,null,2)+'\n');
+const files=[];function walk(p){for(const e of fs.readdirSync(p,{withFileTypes:true})){const s=p+'/'+e.name;if(e.isDirectory())walk(s);else if(!s.endsWith('/evidence-manifest.json'))files.push({path:s,sha256:crypto.createHash('sha256').update(fs.readFileSync(s)).digest('hex')});}}walk('reports573');fs.writeFileSync('reports573/evidence-manifest.json',JSON.stringify({fullCertification:false,files},null,2)+'\n');console.log(JSON.stringify(crowd));

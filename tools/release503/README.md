@@ -1,0 +1,7 @@
+# Expanded-limit correction for saved Forest/Broxton publication
+
+The relay publisher resolved prior upload transport errors and exposed the additional256MiB expanded archive cap.502's269324288-byte expanded artifact was rejected, with no new saved/deployed version; live497 remained unchanged. Preserve that rejection and all502 evidence.
+
+503 adds one independently audited, explicit data redirect for the nine old refined Reina frames. Same alpha and dimensions, same modern displayed output, original source and exact delivered RGB archived. No713 saved native/source modules or13 new repair artwork assets change. All three registration references must pass the original-RGB control versus actual redirect, including cold uninstrumented first draws and real costume readiness. Build/verify/promote are separately versioned. Both input and expanded output must remain below268435456bytes.
+
+Broxton's saved core poses, corrected silhouette, bounded chain patches, three-hit combo/uppercut knockdown, throw changes and two-hand hopping chokeslam are included; Forest's .95 presentation and grounded-maul correction are included. Nightshade defense remains. Existing animation/contact/art, charge141/controller144, full-profile, hardware and performance holds remain visible. OFF candidate Forest animation/Gunner pairs, Broxton499 walking and Marcus art are not silently enabled. No abandoned496 source or GitHub stack merge.

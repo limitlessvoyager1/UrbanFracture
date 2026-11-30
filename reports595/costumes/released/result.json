@@ -1,0 +1,365 @@
+{
+  "rows": [
+    {
+      "outfit": null,
+      "id": "thug",
+      "dir": -1,
+      "frame": 51,
+      "hp": 36,
+      "plan": {
+        "n": 3,
+        "k": 1.4698448503200001,
+        "dx": -13.089947098977703,
+        "near": null,
+        "hand": [
+          20.86095238095238,
+          -80.90666666666667
+        ],
+        "far": [
+          34.39238095238095,
+          -89.08190476190475
+        ],
+        "narrow592": true,
+        "hold593": false,
+        "victim": 1050,
+        "rear": true,
+        "committedKnee593": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair592/reina-rear-knee.png"
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": null,
+      "id": "thug",
+      "dir": 1,
+      "frame": 51,
+      "hp": 36,
+      "plan": {
+        "n": 3,
+        "k": 1.4698448503200001,
+        "dx": -13.089947098977703,
+        "near": null,
+        "hand": [
+          20.86095238095238,
+          -80.90666666666667
+        ],
+        "far": [
+          34.39238095238095,
+          -89.08190476190475
+        ],
+        "narrow592": true,
+        "hold593": false,
+        "victim": 1063,
+        "rear": true,
+        "committedKnee593": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair592/reina-rear-knee.png"
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": null,
+      "id": "hitch",
+      "dir": -1,
+      "frame": 51,
+      "hp": 20,
+      "plan": {
+        "n": 3,
+        "k": 1.4698448503200001,
+        "dx": -13.089947098977703,
+        "near": null,
+        "hand": [
+          20.86095238095238,
+          -80.90666666666667
+        ],
+        "far": [
+          62.58285714285714,
+          -88.8
+        ],
+        "narrow592": false,
+        "hold593": false,
+        "victim": 1076,
+        "rear": true,
+        "committedKnee593": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": null,
+      "id": "hitch",
+      "dir": 1,
+      "frame": 51,
+      "hp": 20,
+      "plan": {
+        "n": 3,
+        "k": 1.4698448503200001,
+        "dx": -13.089947098977703,
+        "near": null,
+        "hand": [
+          20.86095238095238,
+          -80.90666666666667
+        ],
+        "far": [
+          62.58285714285714,
+          -88.8
+        ],
+        "narrow592": false,
+        "hold593": false,
+        "victim": 1089,
+        "rear": true,
+        "committedKnee593": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "royal-uniform",
+      "id": "thug",
+      "dir": -1,
+      "frame": 51,
+      "hp": 36,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1102,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "royal-uniform",
+      "id": "thug",
+      "dir": 1,
+      "frame": 51,
+      "hp": 36,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1115,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "royal-uniform",
+      "id": "hitch",
+      "dir": -1,
+      "frame": 51,
+      "hp": 20,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1128,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "royal-uniform",
+      "id": "hitch",
+      "dir": 1,
+      "frame": 51,
+      "hp": 20,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1141,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "pheasant-kimono",
+      "id": "thug",
+      "dir": -1,
+      "frame": 51,
+      "hp": 36,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1154,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "pheasant-kimono",
+      "id": "thug",
+      "dir": 1,
+      "frame": 51,
+      "hp": 36,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1167,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "pheasant-kimono",
+      "id": "hitch",
+      "dir": -1,
+      "frame": 51,
+      "hp": 20,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1180,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "pheasant-kimono",
+      "id": "hitch",
+      "dir": 1,
+      "frame": 51,
+      "hp": 20,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1193,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "pheasant-kimono-blue",
+      "id": "thug",
+      "dir": -1,
+      "frame": 51,
+      "hp": 36,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1206,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "pheasant-kimono-blue",
+      "id": "thug",
+      "dir": 1,
+      "frame": 51,
+      "hp": 36,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1219,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "pheasant-kimono-blue",
+      "id": "hitch",
+      "dir": -1,
+      "frame": 51,
+      "hp": 20,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1232,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "outfit": "pheasant-kimono-blue",
+      "id": "hitch",
+      "dir": 1,
+      "frame": 51,
+      "hp": 20,
+      "plan": {
+        "dx": -19.22899471802532,
+        "hand": [
+          55,
+          -74
+        ],
+        "near": null,
+        "rear": true,
+        "k": 1.4698448503200001,
+        "victim": 1245,
+        "retainedRear594": true
+      },
+      "nativeUnchanged": true
+    }
+  ],
+  "scope": "16 installed renderer released third rear knees; all costumes/both facings. Not broad artistic certification."
+}

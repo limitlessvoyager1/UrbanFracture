@@ -1,0 +1,3 @@
+'use strict';const fs=require('node:fs'),path=require('node:path'),Module=require('node:module'),R=path.resolve(__dirname,'../..');
+async function fixture(kind){const file=R+'/tests/'+kind+'-rebuild.cjs',s=fs.readFileSync(file,'utf8'),a=s.indexOf(kind==='highway'?'async function coverage()':'async function rendering()'),b=s.indexOf('let positions',a);if(a<0||b<0)throw Error(kind);const m=new Module(file);m.filename=file;m.paths=Module._nodeModulePaths(path.dirname(file));m._compile(s.slice(0,a)+s.slice(a,b)+`return {N,sb,H,art,weather,c,render:${kind==='feds'?'frame':'draw'}};}module.exports=${kind==='highway'?'coverage':'rendering'}();`,file);return m.exports;}
+module.exports={fixture};

@@ -14,3 +14,57 @@ const reach={};for(const h of heroes){const p=N.actor(h,0,480),d=W.profile(h,'lo
 for(const h of heroes)for(const dir of [-1,1]){const{g,p,e}=setup(h);p.dir=dir;e.x=p.x+dir*90;W.equip(g,'pipe');g.command('attack',{});const a=p.act,d=a.profile249;for(let f=0;f<=d.startup+d.active+d.recovery;f++){a.t=f/60;W.advance(g,p,a);}ok(e.hp<1000,'actual weapon contact both facings '+h+dir);}
 for(const kind of ['colt204','baylor237']){const{g,p,e}=setup('orion','enforcer');e[kind]=true;g.damage(e,24,1,false,{attacker:p,weaponArmor249:true});ok(e.hp===976,'bespoke boss armor bypass '+kind);}
 console.log('PASS249 actual reach',JSON.stringify(reach),'both facings and bespoke armor');
+
+for(const hz of [30,60,120])for(const dir of [-1,1])for(const weapon of ['knife','pipe']){
+ const {g,p,e}=setup('forest');
+ p.dir=dir;e.x=p.x+dir*175;
+ const floor={id:'forest-floor',weapon,uses:3,x:p.x-dir*24,y:p.y,zone:g.zone};
+ const farther={...floor,id:'farther',x:p.x+dir*38};
+ const wrongLane={...floor,id:'off-lane',x:p.x,y:p.y+70};
+ W.drops(g).push(floor,farther,wrongLane);
+ ok(!W.equip(g,weapon),'Forest cannot equip foreign weapons');
+ ok(g.command('pickup',{}),'Forest scoops with the normal pickup input');
+ const a=p.act;
+ assert.equal(a.weapon248,'pickupThrow');
+ assert.equal(p.dir,-dir,'Forest turns toward the dropped object');
+ ok(!g.command('pickup',{}),'a second input cannot duplicate the throw');
+ let collects=0,releases=0,previous=false;
+ for(let tick=0;tick<Math.ceil(hz*.95);tick++){
+  g.tick(1/hz,{});
+  assert(!p.heldWeapon248,'Forest never equips a scooped weapon');
+  if(a.taken248&&!previous){
+   assert(a.t+1e-7>=W.forestThrow.pickup);
+   ok(!W.drops(g).includes(floor),'pickup frame consumes the nearest in-lane drop');
+   collects++;
+  }
+  previous=!!a.taken248;
+  if(a.thrown248&&releases===0){
+   const shot=g.thrownWeapons248[0];
+   assert(a.t+1e-7>=W.forestThrow.release);
+   assert.equal(shot?.w,weapon);
+   assert.equal(shot.dir,dir,'throws in facing at button press');
+   assert(!shot.charged);
+   releases++;
+  }
+ }
+ assert.equal(collects,1);
+ assert.equal(releases,1);
+ assert.equal(e.hp,984,'the projectile does normal throw damage');
+ assert(!p.act&&!p.weaponAction248);
+ ok(W.drops(g).includes(farther)&&W.drops(g).includes(wrongLane),'only one eligible weapon was consumed');
+}
+for(const phase of ['before pickup','after pickup','after release']){
+ const {g,p,e}=setup('forest');
+ const floor={id:'forest-floor',weapon:'knife',uses:4,x:p.x+24,y:p.y,zone:g.zone};
+ W.drops(g).push(floor);
+ ok(g.command('pickup',{}),'starts interruptible scoop');
+ const a=p.act;
+ const time={'before pickup':.1,'after pickup':.32,'after release':.47}[phase];
+ while(a.t<time-1e-7)g.tick(1/60,{});
+ g.damage(p,9,-1,false,{attacker:e});
+ g.tick(1/60,{});
+ assert.notEqual(p.act,a);
+ assert.equal(W.drops(g).filter(q=>q.id===floor.id).length,phase==='after release'?0:1);
+ assert(!p.heldWeapon248);
+}
+console.log('PASS248 Forest one-button pickup, automatic projectile, interruption and cleanup at three tick rates');

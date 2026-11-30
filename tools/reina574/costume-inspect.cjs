@@ -1,0 +1,1 @@
+const fs=require('fs'),vm=require('vm');const s={};vm.runInNewContext(fs.readFileSync('dist/reina-uniform-data.js','utf8'),s);fs.writeFileSync('reports574/costume-frames.json',JSON.stringify(s.ReinaUniformData));

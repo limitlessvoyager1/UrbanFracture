@@ -1,0 +1,13 @@
+62 native playbacks, 2777 alternate render samples, 13 unmatched samples
+AssertionError [ERR_ASSERTION]: All visible sampled frames must render costume art
+
+13 !== 0
+
+    at main (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\reina-royal-uniform\verify.cjs:146:40) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 13,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

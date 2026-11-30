@@ -1,0 +1,434 @@
+TAP version 13
+# Subtest: native combo retries a denied contact inside its existing active window 30Hz dir -1
+ok 1 - native combo retries a denied contact inside its existing active window 30Hz dir -1
+  ---
+  duration_ms: 224.9379
+  type: 'test'
+  ...
+# Subtest: native combo retries a denied contact inside its existing active window 30Hz dir 1
+ok 2 - native combo retries a denied contact inside its existing active window 30Hz dir 1
+  ---
+  duration_ms: 109.4204
+  type: 'test'
+  ...
+# Subtest: native combo retries a denied contact inside its existing active window 60Hz dir -1
+ok 3 - native combo retries a denied contact inside its existing active window 60Hz dir -1
+  ---
+  duration_ms: 114.7172
+  type: 'test'
+  ...
+# Subtest: native combo retries a denied contact inside its existing active window 60Hz dir 1
+ok 4 - native combo retries a denied contact inside its existing active window 60Hz dir 1
+  ---
+  duration_ms: 112.3844
+  type: 'test'
+  ...
+# Subtest: native combo retries a denied contact inside its existing active window 120Hz dir -1
+ok 5 - native combo retries a denied contact inside its existing active window 120Hz dir -1
+  ---
+  duration_ms: 135.1043
+  type: 'test'
+  ...
+# Subtest: native combo retries a denied contact inside its existing active window 120Hz dir 1
+ok 6 - native combo retries a denied contact inside its existing active window 120Hz dir 1
+  ---
+  duration_ms: 131.0599
+  type: 'test'
+  ...
+# Subtest: no hit is added after the active window closes
+ok 7 - no hit is added after the active window closes
+  ---
+  duration_ms: 114.6476
+  type: 'test'
+  ...
+# Subtest: accepted targets deduplicate per event, while separate targets and later strike keys remain legal
+ok 8 - accepted targets deduplicate per event, while separate targets and later strike keys remain legal
+  ---
+  duration_ms: 91.7787
+  type: 'test'
+  ...
+# Subtest: native guard consumes one contact even when block flash was already at its peak
+ok 9 - native guard consumes one contact even when block flash was already at its peak
+  ---
+  duration_ms: 86.0028
+  type: 'test'
+  ...
+# Subtest: wake protection may expire inside a native melee window; lane/range and invalid targets still reject
+ok 10 - wake protection may expire inside a native melee window; lane/range and invalid targets still reject
+  ---
+  duration_ms: 89.4766
+  type: 'test'
+  ...
+# Subtest: laser retry uses the original window and applies one damage/electrical event
+ok 11 - laser retry uses the original window and applies one damage/electrical event
+  ---
+  duration_ms: 91.9993
+  type: 'test'
+  ...
+# Subtest: retained production source reproduces the consumed-rejection bug
+ok 12 - retained production source reproduces the consumed-rejection bug
+  ---
+  duration_ms: 118.8142
+  type: 'test'
+  ...
+# Subtest: recursive native admission cannot apply the same action/event/target twice
+ok 13 - recursive native admission cannot apply the same action/event/target twice
+  ---
+  duration_ms: 90.8151
+  type: 'test'
+  ...
+# Subtest: a rejected throwing admission releases its temporary reservation
+ok 14 - a rejected throwing admission releases its temporary reservation
+  ---
+  duration_ms: 92.0115
+  type: 'test'
+  ...
+# Subtest: confirmed guard cost consumes a contact with an unchanged flash value
+ok 15 - confirmed guard cost consumes a contact with an unchanged flash value
+  ---
+  duration_ms: 88.4946
+  type: 'test'
+  ...
+# Subtest: unprotected native combo damage timing resources and configuration match retained production
+not ok 16 - unprotected native combo damage timing resources and configuration match retained production
+  ---
+  duration_ms: 178.3952
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tests\\orion387-hit-registration.cjs:16:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    ... Skipped lines
+    
+      {
+        air: 220,
+        airMoves: {
+          airDown: {
+            active: 6,
+    ...
+          frames: [
+    -       19,
+            21,
+    +       24,
+    +       29,
+    +       63
+    -       25,
+    -       55
+          ],
+          hit: [
+            11,
+            13,
+            16,
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    hp: 130
+    heightScale: 1.1
+    walk: 121.98
+    run: 285
+    air: 220
+    apex: 108.1
+    repair: 0.17
+    runAcceleration: 570
+    runBraking: 760
+    dodgeCooldown: 2
+    version: 228
+    combo:
+      damage:
+        0: 5
+        1: 6
+        2: 7
+        3: 12
+      frames:
+        0: 19
+        1: 21
+        2: 25
+        3: 55
+      hit:
+        0: 11
+        1: 13
+        2: 16
+        3: 23
+      reach:
+        0: 86
+        1: 92
+        2: 100
+        3: 111
+      active:
+        0: 4
+        1: 4
+        2: 5
+        3: 6
+    dodge:
+      start: 5
+      active: 12
+      recover: 17
+      total: 29
+    electric:
+      standard: 0.36
+      strong: 0.23
+      mini: 0.16
+      boss: 0.1
+      immune: 1.15
+      repeatWindow: 4
+    repairMove:
+      start: 20
+      active: 0
+      recover: 20
+      total: 44
+    meteorMove:
+      start: 12
+      active: 37
+      recover: 55
+      total: 93
+    currentMove:
+      start: 26
+      active: 26
+      recover: 52
+      total: 90
+    laserMove:
+      start: 32
+      active: 19.8
+      recover: 60
+      total: 100
+      depth: 30
+      radius: 19
+    airMoves:
+      airNeutral:
+        start: 8
+        active: 5
+        recover: 13
+        total: 27
+      airDown:
+        start: 15
+        active: 6
+        recover: 21
+        total: 45
+    moves:
+      grab:
+        start: 30
+        active: 4
+        recover: 78
+        total: 108
+        release: 74
+        hits:
+          0:
+            0: 30
+            1: 4
+          1:
+            0: 42
+            1: 5
+          2:
+            0: 54
+            1: 5
+          3:
+            0: 74
+            1: 14
+      robo:
+        start: 34
+        active: 4
+        recover: 80
+        total: 116
+        release: 76
+        hits:
+          0:
+            0: 34
+            1: 12
+          1:
+            0: 56
+            1: 12
+          2:
+            0: 76
+            1: 6
+      inverted:
+        start: 70
+        active: 5
+        recover: 95
+        total: 129
+        release: 70
+        hits:
+          0:
+            0: 70
+            1: 34
+      counter:
+        start: 18
+        active: 4
+        recover: 22
+        total: 50
+        release: 18
+        hits:
+          0:
+            0: 18
+            1: 24
+      ascension:
+        start: 18
+        active: 5
+        recover: 113
+        total: 153
+        release: 77
+  actual:
+    hp: 130
+    heightScale: 1.1
+    walk: 121.98
+    run: 285
+    air: 220
+    apex: 108.1
+    repair: 0.17
+    runAcceleration: 570
+    runBraking: 760
+    dodgeCooldown: 2
+    version: 228
+    combo:
+      damage:
+        0: 5
+        1: 6
+        2: 7
+        3: 12
+      frames:
+        0: 21
+        1: 24
+        2: 29
+        3: 63
+      hit:
+        0: 11
+        1: 13
+        2: 16
+        3: 23
+      reach:
+        0: 86
+        1: 92
+        2: 100
+        3: 111
+      active:
+        0: 4
+        1: 4
+        2: 5
+        3: 6
+    dodge:
+      start: 5
+      active: 12
+      recover: 17
+      total: 29
+    electric:
+      standard: 0.36
+      strong: 0.23
+      mini: 0.16
+      boss: 0.1
+      immune: 1.15
+      repeatWindow: 4
+    repairMove:
+      start: 20
+      active: 0
+      recover: 20
+      total: 44
+    meteorMove:
+      start: 12
+      active: 37
+      recover: 55
+      total: 93
+    currentMove:
+      start: 26
+      active: 26
+      recover: 52
+      total: 90
+    laserMove:
+      start: 32
+      active: 19.8
+      recover: 60
+      total: 100
+      depth: 30
+      radius: 19
+    airMoves:
+      airNeutral:
+        start: 8
+        active: 5
+        recover: 13
+        total: 27
+      airDown:
+        start: 15
+        active: 6
+        recover: 21
+        total: 45
+    moves:
+      grab:
+        start: 30
+        active: 4
+        recover: 78
+        total: 108
+        release: 74
+        hits:
+          0:
+            0: 30
+            1: 4
+          1:
+            0: 42
+            1: 5
+          2:
+            0: 54
+            1: 5
+          3:
+            0: 74
+            1: 14
+      robo:
+        start: 34
+        active: 4
+        recover: 80
+        total: 116
+        release: 76
+        hits:
+          0:
+            0: 34
+            1: 12
+          1:
+            0: 56
+            1: 12
+          2:
+            0: 76
+            1: 6
+      inverted:
+        start: 70
+        active: 5
+        recover: 95
+        total: 129
+        release: 70
+        hits:
+          0:
+            0: 70
+            1: 34
+      counter:
+        start: 18
+        active: 4
+        recover: 22
+        total: 50
+        release: 18
+        hits:
+          0:
+            0: 18
+            1: 24
+      ascension:
+        start: 18
+        active: 5
+        recover: 113
+        total: 153
+        release: 77
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\orion387-hit-registration.cjs:16:544)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 15
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1961.4689

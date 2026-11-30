@@ -5,6 +5,7 @@ const stages={Initial:'WorkroomInitialCombat',ArsonEntry:'ArsonIntroduction',Ars
 function state(g){return g.lab149??={phase:g.zone===5?'StorageCombat':'Initial',stage:g.zone===5?'StorageCombat':'WorkroomInitialCombat',t:0,remaining:C.seconds,spawned:false,history:[]};}
 function phase(g,name){const q=state(g);q.phase=name;q.stage=stages[name]||name;q.t=0;(q.history??=[]).push({stage:q.stage,at:g.time});g.event('labState168',{stage:q.stage});return q;}
 function door(g){const z=g.zoneDefinition;return{x:g.zone===5?z.end-164:z.start+164,y:492,radius:48,minY:474,maxY:507};}
+function exit(g){return{x:g.zoneDefinition.start+822,y:465};}
 function cinematic(g){return g.uptown&&[5,6].includes(g.zone)&&['EnteringWorkroom','ArsonEntry','ArsonThrow','ArsonExit','FireTransition','Escape','Failed','GameOver','Completed'].includes(g.lab149?.phase);}
 function clearActions(g){const p=g.player;if(p.act?.forest125)N.Forest125?.cleanup(g,p.act,true);g.unlink(p);g.cancelCharge();g.buffer=null;p.holdBuffer=null;p.act=null;p.walk=0;p.running=false;p.jump=0;p.sticky166=null;p.blocking=false;g.projectiles=[];if(g.lab166){g.lab166.puddles=[];g.lab166.flasks=[];}}
 P.spawnZone=function(...args){const r=old.spawnZone.apply(this,args);this.lab149=null;this.labFailed149=false;if(this.uptown&&[5,6].includes(this.zone)){state(this);if(this.zone===6){const d=door(this);this.player.x=this.player.prevX=d.x+55;this.player.y=this.player.prevY=d.y;this.camera=this.zoneDefinition.start;}}return r;};
@@ -34,7 +35,10 @@ P.command=function(key,input={}){if(cinematic(this))return false;return old.comm
 P.tick=function(dt,input={}){if(!this.playing)return;if(this.uptownFade)return old.tick.call(this,dt,input);const step=Math.max(0,Math.min(.04,dt));if(cinematic(this)){const q=state(this),p=this.player;this.time+=step;q.t+=step;if(q.camera!=null)this.camera=q.camera;p.walk=0;if(['ArsonEntry','ArsonThrow','ArsonExit'].includes(q.phase)){q.panAge=(q.panAge||0)+step;this.camera=q.panFrom+(q.camera-q.panFrom)*N.clamp(q.panAge/.9,0,1);const dx=q.camera+480-p.x;if(Math.abs(dx)>3){p.x+=Math.sign(dx)*Math.min(Math.abs(dx),210*step);p.y+=(470-p.y)*Math.min(1,step*5);p.walk=1;p.walkPhase=(p.walkPhase+210*step/92)%1;}}
  if(q.phase==='EnteringWorkroom'){p.walk=1;p.x+=110*step;p.walkPhase=(p.walkPhase+110*step/92)%1;if(q.t>=.4)this.uptownFade={t:0,to:6};}
  else if(q.phase==='FireTransition'){if(q.t>=C.transition)wave(this);}
- else if(q.phase==='Escape'){const u=N.clamp(q.t/C.escapeSeconds,0,1),f=q.escapeFrom;p.x=p.prevX=f.x+(q.camera+480-f.x)*Math.min(1,u*2);p.y=p.prevY=f.y+(675-f.y)*u;p.walk=1;p.running=true;p.walkPhase=(p.walkPhase+step*2.8)%1;p.runPhase=(p.runPhase+step*2.8)%1;if(this.gunner125){const dog=this.gunner125;dog.x=p.x-65;dog.y=p.y+6;dog.walk=1;dog.running=true;dog.walkPhase=p.walkPhase;dog.runPhase=p.runPhase;dog.phase=p.runPhase;dog.state='run';dog.z=0;}if(u===1){phase(this,'Completed');this.uptownEnd='lab-exit';this.event('labEscape149');}}
+ else if(q.phase==='Escape'){const u=N.clamp(q.t/C.escapeSeconds,0,1),f=q.escapeFrom;
+ const destination={x:q.camera+480,y:675};
+ p.x=p.prevX=f.x+(destination.x-f.x)*Math.min(1,u*2);p.y=p.prevY=f.y+(destination.y-f.y)*u;
+ p.dir=Math.sign(destination.x-f.x)||p.dir;p.walk=1;p.running=true;p.walkPhase=(p.walkPhase+step*2.8)%1;p.runPhase=(p.runPhase+step*2.8)%1;if(this.gunner125){const dog=this.gunner125;dog.x=p.x-65;dog.y=p.y+6;dog.walk=1;dog.running=true;dog.walkPhase=p.walkPhase;dog.runPhase=p.runPhase;dog.phase=p.runPhase;dog.state='run';dog.z=0;}if(u===1){phase(this,'Completed');this.uptownEnd='lab-exit';this.event('labEscape149');}}
  else if(q.phase==='Failed'){if(q.t>=1.3){phase(this,'GameOver');this.lives=0;this.won=false;this.playing=false;this.event('defeat',{reason:'labTimeExpired149'});}}
  else if(['ArsonEntry','ArsonThrow','ArsonExit'].includes(q.phase))arson(this,q,step);return;}
  const r=old.tick.call(this,dt,input);if(!this.uptown||this.uptownFade||!this.playing||![5,6].includes(this.zone))return r;const p=this.player,q=state(this);
@@ -44,5 +48,5 @@ P.tick=function(dt,input={}){if(!this.playing)return;if(this.uptownFade)return o
  return r;};
 const baseBounds=Object.getOwnPropertyDescriptor(P,'bounds');Object.defineProperty(P,'bounds',{configurable:true,get(){const b=baseBounds.get.call(this);if(!this.uptown||![5,6].includes(this.zone))return b;const z=this.zoneDefinition;return{min:Math.max(b.min,z.start+195),max:Math.min(b.max,z.end-195)};}});
 function wallCovered(g,x,y){if(!g.uptown||![5,6].includes(g.zone))return false;const width=80+N.clamp((y-68)/472,0,1)*115,z=g.zoneDefinition;return x<z.start+width||x>z.end-width;}
-N.Lab149={wallCovered,config:C,state,door,cinematic,begin,wave,timeout,arson,safe,hazard,fireDamage,fireTick,victory,phase};
+N.Lab149={wallCovered,config:C,state,door,exit,cinematic,begin,wave,timeout,arson,safe,hazard,fireDamage,fireTick,victory,phase};
 })(typeof window!=='undefined'?window:globalThis);

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "level-world-anchors",
+  "description": "Local published-source repair counterpart: physical-exit GO anchors and grounded unsupported pickups; existing retail shelf and all collection/progression rules retained. Not deployed.",
+  "files": [
+    "dist/downtown345.js",
+    "qa/system242/LEVEL-WORLD-ANCHORS.md",
+    "qa/system242/changes/level-world-anchors.json",
+    "qa/system242/features.json",
+    "qa/system242/repair-references/level-world-anchors/downtown345.cjs.before.txt",
+    "qa/system242/repair-references/level-world-anchors/downtown345.js.before.txt",
+    "qa/system242/suites.json",
+    "tests/downtown345.cjs",
+    "tests/level-world-anchors.cjs",
+    "tools/qa242/level-anchor-render.cjs"
+  ],
+  "features": [
+    "qa242",
+    "campaign-world"
+  ],
+  "entities": {
+    "characters": [],
+    "moves": [],
+    "systems": [
+      "qa242",
+      "campaign-world"
+    ],
+    "levels": [
+      "restaurant",
+      "retail",
+      "hotel-street",
+      "condos",
+      "nightlife"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "visual": true,
+    "performance": false,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "DOWNTOWN-CAMERA-RELATIVE-EXIT-MARKER",
+    "DOWNTOWN-UNSUPPORTED-PICKUP-LIFT"
+  ]
+}

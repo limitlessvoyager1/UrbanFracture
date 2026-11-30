@@ -1,0 +1,1 @@
+PR36 QA401 review package. These corrected contracts and exact preservation bridges bind GitHub1463c51e, not the newer hosted runtime. Do not run them as hosted certification or overwrite the hosted native384/391/395, Docks, Route74 or other newer source. Frozen failed evidence is retained. No stable acceptance, merge, baseline/art/hardware approval or automatic waiver.

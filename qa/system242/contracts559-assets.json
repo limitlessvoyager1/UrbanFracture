@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "forest504-safe-families",
+  "previousCommand": [
+    "node",
+    "--test",
+    "tools/forest504/phase.test.cjs",
+    "tools/forest504/provider.test.cjs",
+    "tools/forest504/high-quality-idle.test.cjs"
+  ],
+  "command": [
+    "node",
+    "--test",
+    "tools/repair559/forest504-bridge.cjs"
+  ],
+  "originals": [
+    {
+      "path": "tools/forest504/phase.test.cjs",
+      "sha256LF": "cfe2dcc86e178a0eda37aa3be8d2d8132de176787c93448f7ff096df41cc8770"
+    },
+    {
+      "path": "tools/forest504/provider.test.cjs",
+      "sha256LF": "ec3901f7938da47217891688964be527843aa76e735936817d18ff77c6da7bd8"
+    },
+    {
+      "path": "tools/forest504/high-quality-idle.test.cjs",
+      "sha256LF": "1547f0aaaa9298b1b520b134cc5d9773c8c3cfd610f96bef87ffa0f2dd1630bd"
+    }
+  ],
+  "assets": [
+    {
+      "original": "dist/assets/forest499/locomotion.webp",
+      "canonical": "artwork/assets/forest499/locomotion.webp",
+      "sha256": "d5bc7517ae59970fd13c48b72859961c72dcc7e8b6e9968ee0c96ef45a608d8c"
+    },
+    {
+      "original": "dist/assets/forest499/forest-block.webp",
+      "canonical": "artwork/assets/forest499/forest-block.webp",
+      "sha256": "932cedadcae50e4311d8fb0bd9eea3a46d8e1ae0fd172c6aabb01e12ab81948a"
+    },
+    {
+      "original": "dist/assets/forest499/supine.webp",
+      "canonical": "artwork/assets/forest499/supine.webp",
+      "sha256": "a730a0f6dc90fa6e412600b31ee260496e5b5ee0cd50fa176d6a8dbce7f213d9"
+    },
+    {
+      "original": "dist/assets/forest499/hurt.webp",
+      "canonical": "artwork/assets/forest499/hurt.webp",
+      "sha256": "16a37fa3d37c55707cf2aeaa37f1bf999dc4b907931010451e33dd56fd645f59"
+    },
+    {
+      "original": "dist/assets/forest499/getup.webp",
+      "canonical": "artwork/assets/forest499/getup.webp",
+      "sha256": "94fedcdef06509dd02ffbf7088b805a9a25c807b375fd0032c7b0246a0ff8b1a"
+    }
+  ],
+  "failedLog": "reports242/runs/20261128T131048647Z-f349aa99/logs/forest504-safe-families.log",
+  "failedLogSHA256": "16f7b36bd8405772f45d3c88273899b7763dec77a8bc09fe7ed4e54aa3954054",
+  "scope": "QA-only exact-byte private-asset relocation; all original tests, missing-source negative cases and pure phase/body assertions execute unchanged. No readiness or body substitutions.",
+  "gameCertified": false
+}

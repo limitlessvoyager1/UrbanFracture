@@ -1,7 +1,7 @@
 /* Gate5: native knockdown clocks and complete authored presentation; no physics/timing writes. */
 (function(N){'use strict';const P=N.Brawler.prototype,EPS=1e-7,clamp=x=>N.clamp(x,0,1);
 function pilot(f){return !!f&&(f.type==='thug'&&N.Street209.is(f)&&!N.Workers233?.is(f)||f.type==='enforcer'&&N.Enemies210.is(f)&&!f.baylor237&&!f.casinoSecurity192&&!f.routeTruck197)&&!f.weapon&&!f.heldWeapon248;}
-function excluded(f){return N.Continuity296.paired(f)||f.flight||f.jump||f.shock||f.poolState193||f.pitFall202||f.act||f.dormant||f.fleeing;}
+function excluded(f){return N.Continuity296.paired(f)||f.flight||f.jump||f.poolState193||f.pitFall202||f.act||f.dormant||f.fleeing;}
 function plan(f,time){if(!pilot(f)||excluded(f)||!f.fall287?.back)return null;const family=f.type==='thug'?'marcus':'bruno',dir=f.fall287.sourceDir??f.dir,age=f.downAge||0,total=f.downTotal||0;
 if(f.down>0||f.hp<=0){if(!f.landed&&age<.32){const u=clamp(age/.32),keys=[[0,2],[.10,6],[.23,7],[.38,8],[.57,9],[.74,10],[.89,11]];let pose=2;for(const[t,i]of keys)if(u>=t)pose=i;return{family,pose,phase:u<.1?'impact-recoil':u<.38?'loss-of-balance':'fall',u,dir,ground:f.y};}
 if(f.hp>0&&total>0&&age>=total-.35){const u=clamp((age-total+.35)/.35),poses=[13,14,15,16,17,18,19,20,21,22,23],pose=poses[Math.min(10,Math.floor(u*11))];return{family,pose,phase:u<1/11?'get-up-preparation':u<9/11?'rising':'stand-brace',u,dir,ground:f.y};}

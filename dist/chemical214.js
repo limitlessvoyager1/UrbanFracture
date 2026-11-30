@@ -1,6 +1,6 @@
 
 (function(root){'use strict';const N=root.NeonCombat,P=N.Brawler.prototype,L=N.LabFighters166,D=N.Director148,C={slow:1.25,slowSpeed:.55,restraint:.5,immunity:4,defensiveOpportunity:.3,acidWeight:1.25,stickyWeight:1.4};
-const room=g=>g.uptown&&[5,6].includes(g.zone),state=g=>g.player.chemical214??={slow:null,immuneUntil:0,opportunity:.3,acid:false,observedAt:0,decisions:[],lastDenial:null};
+const room=g=>(g.uptown&&[5,6].includes(g.zone))||!!g.syndicateBase,state=g=>g.player.chemical214??={slow:null,immuneUntil:0,opportunity:.3,acid:false,observedAt:0,decisions:[],lastDenial:null};
 function safe(p){return p.hp>0&&!p.down&&!p.jump&&!p.flight&&!p.heldBy&&!p.hold&&!p.grappleSession119?.active&&!p.stun&&!p.shock;}
 function release(g,reason='expired'){const p=g.player,s=state(g);if(!p.sticky166?.chemical214)return;p.sticky166=null;s.slow=null;s.immuneUntil=g.time+C.immunity;s.opportunity=0;s.observedAt=g.time;p.stickyGrace166=s.immuneUntil;p.walk=0;p.running=false;g.event('labStickyRelease166',{reason,immuneUntil:s.immuneUntil});}
 function activeThreats(g){return D.pressure(g).rows.filter(r=>r.target!=='gunner');}

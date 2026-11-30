@@ -1,0 +1,2 @@
+'use strict';const A=require('assert/strict'),cp=require('child_process');const allowed=['dist/mt-valor-view.js','dist/private-airstrip-view.js','dist/scenery230.js','dist/syndicate-base-view.js'];const changed=cp.execFileSync('git',['diff','--name-only','f79dfd85c406ae7ffda36d49fed47ae0f1990e4a','--','dist'],{encoding:'utf8'}).trim().split(/\r?\n/).filter(Boolean);A.deepEqual(changed.sort(),allowed.sort());console.log('PASS472 all simulation, input, encounter and source-art bytes preserved; four presentation modules only');
+

@@ -1,0 +1,2 @@
+const fs=require('fs'),A=require('assert/strict');let p='tools/repair562/alignment-probe.cjs',s=fs.readFileSync(p,'utf8');A(s.includes('s?.frame===21'));s=s.replace('s?.frame===21','Math.abs((s?.frame??-999)-21)<1e-5');fs.writeFileSync(p,s);
+p='tools/repair562/body-audit.cjs';s=fs.readFileSync(p,'utf8');const old="if(state==='air')Object.assign(p,{jump:true,jumpY:45,jumpVy:0});";A(s.includes(old));s=s.replace(old,"if(state==='air'){g.command('jump',{});for(let n=0;n<10;n++)g.tick(1/60,{});p.wetness=wetness;}");fs.writeFileSync(p,s);

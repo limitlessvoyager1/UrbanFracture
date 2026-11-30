@@ -1,0 +1,3 @@
+'use strict';const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),A=require('node:assert/strict'),receipt=require('./preservation.json');const root=path.resolve(__dirname,'../..');
+function verify(file,read=fs.readFileSync){A.ok(Object.hasOwn(receipt.files,file),'Unreviewed QA preservation path: '+file);const bytes=read(path.join(root,file));A.equal(crypto.createHash('sha256').update(bytes).digest('hex'),receipt.files[file],'Gameplay changed during test-only QA repair: '+file+'; pinned source '+receipt.baselineCommit);return true;}
+module.exports={verify,ref:receipt.baselineCommit,files:receipt.files};

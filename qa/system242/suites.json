@@ -4,6 +4,172 @@
   "lastProductionCommit": "816960070ec4bb55243741bc19615b222d5b8d7d",
   "suites": [
     {
+      "id": "qa242-asset-paths441",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tests/qa441-asset-paths.py"
+      ],
+      "framework": "qa-platform-negative-fixtures",
+      "critical": true
+    },
+    {
+      "id": "fairways-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/fairways-rebuild.cjs"
+      ],
+      "framework": "level-rendering",
+      "critical": true
+    },
+    {
+      "id": "route74-native-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/route74197.cjs"
+      ],
+      "framework": "native-progression",
+      "critical": true
+    },
+    {
+      "id": "fairways441-render-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/fairways441.cjs"
+      ],
+      "framework": "canvas-world-state",
+      "critical": true
+    },
+    {
+      "id": "route441-entry",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/route441-entry.cjs"
+      ],
+      "framework": "native-progression",
+      "critical": true
+    },
+    {
+      "id": "uptown-water-depth440",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/uptown-water-depth.cjs"
+      ],
+      "framework": "canvas",
+      "critical": true
+    },
+    {
+      "id": "feastfleet-delivery397",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/feastfleet-delivery397.cjs"
+      ],
+      "framework": "native-economy",
+      "critical": true
+    },
+    {
+      "id": "feastfleet-phone397",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/feastfleet-phone397.cjs"
+      ],
+      "framework": "phone-ui",
+      "critical": true
+    },
+    {
+      "id": "feastfleet-economy396",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/feastfleet-economy396.cjs"
+      ],
+      "framework": "native-economy",
+      "critical": true
+    },
+    {
+      "id": "orion395-native",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/orion395.cjs"
+      ],
+      "framework": "orion395-high-leap-blitz",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports395/native-tests.json"
+      ]
+    },
+    {
+      "id": "orion395-render",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tools/orion395/render.cjs"
+      ],
+      "framework": "orion395-high-leap-blitz",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports395/render.json",
+        "reports395/native-review.webp"
+      ]
+    },
+    {
+      "id": "orion395-import",
+      "command": [
+        "python",
+        "tests/orion395-import.py"
+      ],
+      "framework": "orion395-high-leap-blitz",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": []
+    },
+    {
       "id": "validator-self-tests",
       "command": [
         "node",
@@ -153,9 +319,10 @@
       "id": "lab-scientists166",
       "command": [
         "node",
-        "tests/lab-fighters166.cjs"
+        "tools/qa484/current.cjs",
+        "tools/qa483/scientists.cjs"
       ],
-      "framework": "existing-combat",
+      "framework": "current-contract460",
       "profiles": [
         "initial",
         "release"
@@ -179,7 +346,8 @@
       "id": "campaign224",
       "command": [
         "node",
-        "tests/prison224-all.cjs"
+        "tools/qa484/contract-run.cjs",
+        "campaign224"
       ],
       "framework": "existing-cross-system",
       "profiles": [
@@ -187,14 +355,15 @@
       ],
       "critical": true,
       "generatedArtifacts": [
-        "PRISON224-results.json"
+        "reports484/campaign224.json"
       ]
     },
     {
       "id": "subway238",
       "command": [
         "node",
-        "tests/subway238.cjs"
+        "tools/qa484/contract-run.cjs",
+        "subway238"
       ],
       "framework": "existing-progression",
       "profiles": [
@@ -206,6 +375,7 @@
       "id": "stadium237",
       "command": [
         "node",
+        "tools/qa484/contract-run.cjs",
         "tests/stadium237.cjs"
       ],
       "framework": "existing-progression",
@@ -218,6 +388,7 @@
       "id": "security216-legacy",
       "command": [
         "node",
+        "tools/qa484/contract-run.cjs",
         "tests/security216.cjs"
       ],
       "framework": "existing-combat",
@@ -230,6 +401,7 @@
       "id": "current216-legacy",
       "command": [
         "node",
+        "tools/qa484/contract-run.cjs",
         "tests/current216.cjs"
       ],
       "framework": "existing-combat",
@@ -307,7 +479,8 @@
       "id": "broxton244-view",
       "command": [
         "node",
-        "tests/broxton244-view.cjs"
+        "tools/qa484/scene-regressions.cjs",
+        "broxton"
       ],
       "framework": "asset-animation-certification",
       "profiles": [
@@ -384,15 +557,21 @@
     {
       "id": "worker-reaction246",
       "command": [
-        "python",
-        "tests/worker-reaction246.py"
+        "node",
+        "tools/qa484/contract-python.cjs",
+        "tools/qa483/worker-reaction.py"
       ],
-      "framework": "asset-animation-certification",
+      "framework": "current-contract481",
       "profiles": [
         "initial",
         "release"
       ],
-      "critical": true
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports246/worker-reaction-components.json",
+        "reports481/worker-current.json"
+      ]
     },
     {
       "id": "subway247",
@@ -463,7 +642,7 @@
       "id": "weapon-proficiency249",
       "command": [
         "node",
-        "tests/weapons249.cjs"
+        "tools/qa484/weapon-current.cjs"
       ],
       "framework": "combat-regression",
       "profiles": [
@@ -515,53 +694,65 @@
       "id": "worker-regular233",
       "command": [
         "node",
-        "tests/workers233-regular.cjs"
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-regular.cjs"
       ],
-      "framework": "combat-regression",
+      "framework": "current-contract481",
       "profiles": [
         "initial",
         "release"
       ],
-      "critical": true
+      "critical": true,
+      "timeoutMs": 300000
     },
     {
       "id": "worker-heavy233",
       "command": [
         "node",
-        "tests/workers233-heavy.cjs"
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-heavy.cjs"
       ],
-      "framework": "combat-regression",
+      "framework": "current-contract481",
       "profiles": [
         "initial",
         "release"
       ],
-      "critical": true
+      "critical": true,
+      "timeoutMs": 300000
     },
     {
       "id": "worker-grabs233",
       "command": [
         "node",
-        "tests/workers233-grabs.cjs"
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-grabs.cjs"
       ],
-      "framework": "combat-regression",
+      "framework": "current-contract481",
       "profiles": [
         "initial",
         "release"
       ],
-      "critical": true
+      "critical": true,
+      "timeoutMs": 300000
     },
     {
       "id": "worker-integration233",
       "command": [
         "node",
-        "tests/workers233-integration.cjs"
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-integration.cjs"
       ],
-      "framework": "combat-regression",
+      "framework": "current-contract481",
       "profiles": [
         "initial",
         "release"
       ],
-      "critical": true
+      "critical": true,
+      "timeoutMs": 300000
     },
     {
       "id": "nightshade-foundation251",
@@ -2355,7 +2546,8 @@
       "id": "diagnostics307-input",
       "command": [
         "node",
-        "tests/diagnostics307-input.cjs"
+        "tools/qa484/history-current.cjs",
+        "input"
       ],
       "framework": "developer-diagnostics",
       "profiles": [
@@ -3245,7 +3437,7 @@
       "id": "home339-replay",
       "command": [
         "node",
-        "tests/home339-replay.cjs"
+        "tools/repair456/home-replay.cjs"
       ],
       "profiles": [
         "initial",
@@ -3254,7 +3446,8 @@
       "critical": true,
       "generatedArtifacts": [
         "reports339/replay-checks.json"
-      ]
+      ],
+      "framework": "current-contract460"
     },
     {
       "id": "player-resources340",
@@ -3294,7 +3487,8 @@
         "initial",
         "release"
       ],
-      "critical": true
+      "critical": true,
+      "timeoutMs": 360000
     },
     {
       "id": "grounded-pose-cache",
@@ -3527,7 +3721,7 @@
       "id": "direct-start-director-admission",
       "command": [
         "node",
-        "tests/direct-start-director-admission.cjs"
+        "tests/direct-admission550.cjs"
       ],
       "framework": "combat-state-transition",
       "profiles": [
@@ -4109,6 +4303,6537 @@
         "release"
       ],
       "critical": true
+    },
+    {
+      "id": "backup371-current",
+      "command": [
+        "node",
+        "tests/backup371.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup374-current",
+      "command": [
+        "node",
+        "tests/backup374.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup375-current",
+      "command": [
+        "node",
+        "tests/backup375.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup376-current",
+      "command": [
+        "node",
+        "tests/backup376.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup377-current",
+      "command": [
+        "node",
+        "tests/backup377.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "broxton366-current",
+      "command": [
+        "node",
+        "tests/broxton366.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina378-input-current",
+      "command": [
+        "node",
+        "tests/reina378-input.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina378-current",
+      "command": [
+        "node",
+        "tests/reina378.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina381-current",
+      "command": [
+        "node",
+        "tests/reina381.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina382-current",
+      "command": [
+        "node",
+        "tests/reina382.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina383-current",
+      "command": [
+        "node",
+        "tests/reina383.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "support370-current",
+      "command": [
+        "node",
+        "tests/support370.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "qa242-integrity",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa242-integrity.cjs"
+      ],
+      "framework": "qa-integrity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "qa242-release-integrity",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa242-release-integrity.cjs"
+      ],
+      "framework": "qa-integrity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "source-integrity",
+      "command": [
+        "node",
+        "--test",
+        "tests/source-integrity.cjs"
+      ],
+      "framework": "qa-integrity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina383-render-audit",
+      "command": [
+        "node",
+        "tools/reina383/audit.cjs"
+      ],
+      "framework": "current-rendered-evidence",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "broxton369-gait-order",
+      "command": [
+        "node",
+        "tools/broxton369/gait-order.cjs"
+      ],
+      "framework": "current-rendered-evidence",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup365-current",
+      "command": [
+        "node",
+        "tests/backup365.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "qa242-policy",
+      "command": [
+        "node",
+        "tools/qa460/policy.cjs"
+      ],
+      "framework": "qa242-policy-and-shared-controls",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "gamepad-current",
+      "command": [
+        "node",
+        "tests/gamepad.test.cjs"
+      ],
+      "framework": "qa242-policy-and-shared-controls",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "controller157-current",
+      "command": [
+        "node",
+        "tests/controller157.cjs"
+      ],
+      "framework": "qa242-policy-and-shared-controls",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "qa242-pilot",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa242-pilot.cjs"
+      ],
+      "framework": "qa-policy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nova333-current",
+      "command": [
+        "node",
+        "tools/qa242/run-nova333.cjs",
+        "tests/nova333.cjs"
+      ],
+      "framework": "current-character-coverage",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports333/runtime-checks.json"
+      ]
+    },
+    {
+      "id": "orion-current-coverage",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/qa242-orion-current.cjs"
+      ],
+      "framework": "current-orion-simulation-coverage",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports242/orion-current.json"
+      ]
+    },
+    {
+      "id": "orion-current-assets-v1",
+      "command": [
+        "node",
+        "tools/qa242/current-evidence.cjs",
+        "orion"
+      ],
+      "framework": "current-only-replacement-contract-v1",
+      "profiles": [
+        "initial"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-current-behavior-v1",
+      "command": [
+        "node",
+        "tools/qa242/current-evidence.cjs",
+        "nightshade"
+      ],
+      "framework": "current-only-replacement-contract-v1",
+      "profiles": [
+        "initial"
+      ],
+      "critical": true
+    },
+    {
+      "id": "diagnostics-current-preservation-v1",
+      "command": [
+        "node",
+        "tools/qa242/current-evidence.cjs",
+        "diagnostics"
+      ],
+      "framework": "current-only-replacement-contract-v1",
+      "profiles": [
+        "initial"
+      ],
+      "critical": true
+    },
+    {
+      "id": "energy-current-measurements-v1",
+      "command": [
+        "node",
+        "tools/qa242/current-evidence.cjs",
+        "energy"
+      ],
+      "framework": "current-only-replacement-contract-v1",
+      "profiles": [
+        "initial"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports242/current-energy-measurements.json"
+      ]
+    },
+    {
+      "id": "orion384-motion-import",
+      "command": [
+        "python",
+        "tests/orion384-import.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion385-locomotion",
+      "command": [
+        "node",
+        "--test",
+        "tests/orion385-locomotion.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion385-walk-import",
+      "command": [
+        "python",
+        "tests/orion385-walk.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion386-counters",
+      "command": [
+        "node",
+        "--test",
+        "tests/orion386-counters.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports386/counters.json"
+      ]
+    },
+    {
+      "id": "qa242-recovered-history",
+      "command": [
+        "node",
+        "tools/qa484/history-current.cjs",
+        "history"
+      ],
+      "framework": "qa242-policy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion387-hit-registration",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/orion387-hit-registration.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-foundation",
+      "command": [
+        "node",
+        "tests/orion228-foundation.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-physical",
+      "command": [
+        "node",
+        "tests/orion228-physical.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-repair",
+      "command": [
+        "node",
+        "tests/orion228-repair.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-grabs",
+      "command": [
+        "node",
+        "tests/orion228-grabs.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-specials",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/orion228-specials.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-integration",
+      "command": [
+        "node",
+        "tests/orion228-integration.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion388-weapon-aim",
+      "command": [
+        "node",
+        "--test",
+        "tests/orion388-weapon-aim.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-input",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina389-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-preservation",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina389-preservation.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-view",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina389-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-art",
+      "command": [
+        "python",
+        "tests/reina389-art.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-native-render",
+      "command": [
+        "node",
+        "tools/qa242/reina389-render-audit.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports389/repaired-native.json",
+        "reports389/repaired-native-R.webp",
+        "reports389/repaired-native-L.webp",
+        "reports389/repaired-scene.webp"
+      ]
+    },
+    {
+      "id": "reina390-input",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina390-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina390-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina390-native.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina390-view",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina390-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina390-art",
+      "command": [
+        "python",
+        "tests/reina390-art.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina390-render",
+      "command": [
+        "node",
+        "tools/qa242/reina390-render-audit.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports390/native-R.webp",
+        "reports390/native-L.webp",
+        "reports390/native-render.json"
+      ]
+    },
+    {
+      "id": "reina392-render",
+      "command": [
+        "node",
+        "tools/qa242/reina392-render-audit.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports392/native-R.webp",
+        "reports392/native-L.webp",
+        "reports392/native-render.json"
+      ]
+    },
+    {
+      "id": "reina393-published-render",
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "393"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports484/reina393/published-render.json"
+      ]
+    },
+    {
+      "id": "downtown394-facade-contract",
+      "command": [
+        "node",
+        "tools/qa242/facade394-contract.cjs"
+      ],
+      "framework": "qa-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports394/facade-contract.json"
+      ]
+    },
+    {
+      "id": "reina394-published-native",
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "394"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports484/reina394/native.json"
+      ]
+    },
+    {
+      "id": "reina395-art-contract",
+      "command": [
+        "node",
+        "tools/qa242/reina395-contract.cjs"
+      ],
+      "framework": "qa-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina395-completed-swings",
+      "command": [
+        "node",
+        "tests/reina395-recovery.cjs"
+      ],
+      "framework": "node-assert",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina395-native-contact-art",
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "395"
+      ],
+      "framework": "headless-native-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 600000,
+      "generatedArtifacts": [
+        "reports484/reina395/native-render.json"
+      ]
+    },
+    {
+      "id": "reina396-hair-contract",
+      "command": [
+        "node",
+        "tools/qa242/reina396-contract.cjs"
+      ],
+      "framework": "qa-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina396-native-preservation",
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "396"
+      ],
+      "framework": "native-current-replay",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina396-native-hair-render",
+      "command": [
+        "node",
+        "tools/qa242/reina396-hair-audit.cjs"
+      ],
+      "framework": "headless-native-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 600000,
+      "generatedArtifacts": [
+        "reports-reina396/hair-native.json"
+      ]
+    },
+    {
+      "id": "reina399-art-contract",
+      "command": [
+        "node",
+        "tools/qa242/reina399-contract.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "reina399-native-source",
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "399"
+      ],
+      "framework": "native-current-replay",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "reina399-recording-render",
+      "command": [
+        "node",
+        "tools/qa242/reina399-render-audit.cjs"
+      ],
+      "framework": "headless-native-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000,
+      "generatedArtifacts": [
+        "reports-reina399/native-render.json"
+      ]
+    },
+    {
+      "id": "reina399-costume-native",
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "costume",
+        "reports484/reina-costume-native.json"
+      ],
+      "framework": "headless-native-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000,
+      "generatedArtifacts": [
+        "reports484/reina-costume-native.json",
+        "reports484/reina-costume-native.json.blend.json"
+      ]
+    },
+    {
+      "id": "level-world-anchors",
+      "command": [
+        "node",
+        "--test",
+        "tests/level-world-anchors.cjs"
+      ],
+      "framework": "level-placement-regressions",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "level-world-anchor-render",
+      "command": [
+        "node",
+        "tools/qa242/level-anchor-render.cjs"
+      ],
+      "framework": "level-placement-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports-level-anchors/restaurant-window.png",
+        "reports-level-anchors/retail-window.png",
+        "reports-level-anchors/condo-window.png",
+        "reports-level-anchors/nightlife-window.png",
+        "reports-level-anchors/exit-2600.png",
+        "reports-level-anchors/exit-2700.png",
+        "reports-level-anchors/render.json"
+      ]
+    },
+    {
+      "id": "environment156-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment156.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment156-combat-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment-integration156.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment162-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment162.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment217-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment217.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment218-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment218.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "forest-road",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/forest-road.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "forest-road-shipping-browser",
+      "profiles": [
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/forest-road/browser-smoke.cjs"
+      ],
+      "timeoutMs": 240000,
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "weather-level-matrix",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/weather-level-matrix.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "weather-wind",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/weather-wind.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "weather-lighting",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/weather-lighting.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "weather-surfaces",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/weather-surfaces.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment229-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment229.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment229-integration-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment229-integration.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment229-hud-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment229-hud.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "government-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/government-rebuild.cjs"
+      ],
+      "framework": "existing-level-progression-and-render",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/chinatown-rebuild.cjs"
+      ],
+      "framework": "existing-level-progression-and-render",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "casino-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/casino-rebuild.cjs"
+      ],
+      "framework": "existing-level-progression-and-render",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "district443-render-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/district443.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports443/render-native.json"
+      ]
+    },
+    {
+      "id": "district443-package-dependencies",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/package443.cjs"
+      ],
+      "framework": "decoded-runtime-asset-dependencies",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports443/package-dependencies.json"
+      ]
+    },
+    {
+      "id": "government182-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/government182.cjs"
+      ],
+      "framework": "existing-government",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "government190-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/government190.cjs"
+      ],
+      "framework": "existing-government",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown235-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/chinatown235.cjs"
+      ],
+      "framework": "existing-chinatown",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown235-view-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/chinatown235-view.cjs"
+      ],
+      "framework": "existing-chinatown",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown235-campaign-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/chinatown235-campaign.cjs"
+      ],
+      "framework": "existing-chinatown",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "district443-package-verify",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "framework": "current-deployment-package",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "route74-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "route"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "slums-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/slums-rebuild.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "prison-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/prison-rebuild.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "routes444-render-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/routes-current.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports444/render-state.json"
+      ]
+    },
+    {
+      "id": "routes444-package-verify",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "subway247-current-view",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes444/subway247-view.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "subway238-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes444/subway238.cjs"
+      ],
+      "framework": "source-bound-level-progression",
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "cache444-world-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/cache444.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports444/cache-world.json"
+      ]
+    },
+    {
+      "id": "caches336-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/caches336.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "slums337-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/slums-current.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "messages335-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/messages335.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "cache444-view",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/cache444-view.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports444/cache-view.json",
+        "reports444/cache-room.jpg"
+      ]
+    },
+    {
+      "id": "environment444-equivalence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment444-equivalence.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "routes445-level-repairs",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/routes445.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports445/repair-tests.json",
+        "reports445/civilian-poses.jpg"
+      ]
+    },
+    {
+      "id": "routes445-package-verify",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "framework": "source-bound-package",
+      "critical": true,
+      "timeoutMs": 180000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "glass445-compositor-equivalence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/glass445-equivalence.cjs"
+      ],
+      "critical": true,
+      "framework": "source-bound-pixel-equivalence",
+      "timeoutMs": 180000,
+      "generatedArtifacts": [
+        "reports445/glass-equivalence.json"
+      ]
+    },
+    {
+      "id": "route445-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes445/route-rebuild.cjs"
+      ],
+      "critical": true,
+      "framework": "versioned-current-preservation",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "broxton445-current-view",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes445/broxton244-view.cjs"
+      ],
+      "critical": true,
+      "framework": "versioned-current-preservation",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "routes445-retained-levels",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes445/routes444.cjs"
+      ],
+      "critical": true,
+      "framework": "versioned-current-preservation",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports444/render-state.json"
+      ]
+    },
+    {
+      "id": "levels446-render-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/levels446.cjs"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "financial446-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/financial446.cjs"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "mall446-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/mall-rebuild.cjs"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "hospital446-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/levels446/hospital-rebuild.cjs"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "hospital421-frozen-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "hospital"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "levels446-package",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "hospital447-glass",
+      "command": [
+        "node",
+        "tests/hospital447-glass.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "hospital447-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels448-render-state",
+      "command": [
+        "node",
+        "tests/levels448.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-render-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "feds448-current",
+      "command": [
+        "node",
+        "tests/feds-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "airport448-current",
+      "command": [
+        "node",
+        "tests/airport-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "highway448-current",
+      "command": [
+        "node",
+        "tests/highway-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels448-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-package",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels449-render-state",
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "levels"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 180000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels449-glass",
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "glass"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "yacht449-current",
+      "command": [
+        "node",
+        "tests/yacht-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "yacht449-native",
+      "command": [
+        "node",
+        "tests/yacht195.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "docks449-current",
+      "command": [
+        "node",
+        "tests/docks-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "industrial449-frozen",
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "industrial"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "industrial449-current",
+      "command": [
+        "node",
+        "tools/levels449/industrial-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "plants449-current",
+      "command": [
+        "node",
+        "tests/industrial-plants428.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels449-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels450-sky",
+      "command": [
+        "node",
+        "tests/levels450-sky.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-sky-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels450-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-sky-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "docks451-glass",
+      "command": [
+        "node",
+        "tests/docks451-glass.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "glass451-current",
+      "command": [
+        "node",
+        "tools/levels451/glass-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels451-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels454-world",
+      "command": [
+        "node",
+        "tests/levels454.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels454-sky",
+      "command": [
+        "node",
+        "tests/levels454-sky.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "hydro454-native",
+      "command": [
+        "node",
+        "tests/hydro-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "stadium454-native",
+      "command": [
+        "node",
+        "tests/stadium-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels454-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels454-glass",
+      "command": [
+        "node",
+        "tests/levels454-glass.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "actual-glass-registration",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-inventory",
+      "command": [
+        "node",
+        "tests/remaining455-inventory.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports455/inventory.json"
+      ]
+    },
+    {
+      "id": "remaining455-downtown",
+      "command": [
+        "node",
+        "tests/remaining455-downtown.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-uptown",
+      "command": [
+        "node",
+        "tools/repair456/uptown-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-caches",
+      "command": [
+        "node",
+        "tests/remaining455-caches.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-home",
+      "command": [
+        "node",
+        "tests/remaining455-home.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-glass",
+      "command": [
+        "node",
+        "tests/remaining455-glass.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-rooms-current",
+      "command": [
+        "node",
+        "tools/remaining455/rooms-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-room-contract-adapter",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports345/rooms-runtime.json"
+      ]
+    },
+    {
+      "id": "uptown455-native",
+      "command": [
+        "node",
+        "tools/repair456/uptown-native.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "lab455-native",
+      "command": [
+        "node",
+        "tests/lab149.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "lab455-workers",
+      "command": [
+        "node",
+        "tools/repair456/worker-ground.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "river455-native",
+      "command": [
+        "node",
+        "tests/riverfront160.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "park455-frozen",
+      "command": [
+        "node",
+        "tools/repair456/park.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "home455-native",
+      "command": [
+        "node",
+        "tests/home434.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports434/navigation-checks.json"
+      ]
+    },
+    {
+      "id": "home455-ui",
+      "command": [
+        "node",
+        "tests/home434-ui.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "home455-balcony",
+      "command": [
+        "node",
+        "tests/home433.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports433/navigation-checks.json"
+      ]
+    },
+    {
+      "id": "home455-training",
+      "command": [
+        "node",
+        "tests/home-completion431.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "controller455-frozen",
+      "command": [
+        "node",
+        "tools/repair456/controller.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "home455-render",
+      "command": [
+        "node",
+        "tools/home434/render.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports434/render-checks.json",
+        "reports434/visual/balcony-day.png",
+        "reports434/visual/balcony-floor.png",
+        "reports434/visual/balcony-night.png",
+        "reports434/visual/balcony-rain.png",
+        "reports434/visual/balcony-snow.png",
+        "reports434/visual/bedroom-door.png",
+        "reports434/visual/chair-0.2.png",
+        "reports434/visual/chair-0.45.png",
+        "reports434/visual/chair-0.7.png",
+        "reports434/visual/chair-1.png",
+        "reports434/visual/contact.jpg",
+        "reports434/visual/gym-window-weights.png",
+        "reports434/visual/living.png",
+        "reports434/visual/sofa-seated.png",
+        "reports434/visual/stairs-0.18.png",
+        "reports434/visual/stairs-0.4.png",
+        "reports434/visual/stairs-0.55.png",
+        "reports434/visual/stairs-0.73.png",
+        "reports434/visual/stairs-0.94.png",
+        "reports434/visual/stairs-0.png",
+        "reports434/visual/stairs-1.png",
+        "reports434/visual/three-costume-seat-poses.png",
+        "reports434/visual/walk-run-frames.png",
+        "reports434/visual/weights-12.png",
+        "reports434/visual/weights-23.png"
+      ]
+    },
+    {
+      "id": "remaining455-sky",
+      "command": [
+        "node",
+        "tests/remaining455-sky.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-native",
+      "command": [
+        "node",
+        "tests/repair456.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-industrial",
+      "command": [
+        "node",
+        "tests/repair456-industrial.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-worker-ground",
+      "command": [
+        "node",
+        "tools/repair456/worker-ground.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-park",
+      "command": [
+        "node",
+        "tools/repair456/park.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-controller",
+      "command": [
+        "node",
+        "tools/repair456/controller.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-home-replay",
+      "command": [
+        "node",
+        "tools/repair456/home-replay.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-direct-admission",
+      "command": [
+        "node",
+        "tools/repair456/direct-start-director-admission.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-knockdown-admission",
+      "command": [
+        "node",
+        "tools/repair456/knockdown-admission.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-uptown",
+      "command": [
+        "node",
+        "tools/repair456/uptown-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-uptown-native",
+      "command": [
+        "node",
+        "tools/repair456/uptown-native.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-scientists",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa483/scientists.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-flint-preserved",
+      "command": [
+        "node",
+        "tests/flint-grip.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-fixtures",
+      "command": [
+        "node",
+        "tools/qa484/fixtures-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-jesse-preserved",
+      "command": [
+        "node",
+        "tests/jesse-firearm.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa242-filesystem-containment",
+      "command": [
+        "node",
+        "tools/qa460/filesystem-containment.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 120000,
+      "framework": "qa460-policy",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa460-contracts",
+      "command": [
+        "node",
+        "tools/repair550/policy-contract.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 120000,
+      "framework": "qa460-policy",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa460-door",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "qa460-door"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa460-preservation",
+      "command": [
+        "node",
+        "tools/qa484/door-history.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "qa460-visual",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa460-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "qa460-package",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-gates",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair461-gates"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-preservation",
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "461"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "city-map-regional",
+      "command": [
+        "node",
+        "--test",
+        "tests/city-map.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 90000,
+      "framework": "regional-map"
+    },
+    {
+      "id": "repair461-mt-valor",
+      "command": [
+        "node",
+        "--test",
+        "tests/mt-valor.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461-new-areas",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-private-airstrip",
+      "command": [
+        "node",
+        "--test",
+        "tests/private-airstrip.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461-new-areas",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-syndicate-base",
+      "command": [
+        "node",
+        "--test",
+        "tests/syndicate-base.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461-new-areas",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-wrestling-arena",
+      "command": [
+        "node",
+        "--test",
+        "tests/wrestling-arena.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461-new-areas",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "audit472-world",
+      "command": [
+        "node",
+        "tests/audit472-world.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "audit472",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "audit472-visual",
+      "command": [
+        "node",
+        "tests/audit472-visual.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "audit472",
+      "generatedArtifacts": [
+        "reports472/visual/result.json",
+        "reports472/visual/mountain-foothills-day.png",
+        "reports472/visual/mountain-foothills-night.png",
+        "reports472/visual/mountain-overlook-day.png",
+        "reports472/visual/mountain-overlook-night.png",
+        "reports472/visual/mountain-upper-day.png",
+        "reports472/visual/mountain-upper-night.png",
+        "reports472/visual/mountain-summit-day.png",
+        "reports472/visual/mountain-summit-night.png",
+        "reports472/visual/mountain-creek-cave-day.png",
+        "reports472/visual/mountain-creek-cave-night.png",
+        "reports472/visual/mountain-crystal-cave-day.png",
+        "reports472/visual/mountain-crystal-cave-night.png",
+        "reports472/visual/mountain-laboratory-day.png",
+        "reports472/visual/mountain-laboratory-night.png",
+        "reports472/visual/airstrip-runway-day.png",
+        "reports472/visual/airstrip-runway-night.png",
+        "reports472/visual/airstrip-apron-day.png",
+        "reports472/visual/airstrip-apron-night.png",
+        "reports472/visual/airstrip-hangar-day.png",
+        "reports472/visual/airstrip-hangar-night.png",
+        "reports472/visual/airstrip-gate-day.png",
+        "reports472/visual/airstrip-gate-night.png",
+        "reports472/visual/base-checkpoint-day.png",
+        "reports472/visual/base-checkpoint-night.png",
+        "reports472/visual/base-yard-day.png",
+        "reports472/visual/base-yard-night.png",
+        "reports472/visual/base-motor-day.png",
+        "reports472/visual/base-motor-night.png",
+        "reports472/visual/base-helipad-day.png",
+        "reports472/visual/base-helipad-night.png",
+        "reports472/visual/base-warehouse-day.png",
+        "reports472/visual/base-warehouse-night.png",
+        "reports472/visual/base-mezzanine-day.png",
+        "reports472/visual/base-mezzanine-night.png",
+        "reports472/visual/base-barracks-day.png",
+        "reports472/visual/base-barracks-night.png",
+        "reports472/visual/base-mess-day.png",
+        "reports472/visual/base-mess-night.png",
+        "reports472/visual/base-infirmary-day.png",
+        "reports472/visual/base-infirmary-night.png",
+        "reports472/visual/base-gym-day.png",
+        "reports472/visual/base-gym-night.png",
+        "reports472/visual/base-armory-day.png",
+        "reports472/visual/base-armory-night.png",
+        "reports472/visual/base-comms-day.png",
+        "reports472/visual/base-comms-night.png",
+        "reports472/visual/base-bunker-day.png",
+        "reports472/visual/base-bunker-night.png",
+        "reports472/visual/base-brig-day.png",
+        "reports472/visual/base-brig-night.png",
+        "reports472/visual/base-power-day.png",
+        "reports472/visual/base-power-night.png",
+        "reports472/visual/base-depot-day.png",
+        "reports472/visual/base-depot-night.png",
+        "reports472/visual/base-lab-day.png",
+        "reports472/visual/base-lab-night.png",
+        "reports472/visual/base-tunnels-day.png",
+        "reports472/visual/base-tunnels-night.png",
+        "reports472/visual/arena-street-day.png",
+        "reports472/visual/arena-street-night.png",
+        "reports472/visual/arena-lobby-day.png",
+        "reports472/visual/arena-lobby-night.png",
+        "reports472/visual/arena-locker-day.png",
+        "reports472/visual/arena-locker-night.png",
+        "reports472/visual/arena-concourse-day.png",
+        "reports472/visual/arena-concourse-night.png",
+        "reports472/visual/arena-ring-day.png",
+        "reports472/visual/arena-ring-night.png"
+      ]
+    },
+    {
+      "id": "audit472-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "audit472-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "audit472-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "audit472",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair476-sky",
+      "command": [
+        "node",
+        "tests/repair476-sky.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair476",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair476-portals",
+      "command": [
+        "node",
+        "tests/repair476-portals.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair476",
+      "generatedArtifacts": [
+        "reports476/visual/result.json",
+        "reports476/visual/assembly-main-1-stairs.png",
+        "reports476/visual/assembly-main-2-lift.png",
+        "reports476/visual/assembly-catwalk-0-catwalk.png",
+        "reports476/visual/assembly-catwalk-1-catwalk.png",
+        "reports476/visual/assembly-lower-0-lift.png",
+        "reports476/visual/assembly-lower-1-lift.png",
+        "reports476/visual/assembly-far-1-stairs.png",
+        "reports476/visual/assembly-far-2-lift.png",
+        "reports476/visual/chemical-main-1-stairs.png",
+        "reports476/visual/chemical-main-2-lift.png",
+        "reports476/visual/chemical-catwalk-0-catwalk.png",
+        "reports476/visual/chemical-catwalk-1-catwalk.png",
+        "reports476/visual/chemical-lower-0-lift.png",
+        "reports476/visual/chemical-lower-1-lift.png",
+        "reports476/visual/chemical-far-1-stairs.png",
+        "reports476/visual/chemical-far-2-lift.png",
+        "reports476/visual/smelter-main-1-stairs.png",
+        "reports476/visual/smelter-main-2-lift.png",
+        "reports476/visual/smelter-catwalk-0-catwalk.png",
+        "reports476/visual/smelter-catwalk-1-catwalk.png",
+        "reports476/visual/smelter-lower-0-lift.png",
+        "reports476/visual/smelter-lower-1-lift.png",
+        "reports476/visual/smelter-far-1-stairs.png",
+        "reports476/visual/smelter-far-2-lift.png"
+      ]
+    },
+    {
+      "id": "repair476-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair476-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair476-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair476",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair476-performance",
+      "command": [
+        "node",
+        "tools/repair476/benchmark.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": false,
+      "timeoutMs": 360000,
+      "framework": "repair476",
+      "generatedArtifacts": [
+        "reports476/performance.json"
+      ]
+    },
+    {
+      "id": "repair477-layers",
+      "command": [
+        "node",
+        "tests/repair477-layers.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair477",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair477-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair477-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair477-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair477",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair477-sprites",
+      "command": [
+        "node",
+        "tools/qa484/scene-regressions.cjs",
+        "sprites"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "repair477",
+      "generatedArtifacts": [
+        "reports484/repair477-visual/press-0.png",
+        "reports484/repair477-visual/press-0.94.png",
+        "reports484/repair477-visual/press-1.03.png",
+        "reports484/repair477-visual/press-1.12.png",
+        "reports484/repair477-visual/press-1.3.png",
+        "reports484/repair477-visual/press-1.6.png",
+        "reports484/repair477-visual/press-2.1.png"
+      ]
+    },
+    {
+      "id": "repair478-floor",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair478-floor"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "current-contract481",
+      "generatedArtifacts": [
+        "reports479/visual/open-press.png"
+      ]
+    },
+    {
+      "id": "repair478-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair478-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair478-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair478",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair479-grips",
+      "command": [
+        "node",
+        "tests/repair479-grips.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair479",
+      "generatedArtifacts": [
+        "reports479/visual/regular-grips.png",
+        "reports479/visual/heavy-grips.png"
+      ]
+    },
+    {
+      "id": "repair479-press",
+      "command": [
+        "node",
+        "tests/repair479-press.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair479",
+      "generatedArtifacts": [
+        "reports479/visual/open-press.png"
+      ]
+    },
+    {
+      "id": "repair479-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair479-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair479-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair479",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair480-grip",
+      "command": [
+        "node",
+        "tests/repair480-grip.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair480",
+      "generatedArtifacts": [
+        "reports480/visual/flint-pipe-grip.png"
+      ]
+    },
+    {
+      "id": "repair480-preservation",
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "480"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair480",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair480-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair480",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa481-production",
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "qa481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa481-contracts",
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "qa481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa481-portals",
+      "command": [
+        "node",
+        "tools/qa481/portals.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "qa481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair482-grips",
+      "command": [
+        "node",
+        "tests/repair482-grips.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair482",
+      "generatedArtifacts": [
+        "reports482/grips.png",
+        "reports482/results.json"
+      ]
+    },
+    {
+      "id": "repair482-preservation",
+      "command": [
+        "node",
+        "tools/qa484/repair482-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair482",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair482-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair482",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa483-guards",
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa483",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-contracts",
+      "command": [
+        "node",
+        "tests/qa484-contracts.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-contracts-history",
+      "command": [
+        "node",
+        "tests/qa484-contracts-history.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-history-current",
+      "command": [
+        "node",
+        "tests/qa484-history-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-guards",
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-scenes",
+      "command": [
+        "node",
+        "tests/qa484-scenes.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-preserved-consumers",
+      "command": [
+        "node",
+        "tests/qa484-preserved-consumers.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-package",
+      "command": [
+        "python",
+        "tests/qa484-package.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair493-combat",
+      "command": [
+        "node",
+        "--test",
+        "tests/nightshade-video493-combat.test.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair493-effects",
+      "command": [
+        "node",
+        "tests/nightshade493-burn.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair493-scenes",
+      "command": [
+        "node",
+        "tests/scenes493.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair493-flint",
+      "command": [
+        "node",
+        "tests/flint493-render.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair493-visual",
+      "command": [
+        "node",
+        "tests/nightshade493-visual.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "repair493-knife",
+      "command": [
+        "node",
+        "tests/knife493-render.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair493-preservation",
+      "command": [
+        "node",
+        "tools/repair493/verify-preservation.cjs"
+      ],
+      "framework": "versioned-repair493-provenance",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair493-package",
+      "command": [
+        "python",
+        "tools/repair493/package-verify.py"
+      ],
+      "framework": "versioned-repair493-provenance",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair493-grips",
+      "command": [
+        "node",
+        "tests/flint493-grips.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "defense496-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/defense496.test.cjs",
+        "tests/nightshade-counters496.test.cjs"
+      ],
+      "framework": "current-defense496",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "defense496-visual",
+      "command": [
+        "node",
+        "tests/nightshade-counter-view496.cjs"
+      ],
+      "framework": "current-defense496",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "defense496-preservation",
+      "command": [
+        "node",
+        "tools/defense496/verify-preservation.cjs"
+      ],
+      "framework": "current-defense496",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "defense496-package",
+      "command": [
+        "python",
+        "tools/defense496/package-verify.py"
+      ],
+      "framework": "current-defense496",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/broxton497.test.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-throws",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/broxton497-throws.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-feedback-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/enemy-feedback497.test.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-pairs",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/broxton497-pairs.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-grabs",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/grab497-ordinary.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-registration",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/grab497-registration.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-chokeslam-art",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/chokeslam497-art.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-visual",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/broxton497-visual.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-feedback-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/enemy-feedback497-render.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair497-backup-hud",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/backup497-hud.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair498-necklace",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/broxton-necklace498.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair498-gait",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/broxton-gait-necklace498.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair498-arena",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/arena-pin498-render.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-ground",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/forest-ground499.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-gunner-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/gunner499.test.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-gunner-view",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/gunner499-view.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-dog-move",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/gunner499-movement-preservation.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-forest-presentation",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/forest499-presentation.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-forest-locomotion",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/forest499-locomotion.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-forest-defense",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/forest499-defense.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-forest-recovery",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/forest499-recovery.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-forest-recovery-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/forest499-recovery-native.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-bruno-guard",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/bruno499-guard.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-bruno-native-guard",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/bruno499-native-guard.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair499-controller-bridge",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/forest499-controller-bridge.cjs"
+      ],
+      "framework": "repair497-498-499-current-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "published499-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/published499-runtime.cjs"
+      ],
+      "framework": "published-downtown499-bounded",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "published499-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/published499-render.cjs"
+      ],
+      "framework": "published-downtown499-bounded",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "published499-regressions",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "-e",
+        "require('node:child_process').execFileSync(process.execPath,['tools/forest499/run-published-regressions.cjs',require('node:path').resolve('reports499/published-native-regressions')],{stdio:'inherit'});"
+      ],
+      "framework": "published-native-original-assertion-bodies",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports499/published-native-regressions/report.json",
+        "reports499/published-native-regressions/gunner499.test.cjs.log",
+        "reports499/published-native-regressions/gunner499-movement-preservation.cjs.log",
+        "reports499/published-native-regressions/broxton497.test.cjs.log",
+        "reports499/published-native-regressions/broxton497-throws.cjs.log",
+        "reports499/published-native-regressions/defense496.test.cjs.log",
+        "reports499/published-native-regressions/nightshade-counters496.test.cjs.log",
+        "reports499/published-native-regressions/broxton497-throws.cjs.receipt.json"
+      ]
+    },
+    {
+      "id": "gunner500-default-preservation",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/gunner500-default-preservation.cjs"
+      ],
+      "framework": "actual-published-default173-preservation",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "gunner499-rollout",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/gunner499-rollout.cjs"
+      ],
+      "framework": "fixture-only-fail-closed-rollout",
+      "critical": true
+    },
+    {
+      "id": "qa500-registry",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/registry557.cjs"
+      ],
+      "framework": "registry-working-source-negative-controls",
+      "critical": true
+    },
+    {
+      "id": "repair500-package",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa500/package.cjs"
+      ],
+      "framework": "approved-264mib-exact-byte-package",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "registration502-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tools/release502/contracts.test.cjs"
+      ],
+      "framework": "explicit-alpha-registration-negative-controls",
+      "critical": true
+    },
+    {
+      "id": "registration502-render-proof",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/release502/run-proof.cjs"
+      ],
+      "framework": "actual-published-original-versus-registration-raster-proof",
+      "critical": true,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "registration503-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tools/release503/contracts.test.cjs"
+      ],
+      "framework": "third-registration-negative-controls",
+      "critical": true
+    },
+    {
+      "id": "registration503-render-proof",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/release503/run-proof.cjs"
+      ],
+      "framework": "actual-original-versus-three-registration-redirects",
+      "critical": true,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "broxton514-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/broxton514-native.cjs"
+      ],
+      "framework": "combat-regression",
+      "critical": true,
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "timeoutMs": 60000
+    },
+    {
+      "id": "broxton514-captured-size",
+      "command": [
+        "node",
+        "tools/broxton514/render-receipt.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "critical": true,
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "timeoutMs": 60000
+    },
+    {
+      "id": "forest515-contact-detector",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tools/forest515/contact-detector.test.cjs"
+      ],
+      "framework": "qa-platform-negative-fixtures",
+      "critical": true
+    },
+    {
+      "id": "forest515-contact-readiness",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/forest515/contact.cjs"
+      ],
+      "framework": "source-contact-audit",
+      "critical": true
+    },
+    {
+      "id": "forest515-regressions",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/broxton514-native.cjs",
+        "tests/broxton-backbreaker.cjs",
+        "tests/broxton-drag-special.cjs",
+        "tests/forest-grab501.test.cjs",
+        "tests/forest177.cjs",
+        "tests/forest-protection177.cjs",
+        "tests/forest-balance177.cjs",
+        "tests/gunner173.cjs",
+        "tests/maul175.cjs",
+        "tests/gunner499.test.cjs",
+        "tests/gunner499-movement-preservation.cjs",
+        "tests/gamepad.test.cjs",
+        "tests/controller-recovery.test.cjs"
+      ],
+      "framework": "native-regression",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "gunner515-contracts",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tools/gunner505/native-bridge.test.cjs",
+        "tools/gunner505/proxy.test.cjs",
+        "tools/gunner505/view.test.cjs",
+        "tools/gunner505/rear-v2.test.cjs"
+      ],
+      "framework": "paired-source-contracts",
+      "critical": true
+    },
+    {
+      "id": "forest504-safe-families",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tools/repair559/forest504-bridge.cjs"
+      ],
+      "framework": "presentation-regression",
+      "critical": true
+    },
+    {
+      "id": "gunner515-source-contact",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/gunner515-source-contact.cjs"
+      ],
+      "framework": "native-source-contact",
+      "critical": true
+    },
+    {
+      "id": "forest515-exact-render-evidence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/forest515/receipt.cjs"
+      ],
+      "framework": "source-bound-render-evidence",
+      "critical": true
+    },
+    {
+      "id": "gunner518-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/gunner518.cjs",
+        "tests/maul518.cjs",
+        "tests/gunner518-current.cjs",
+        "tests/gunner518-contact.cjs",
+        "tests/gunner499.test.cjs",
+        "tests/gunner499-movement-preservation.cjs"
+      ],
+      "framework": "versioned-native-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "gunner518-source",
+      "command": [
+        "node",
+        "--test",
+        "tools/gunner518/source.test.cjs"
+      ],
+      "framework": "source-and-art-preservation",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "gunner518-render-evidence",
+      "command": [
+        "node",
+        "tools/forest519/evidence.cjs"
+      ],
+      "framework": "source-bound-render-evidence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "forest518-primary-contact",
+      "command": [
+        "node",
+        "tools/forest518-contact.cjs"
+      ],
+      "framework": "unresolved-source-contact-hold",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports518/forest-primary-contact.json"
+      ]
+    },
+    {
+      "id": "forest519-view",
+      "command": [
+        "node",
+        "--test",
+        "tools/forest519/view.test.cjs"
+      ],
+      "framework": "display-contact-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "forest519-render-evidence",
+      "command": [
+        "node",
+        "tools/forest519/evidence.cjs"
+      ],
+      "framework": "exact-installed-Native-Canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair538-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/repairs538-native.cjs"
+      ],
+      "framework": "actual-published-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair538-crowd",
+      "command": [
+        "node",
+        "--test",
+        "tests/repairs538-crowd.cjs"
+      ],
+      "framework": "mixed-Normal-crowd-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair538-front",
+      "command": [
+        "node",
+        "--test",
+        "tests/repairs538-front.cjs"
+      ],
+      "framework": "all-practice-opponents-shared-clock",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair538-legacy-air",
+      "command": [
+        "node",
+        "--test",
+        "tests/niko-air191.cjs"
+      ],
+      "framework": "unresolved-original-fixture",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair538-view",
+      "command": [
+        "node",
+        "--test",
+        "tests/repairs538-view.cjs"
+      ],
+      "framework": "cache-identity-and-presentation-joint-unit-tests-not-visual-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair538-render-contact",
+      "command": [
+        "node",
+        "tests/repairs538-render-gate.cjs"
+      ],
+      "framework": "bound-actual-render-joint-evidence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair539-view",
+      "command": [
+        "node",
+        "--test",
+        "tests/repairs539-view.cjs"
+      ],
+      "framework": "source-owner-recovery-and-floor-regressions-not-art-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair540-admission",
+      "command": [
+        "node",
+        "tests/repairs540-admission.cjs"
+      ],
+      "framework": "versioned-current-runtime-fixture-original-failures-retained",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair540-air",
+      "command": [
+        "node",
+        "tests/repairs540-air.cjs"
+      ],
+      "framework": "versioned-current-runtime-fixture-original-failures-retained",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair540-view",
+      "command": [
+        "node",
+        "tests/repairs540-view.cjs"
+      ],
+      "framework": "current-body-owner-and-bound-render-evidence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair540-render",
+      "command": [
+        "node",
+        "tests/repairs540-render.cjs"
+      ],
+      "framework": "current-body-owner-and-bound-render-evidence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair540-front-review",
+      "command": [
+        "node",
+        "tests/repairs540-front-review.cjs"
+      ],
+      "framework": "source-bound-visible-unresolved-choreography-review",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair541-contact",
+      "command": [
+        "node",
+        "--test",
+        "tests/repairs541-contact.cjs",
+        "tests/repairs541-frames.cjs"
+      ],
+      "framework": "bounded-arm-and-shared-grip-math-current-frame-ownership",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair541-render",
+      "command": [
+        "node",
+        "tests/repairs541-render.cjs"
+      ],
+      "framework": "source-bound-300cross-lift-and20frame-samples",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair542-contact",
+      "command": [
+        "node",
+        "--test",
+        "tests/repairs542-contact.cjs"
+      ],
+      "framework": "anatomical-punch-variants-heavy-grip-and-plane-bounds",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair543-frames",
+      "command": [
+        "node",
+        "--test",
+        "tests/repairs543-frames.cjs"
+      ],
+      "framework": "common-scale-front-throw-family-and-native-recovery-selection",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair543-render",
+      "command": [
+        "node",
+        "tests/repairs543-render.cjs"
+      ],
+      "framework": "installed-native-clock-victim-recovery-and-pose-source-proof",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy-realistic544-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/enemy-realistic544.cjs"
+      ],
+      "framework": "source-bound-realistic-enemy-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy-realistic544-render",
+      "command": [
+        "node",
+        "tests/enemy-realistic544-render.cjs"
+      ],
+      "framework": "source-bound-realistic-enemy-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy-realistic544-coverage",
+      "command": [
+        "node",
+        "tests/enemy-realistic544-coverage.cjs"
+      ],
+      "framework": "source-bound-realistic-enemy-coverage",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy-realistic545-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/enemy-realistic545.cjs"
+      ],
+      "framework": "realistic-gait-chain-native-state-guards",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy-realistic545-render",
+      "command": [
+        "node",
+        "tests/enemy-realistic545-render.cjs"
+      ],
+      "framework": "source-bound-gaits-chain-phases-world-range-and-hand-import",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy-realistic546-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/enemy-realistic546.cjs"
+      ],
+      "framework": "realistic-gait-native-equipment-source-binding",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy-realistic546-render",
+      "command": [
+        "node",
+        "tests/enemy-realistic546-render.cjs"
+      ],
+      "framework": "realistic-gait-native-equipment-source-binding",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair548-campaign-contact",
+      "command": [
+        "node",
+        "--test",
+        "tests/repairs548-front-campaign.cjs"
+      ],
+      "framework": "native-factory-all-opponent-geometry-not-campaign-admission",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy-realistic550-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/enemy-realistic550.cjs"
+      ],
+      "framework": "versioned-source-bound-repair550",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair550-delivery",
+      "command": [
+        "node",
+        "--test",
+        "tests/repair550-delivery.cjs"
+      ],
+      "framework": "versioned-source-bound-repair550",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair550-direct-current",
+      "command": [
+        "node",
+        "tests/direct-admission550.cjs"
+      ],
+      "framework": "versioned-source-bound-repair550",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair550-installed",
+      "command": [
+        "node",
+        "tests/repair557-550-installed.cjs"
+      ],
+      "framework": "versioned-source-bound-repair550",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair550-worker",
+      "command": [
+        "node",
+        "tools/repair550/worker-test.mjs"
+      ],
+      "framework": "versioned-source-bound-repair550",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair550-contracts",
+      "command": [
+        "node",
+        "tests/repair550-contracts.cjs"
+      ],
+      "framework": "versioned-preservation",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy-realistic551-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/enemy-realistic551.cjs"
+      ],
+      "framework": "versioned-source-bound-repair551",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair551-installed",
+      "command": [
+        "node",
+        "tests/repair557-551-installed.cjs"
+      ],
+      "framework": "versioned-source-bound-repair551",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair552-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/repair552-held.cjs",
+        "tests/repair552-texture.cjs",
+        "tools/gunner505/native-bridge.test.cjs",
+        "tools/gunner505/proxy.test.cjs",
+        "tools/gunner505/view.test.cjs",
+        "tools/gunner505/rear-v2.test.cjs",
+        "tests/repair552-maul-follow.cjs",
+        "tests/repair552-dog-gait.cjs"
+      ],
+      "framework": "versioned-source-bound-repair552",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair552-installed",
+      "command": [
+        "node",
+        "tests/repair557-552-installed.cjs"
+      ],
+      "framework": "versioned-source-bound-repair552",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair554-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/repair554-native.cjs"
+      ],
+      "framework": "versioned554-native-and-installed",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair554-installed",
+      "command": [
+        "node",
+        "tests/repair557-554-installed.cjs"
+      ],
+      "framework": "versioned554-native-and-installed",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "weather555-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/weather555.cjs"
+      ],
+      "framework": "versioned555-world-forecast",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "weather555-ui",
+      "command": [
+        "node",
+        "tests/weather555-ui.cjs"
+      ],
+      "framework": "versioned555-world-forecast",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "weather555-delivery",
+      "command": [
+        "node",
+        "tools/repair557/worker-test.mjs"
+      ],
+      "framework": "versioned555-world-forecast",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair556-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/repair556-native.cjs"
+      ],
+      "framework": "versioned556-current-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "home556-ui",
+      "command": [
+        "node",
+        "tests/home556-ui.cjs"
+      ],
+      "framework": "versioned556-current-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "niko556-air",
+      "command": [
+        "node",
+        "tests/niko556-air.cjs"
+      ],
+      "framework": "versioned556-current-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair556-delivery",
+      "command": [
+        "node",
+        "tools/repair557/worker-test.mjs"
+      ],
+      "framework": "versioned556-current-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair556-preservation",
+      "command": [
+        "node",
+        "tests/repair556-preservation.cjs"
+      ],
+      "framework": "versioned556-current-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair556-render",
+      "command": [
+        "node",
+        "tests/repair557-556-render.cjs"
+      ],
+      "framework": "versioned556-current-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair557-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/repair557-native.cjs"
+      ],
+      "framework": "versioned557-current-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair557-installed",
+      "command": [
+        "node",
+        "tests/repair557-installed.cjs"
+      ],
+      "framework": "versioned557-current-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair557-delivery",
+      "command": [
+        "node",
+        "tools/repair557/worker-test.mjs"
+      ],
+      "framework": "versioned557-current-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair557-contracts",
+      "command": [
+        "node",
+        "tests/repair557-contracts.cjs"
+      ],
+      "framework": "versioned-preservation",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair558-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/repair558-native.cjs"
+      ],
+      "framework": "source-bound558",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair558-installed",
+      "command": [
+        "node",
+        "tests/repair558-installed.cjs"
+      ],
+      "framework": "source-bound558",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair558-delivery",
+      "command": [
+        "node",
+        "tools/repair558/worker-test.mjs"
+      ],
+      "framework": "source-bound558",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair558-mt-valor",
+      "command": [
+        "node",
+        "--test",
+        "tests/mt-valor.test.cjs"
+      ],
+      "framework": "source-bound558",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair559-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/repair559-native.cjs"
+      ],
+      "framework": "source-bound559",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair559-installed",
+      "command": [
+        "node",
+        "tests/repair559-installed.cjs"
+      ],
+      "framework": "source-bound559",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair559-delivery",
+      "command": [
+        "node",
+        "tools/repair559/worker-test.mjs"
+      ],
+      "framework": "source-bound559",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair560-crossbow",
+      "command": [
+        "node",
+        "--test",
+        "tests/repair560-crossbow.cjs"
+      ],
+      "framework": "source-bound560",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair560-native",
+      "command": [
+        "node",
+        "tools/repair560/native-current.cjs"
+      ],
+      "framework": "source-bound560",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair560-render",
+      "command": [
+        "node",
+        "tests/repair560-render.cjs"
+      ],
+      "framework": "source-bound560",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair562-native",
+      "command": [
+        "node",
+        "tests/repair562-native.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound562"
+    },
+    {
+      "id": "repair562-render",
+      "command": [
+        "node",
+        "tests/repair562-render.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound562"
+    },
+    {
+      "id": "repair562-delivery",
+      "command": [
+        "node",
+        "tools/repair562/worker-test.mjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound562"
+    },
+    {
+      "id": "repair565-native",
+      "command": [
+        "node",
+        "tools/repair565/native-proof.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound565"
+    },
+    {
+      "id": "repair565-preservation",
+      "command": [
+        "node",
+        "tests/repair565-preservation.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound565"
+    },
+    {
+      "id": "repair565-render",
+      "command": [
+        "node",
+        "tests/repair565-render.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound565"
+    },
+    {
+      "id": "repair566-publish",
+      "command": [
+        "node",
+        "tests/repair566-publish.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound566"
+    },
+    {
+      "id": "repair566-delivery",
+      "command": [
+        "node",
+        "tools/repair566/worker-test.mjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound566"
+    },
+    {
+      "id": "repair568-publish",
+      "command": [
+        "node",
+        "tests/repair568-publish.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound568"
+    },
+    {
+      "id": "repair568-render",
+      "command": [
+        "node",
+        "tests/repair568-render.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound568"
+    },
+    {
+      "id": "repair568-native",
+      "command": [
+        "node",
+        "tools/repair568/native-proof.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound568"
+    },
+    {
+      "id": "repair568-delivery",
+      "command": [
+        "node",
+        "tools/repair568/worker-test.mjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound568"
+    },
+    {
+      "id": "character-audit568-inventory",
+      "command": [
+        "node",
+        "--test",
+        "tools/character-audit568/inventory.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound568"
+    },
+    {
+      "id": "reina570-worker-retreat",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina570-lab-retreat.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "production-order570"
+    },
+    {
+      "id": "reina570-idle-spacing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina570-spacing.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "production-order570"
+    },
+    {
+      "id": "reina571-wake-spacing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina571-spacing.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "production-order571"
+    },
+    {
+      "id": "reina571-render-receipt",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina571-render-receipt.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "production-order571"
+    },
+    {
+      "id": "reina571-held-grab",
+      "command": [
+        "node",
+        "tools/reina570/current-fixture.cjs",
+        "tests/reina389-input.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "frozen-assertions-current-prerequisite571"
+    },
+    {
+      "id": "reina572-boundary-return",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina572-reentry.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound572"
+    },
+    {
+      "id": "reina572-render-receipt",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina572-render-receipt.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound572"
+    },
+    {
+      "id": "reina572-legacy-r2",
+      "command": [
+        "node",
+        "tools/reina570/current-fixture.cjs",
+        "tests/reina378.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound572"
+    },
+    {
+      "id": "reap573-prerequisites",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina573-prerequisites.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound573"
+    },
+    {
+      "id": "reap573-native-events",
+      "command": [
+        "node",
+        "--test",
+        "tests/reap573-native-events.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound573"
+    },
+    {
+      "id": "reap573-render",
+      "command": [
+        "node",
+        "--test",
+        "tests/reap573-render-receipt.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound573"
+    },
+    {
+      "id": "reap573-spacing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina573-defector-spacing.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound573"
+    },
+    {
+      "id": "reap573-legacy279",
+      "command": [
+        "node",
+        "tools/reina573/current-fixture.cjs",
+        "tests/reina279.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound573"
+    },
+    {
+      "id": "reap573-legacy-r2",
+      "command": [
+        "node",
+        "tools/reina573/current-fixture.cjs",
+        "tests/reina378.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound573"
+    },
+    {
+      "id": "reap573-held-grab",
+      "command": [
+        "node",
+        "tools/reina573/current-fixture.cjs",
+        "tests/reina389-input.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound573"
+    },
+    {
+      "id": "reap574-prerequisites",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina574-prerequisites.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound574"
+    },
+    {
+      "id": "reap574-native-events",
+      "command": [
+        "node",
+        "--test",
+        "tests/reap574-native-events.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound574"
+    },
+    {
+      "id": "reap574-render",
+      "command": [
+        "node",
+        "--test",
+        "tests/reap574-render-receipt.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound574"
+    },
+    {
+      "id": "reap574-spacing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina574-defector-spacing.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound574"
+    },
+    {
+      "id": "reap574-legacy279",
+      "command": [
+        "node",
+        "tools/reina574/current-fixture.cjs",
+        "tests/reina279.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound574"
+    },
+    {
+      "id": "reap574-legacy-r2",
+      "command": [
+        "node",
+        "tools/reina574/current-fixture.cjs",
+        "tests/reina378.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound574"
+    },
+    {
+      "id": "reap574-held-grab",
+      "command": [
+        "node",
+        "tools/reina574/current-fixture.cjs",
+        "tests/reina389-input.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound574"
+    },
+    {
+      "id": "reap574-recovery-ownership",
+      "command": [
+        "node",
+        "--test",
+        "tests/reap574-recovery-ownership.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound574"
+    },
+    {
+      "id": "reap575-prerequisites",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina575-prerequisites.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reap575-native-events",
+      "command": [
+        "node",
+        "--test",
+        "tests/reap575-native-events.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reap575-render",
+      "command": [
+        "node",
+        "--test",
+        "tests/reap575-render-receipt.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reap575-spacing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina575-defector-spacing.cjs",
+        "tests/reina575-wake-spacing.cjs",
+        "tests/reina575-reentry.cjs",
+        "tests/reina575-spacing-solids.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reap575-legacy279",
+      "command": [
+        "node",
+        "tools/reina575/current-fixture.cjs",
+        "tests/reina279.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reap575-legacy-r2",
+      "command": [
+        "node",
+        "tools/reina575/current-fixture.cjs",
+        "tests/reina378.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reap575-held-grab",
+      "command": [
+        "node",
+        "tools/reina575/current-fixture.cjs",
+        "tests/reina389-input.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reap575-recovery-ownership",
+      "command": [
+        "node",
+        "--test",
+        "tests/reap575-recovery-ownership.cjs",
+        "tests/reap575-player-copy.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reap575-animations",
+      "command": [
+        "node",
+        "--test",
+        "tests/reap575-animations-receipt.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reap575-legacy-spacing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina574-defector-spacing.cjs",
+        "tests/reina571-spacing.cjs",
+        "tests/reina572-reentry.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound575"
+    },
+    {
+      "id": "reina576-phase",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina576-phase-receipt.cjs",
+        "tests/reina576-contract-preservation.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound576"
+    },
+    {
+      "id": "reina576-grabs",
+      "command": [
+        "node",
+        "tests/reina576-grabs-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound576"
+    },
+    {
+      "id": "reina576-r2",
+      "command": [
+        "node",
+        "tests/reina576-stance-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound576"
+    },
+    {
+      "id": "reina577-unit",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina577-unit.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound577"
+    },
+    {
+      "id": "reina577-render",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina577-render-receipt.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound577"
+    },
+    {
+      "id": "reina578-current",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina578-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound578"
+    },
+    {
+      "id": "reina578-spacing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina578-wake-spacing.cjs",
+        "tests/reina578-defector-spacing.cjs",
+        "tests/reina578-spacing-solids.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound578"
+    },
+    {
+      "id": "reina578-render",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina578-render-receipt.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound578"
+    },
+    {
+      "id": "reina579-hook-cache",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina579-hook-cache.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound579"
+    },
+    {
+      "id": "reina579-spacing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina579-specialist-spacing.cjs",
+        "tests/reina578-wake-spacing.cjs",
+        "tests/reina578-defector-spacing.cjs",
+        "tests/reina578-spacing-solids.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound579"
+    },
+    {
+      "id": "reina579-render",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina579-render.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound579"
+    },
+    {
+      "id": "reina580-landing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina580-landing.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound580"
+    },
+    {
+      "id": "reina580-spacing",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina579-specialist-spacing.cjs",
+        "tests/reina578-wake-spacing.cjs",
+        "tests/reina578-defector-spacing.cjs",
+        "tests/reina578-spacing-solids.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound580"
+    },
+    {
+      "id": "reina580-receipts",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina580-receipts.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound580"
+    },
+    {
+      "id": "reina581-transition",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina580-landing.cjs",
+        "tests/reina581-transition.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound581"
+    },
+    {
+      "id": "reina581-receipts",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina581-receipts.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound581"
+    },
+    {
+      "id": "reina582-repair",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina582-grip.cjs",
+        "tests/reina582-crowd.cjs",
+        "tests/reina580-landing.cjs",
+        "tests/reina581-transition.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound582"
+    },
+    {
+      "id": "reina582-receipts",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina582-receipts.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound582"
+    },
+    {
+      "id": "reina583-owner",
+      "command": [
+        "node",
+        "tools/reina594/history-run.cjs",
+        "reina583-owner"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "frozen-pre594-source-preservation"
+    },
+    {
+      "id": "reina584-frame-audit",
+      "command": [
+        "node",
+        "tools/reina594/history-run.cjs",
+        "reina584-frame-audit"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "frozen-pre594-source-preservation"
+    },
+    {
+      "id": "reina585-delivery",
+      "command": [
+        "node",
+        "tools/repair585/worker-test.mjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound585"
+    },
+    {
+      "id": "reina587-grip",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina587-cleanup.cjs",
+        "tests/reina587-grip.cjs",
+        "tests/reina587-preservation.cjs",
+        "tests/reina583-render-owner.cjs",
+        "tests/reina582-grip.cjs",
+        "tests/reina582-crowd.cjs",
+        "tests/reina580-landing.cjs",
+        "tests/reina581-transition.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound587"
+    },
+    {
+      "id": "reina588-hitch",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina588-hitch.cjs",
+        "tests/reina588-preservation.cjs",
+        "tests/reina587-cleanup.cjs",
+        "tests/reina587-grip.cjs",
+        "tests/reina583-render-owner.cjs",
+        "tests/reina582-grip.cjs",
+        "tests/reina582-crowd.cjs",
+        "tests/reina580-landing.cjs",
+        "tests/reina581-transition.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound588"
+    },
+    {
+      "id": "reina589-delivery",
+      "command": [
+        "node",
+        "tools/repair589/worker-test.mjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "source-bound589"
+    },
+    {
+      "id": "reina590-effects",
+      "command": [
+        "node",
+        "tools/reina594/effects-history.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "current-regressions-and-history592"
+    },
+    {
+      "id": "reina590-delivery",
+      "command": [
+        "node",
+        "tools/reina594/history-run.cjs",
+        "reina590-delivery"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "frozen-pre594-source-preservation"
+    },
+    {
+      "id": "reina591-current",
+      "command": [
+        "node",
+        "tools/reina594/history-run.cjs",
+        "reina591-current"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "frozen-pre594-source-preservation"
+    },
+    {
+      "id": "reina592-repair",
+      "command": [
+        "node",
+        "tools/reina594/history-run.cjs",
+        "reina592-repair"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "frozen-pre594-source-preservation"
+    },
+    {
+      "id": "reina592-hitch-ai",
+      "command": [
+        "node",
+        "tools/reina592/enemy-fixture.cjs",
+        "tests/hitch.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "installed592-source-specific"
+    },
+    {
+      "id": "reina592-marcus-ai",
+      "command": [
+        "node",
+        "tools/reina592/enemy-fixture.cjs",
+        "tests/marcus-ai-rework.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "installed592-source-specific"
+    },
+    {
+      "id": "reina592-delivery",
+      "command": [
+        "node",
+        "tools/reina594/history-run.cjs",
+        "reina592-delivery"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "frozen-pre594-source-preservation"
+    },
+    {
+      "id": "reina593-current",
+      "command": [
+        "node",
+        "tools/reina594/history-run.cjs",
+        "reina593-current"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "frozen-pre594-source-preservation"
+    },
+    {
+      "id": "reina594-current",
+      "command": [
+        "node",
+        "tools/reina595/history-run.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "frozen594-preservation"
+    },
+    {
+      "id": "reina595-current",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina595-ground.cjs",
+        "tests/reina595-evidence.cjs",
+        "tests/reina595-approach.cjs",
+        "tests/reina594-costume.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "installed595-current-approach-and-visuals"
     }
   ],
   "manualGates": [

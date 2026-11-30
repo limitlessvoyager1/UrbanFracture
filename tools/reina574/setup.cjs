@@ -1,0 +1,13 @@
+const fs=require('fs');for(const d of ['tools/publish574','tools/reina574'])for(const f of fs.readdirSync(d).filter(x=>x.endsWith('.cjs'))){const p=d+'/'+f;let s=fs.readFileSync(p,'utf8').replaceAll('publish574','publish574').replaceAll('reports574/','reports574/');if(f==='render-current.cjs')s=s.replaceAll('--reaction573','--reaction574');if(f==='reap-proof.cjs')s=s.replaceAll('Reap573View','Reap574View').replace('fc.drawActor(f);','fc.drawActor(f);r.sb.Reap574View.foreground(c,q.g);');fs.writeFileSync(p,s);}
+let s=fs.readFileSync('dist/reap573-view.js','utf8').replace('r.Reap573View=','r.Reap574View=');
+// The foreground pass uses the same authored arm and the same target solution,
+// but is drawn after both bodies. It changes no combat state.
+const extra=`
+function arm(c,p,q){const b=V.cell(D.hero,7),s=b.scale;c.save();c.translate(q.shift,0);c.translate(-b.f.anchor[0]*s,-b.f.anchor[1]*s);c.scale(s,s);c.translate(...D.arm.elbow);const original=Math.atan2(D.arm.hand[1]-D.arm.elbow[1],D.arm.hand[0]-D.arm.elbow[0]),windup=-Math.PI/2-original;c.rotate(windup+(q.angle-windup)*q.strike);c.translate(-D.arm.elbow[0],-D.arm.elbow[1]);c.beginPath();capsule(c,D.arm.elbow,D.arm.hand,D.arm.radius);c.clip();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.drawImage(b.canvas,0,0);c.restore();}
+function foreground(c,g){const p=g.player,a=p.act;if(p.type!=='reina'||!a?.reap119||a.pair?.actor!==p||r.ReinaCostume?.selection(p))return false;const q=plan(g,a);if(!q||q.index!==7||!a.impacted119)return false;c.save();c.translate(p.x-g.camera,p.y);c.scale(p.dir*q.scale,q.scale);arm(c,p,q);c.restore();return true;}
+`;
+s=s.replace('r.Reap574View={',extra+'r.Reap574View={foreground,arm,');fs.writeFileSync('dist/reap574-view.js',s);
+for(const p of ['dist/index.html','dist/downtown360.html']){s=fs.readFileSync(p,'utf8').replace('<script src="game360.js?','<script src="reap574-view.js"></script>\n<script src="game360.js?');if(!s.includes('reap574-view'))throw Error('entry anchor');fs.writeFileSync(p,s);}
+s=fs.readFileSync('dist/game360.js','utf8').replaceAll('Reap573View','Reap574View').replace('globalThis.BroxtonChokeslam497View?.foreground(ctx,game);','globalThis.Reap574View?.foreground(ctx,game);globalThis.BroxtonChokeslam497View?.foreground(ctx,game);');fs.writeFileSync('dist/game360.js',s);
+s=fs.readFileSync('tools/publish574/published-manifest.cjs','utf8').replace("return{...base,manifest", "for(const key of ['renderModules','drawOwners','lateRequired'])if(!manifest[key].includes('reap574-view.js'))manifest[key].push('reap574-view.js');\n return{...base,manifest");fs.writeFileSync('tools/publish574/published-manifest.cjs',s);
+

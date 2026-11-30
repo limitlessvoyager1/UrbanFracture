@@ -1,0 +1,37 @@
+Current216 fixture flint211.cjs seed 216
+PASS211 four weapon profiles, exact phase values at30/60/120Hz, distinct measured reach, mirrored rear damage/single swing ownership,120deg damage-taking frontal armor, side/rear interrupts, vulnerable noncancelable recovery without stacked timers
+PASS211 physical misses, six-hero weaponless fallback, counter eligibility and dodge/lane regression, seeded mixed AI wild/power choices with3-point/two-commitment admission
+PASS211 Director reposition cannot bypass mandatory recovery; recovery punishment does not restart the full timer; rear swing threats are included in shared coordination
+PASS21124 live mirrored Reina/Forest/Niko weapon counter interceptions through the existing controllers
+PASS211 all four actual weapon paths can be intercepted by a physically aligned Human Shield without duplicated player damage
+PASS211 armed Flint completes left, lift and bottom reinforcements before weapon AI takes over
+Current216 fixture martial212.cjs seed 216
+node:assert:150
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: no legacy stacked delay
++ actual - expected
+
++ 0.08666666666666667
+- 0
+
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\martial212.cjs:3:623)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at [eval]:1:554
+    at runScriptInThisContext (node:internal/vm:209:10)
+    at node:internal/process/execution:446:12
+    at [eval]-wrapper:6:24
+    at runScriptInContext (node:internal/process/execution:444:60)
+    at evalFunction (node:internal/process/execution:279:30)
+    at evalTypeScript (node:internal/process/execution:291:3)
+    at node:internal/main/eval_string:74:3 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0.08666666666666667,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.21.0

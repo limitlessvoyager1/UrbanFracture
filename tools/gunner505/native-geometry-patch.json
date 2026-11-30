@@ -1,0 +1,49 @@
+{
+  "status": "ROOT REVIEW/APPLY ONLY; no dist edits performed",
+  "bridge": "N.Gunner505 validates exact root.Gunner505View identity/sourceVerified/enabled/fixedpairRevision and sourceReady/registered/actor/dog/task refs/finite2Dstop/tolerance<=min(2,maxRootError). No provider means original branches exactly.",
+  "changes": "Source-correct approach stop/contact may change absolute approach reach/contacttime; all admission ranges/lanes, speeds, leap thresholds/durations, damage/cadence/cooldowns, relative38f/177impact schedules and protectedownership remain unchanged.",
+  "records": [
+    {
+      "file": "dist/gunner499.js",
+      "beforeSHA256": "2ac18597aff1bb4661034164d71e46a224b051d9a6b47ead0c1993de54742df5",
+      "replacements": [
+        {
+          "before": "if(!rollout.enabled||!dog?.enabled",
+          "after": "if(!rollout.enabled)return N.Gunner505?.readyFor?.(g,v)===true;\n if(!dog?.enabled"
+        },
+        {
+          "before": "function contactDistance(g,t){",
+          "after": "function contactDistance(g,t){\n const source=N.Gunner505?.contact?.(g,t);if(source)return source.distance;"
+        },
+        {
+          "before": "function move(g,t,dt,bite=false){const d=g.gunner125,v=t.enemy;g.gunnerDrive126=true;try{F.dogMove(g,v.x-t.dir499*contactDistance(g,t),v.y,dt,bite?50:T.mode(g)==='offensive'?500:430,{allowNearHero499:true});}finally{g.gunnerDrive126=false;}d.dir=t.dir499;d.z=0;d.state=bite?'bite':'run';}",
+          "after": "function move(g,t,dt,bite=false){const d=g.gunner125,v=t.enemy,source=N.Gunner505?.contact?.(g,t);g.gunnerDrive126=true;try{F.dogMove(g,source?.stopX??v.x-t.dir499*contactDistance(g,t),source?.stopY??v.y,dt,bite?50:T.mode(g)==='offensive'?500:430,{allowNearHero499:true});}finally{g.gunnerDrive126=false;}d.dir=t.dir499;d.z=0;d.state=bite?'bite':'run';}"
+        },
+        {
+          "before": "if(Math.abs((v.x-d.x)*t.dir499-contactDistance(g,t))<=config.contactTolerance&&Math.abs(d.y-v.y)<=config.lane&&!t.spent){",
+          "after": "const source=N.Gunner505?.contact?.(g,t),touching=source?Math.hypot(d.x-source.stopX,d.y-source.stopY)<=source.tolerance:Math.abs((v.x-d.x)*t.dir499-contactDistance(g,t))<=config.contactTolerance&&Math.abs(d.y-v.y)<=config.lane;\n if(touching&&!t.spent){"
+        }
+      ],
+      "scope": "PROPOSAL ONLY; not applied to dist"
+    },
+    {
+      "file": "dist/maul175.js",
+      "beforeSHA256": "afbd80eb8c3ba1afe0a6218dc1d3b23654146657178bca85e9e1ef538dfee2b0",
+      "replacements": [
+        {
+          "before": "const distance=Math.hypot(v.x-d.x,(v.y-d.y)*1.8);",
+          "after": "const source=N.Gunner505?.contact?.(g,t),distance=Math.hypot(v.x-d.x,(v.y-d.y)*1.8);"
+        },
+        {
+          "before": "move(g,v.x-t.dir*38,v.y,dt,720);",
+          "after": "move(g,source?.stopX??v.x-t.dir*38,source?.stopY??v.y,dt,720);"
+        },
+        {
+          "before": "if(Math.abs(d.x-v.x)<=65&&Math.abs(d.y-v.y)<=26&&",
+          "after": "if((source?Math.hypot(d.x-source.stopX,d.y-source.stopY)<=source.tolerance:Math.abs(d.x-v.x)<=65&&Math.abs(d.y-v.y)<=26)&&"
+        }
+      ],
+      "scope": "PROPOSAL ONLY; not applied to dist"
+    }
+  ]
+}

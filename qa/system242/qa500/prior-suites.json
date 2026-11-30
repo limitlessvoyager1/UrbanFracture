@@ -1,0 +1,8012 @@
+{
+  "schema": 1,
+  "checkpoint": "checkpoint-before-casino-ai293",
+  "lastProductionCommit": "816960070ec4bb55243741bc19615b222d5b8d7d",
+  "suites": [
+    {
+      "id": "qa242-asset-paths441",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tests/qa441-asset-paths.py"
+      ],
+      "framework": "qa-platform-negative-fixtures",
+      "critical": true
+    },
+    {
+      "id": "fairways-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/fairways-rebuild.cjs"
+      ],
+      "framework": "level-rendering",
+      "critical": true
+    },
+    {
+      "id": "route74-native-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/route74197.cjs"
+      ],
+      "framework": "native-progression",
+      "critical": true
+    },
+    {
+      "id": "fairways441-render-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/fairways441.cjs"
+      ],
+      "framework": "canvas-world-state",
+      "critical": true
+    },
+    {
+      "id": "route441-entry",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/route441-entry.cjs"
+      ],
+      "framework": "native-progression",
+      "critical": true
+    },
+    {
+      "id": "uptown-water-depth440",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/uptown-water-depth.cjs"
+      ],
+      "framework": "canvas",
+      "critical": true
+    },
+    {
+      "id": "feastfleet-delivery397",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/feastfleet-delivery397.cjs"
+      ],
+      "framework": "native-economy",
+      "critical": true
+    },
+    {
+      "id": "feastfleet-phone397",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/feastfleet-phone397.cjs"
+      ],
+      "framework": "phone-ui",
+      "critical": true
+    },
+    {
+      "id": "feastfleet-economy396",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/feastfleet-economy396.cjs"
+      ],
+      "framework": "native-economy",
+      "critical": true
+    },
+    {
+      "id": "orion395-native",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/orion395.cjs"
+      ],
+      "framework": "orion395-high-leap-blitz",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports395/native-tests.json"
+      ]
+    },
+    {
+      "id": "orion395-render",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tools/orion395/render.cjs"
+      ],
+      "framework": "orion395-high-leap-blitz",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports395/render.json",
+        "reports395/native-review.webp"
+      ]
+    },
+    {
+      "id": "orion395-import",
+      "command": [
+        "python",
+        "tests/orion395-import.py"
+      ],
+      "framework": "orion395-high-leap-blitz",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "validator-self-tests",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa242-validators.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "guarded-repair-self-tests",
+      "command": [
+        "node",
+        "tests/qa242-repair.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "image-certification",
+      "command": [
+        "python",
+        "tools/qa242/assets.py",
+        "--output",
+        "reports242/assets.json"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "screenshot-comparator-self-tests",
+      "command": [
+        "python",
+        "tests/qa242-compare.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "current-runtime-certification",
+      "command": [
+        "node",
+        "tests/qa242-runtime.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "scene-scale-certification",
+      "command": [
+        "node",
+        "tests/qa242-scenes.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "prior-fixes241",
+      "command": [
+        "node",
+        "tests/stabilization241.cjs"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "movement240",
+      "command": [
+        "node",
+        "tests/stabilization240.cjs"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "run-art240",
+      "command": [
+        "python",
+        "tests/run240-art.py"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "controller240",
+      "command": [
+        "node",
+        "tests/stadium240-controller.cjs"
+      ],
+      "framework": "existing-controller",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "lab-fire168",
+      "command": [
+        "node",
+        "tests/cabin168.cjs"
+      ],
+      "framework": "existing-progression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "lab-scientists166",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa483/scientists.cjs"
+      ],
+      "framework": "current-contract460",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "casino192",
+      "command": [
+        "node",
+        "tests/casino192.cjs"
+      ],
+      "framework": "existing-progression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "campaign224",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "campaign224"
+      ],
+      "framework": "existing-cross-system",
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports484/campaign224.json"
+      ]
+    },
+    {
+      "id": "subway238",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "subway238"
+      ],
+      "framework": "existing-progression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "stadium237",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/stadium237.cjs"
+      ],
+      "framework": "existing-progression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "security216-legacy",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/security216.cjs"
+      ],
+      "framework": "existing-combat",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "current216-legacy",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/current216.cjs"
+      ],
+      "framework": "existing-combat",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hydro243-progression",
+      "command": [
+        "node",
+        "tests/hydro243.cjs"
+      ],
+      "framework": "existing-progression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hydro243-view",
+      "command": [
+        "node",
+        "tests/hydro243-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hydro243-controller",
+      "command": [
+        "node",
+        "tests/hydro243-controller.cjs"
+      ],
+      "framework": "existing-controller",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "broxton244",
+      "command": [
+        "node",
+        "tests/broxton244.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "broxton244-controller",
+      "command": [
+        "node",
+        "tests/broxton244-controller.cjs"
+      ],
+      "framework": "controller-reliability",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "broxton244-view",
+      "command": [
+        "node",
+        "tools/qa484/scene-regressions.cjs",
+        "broxton"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "subway245",
+      "command": [
+        "node",
+        "tests/subway245.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "subway245-view",
+      "command": [
+        "node",
+        "tests/subway245-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "continuation246",
+      "command": [
+        "node",
+        "tests/continuation246.cjs"
+      ],
+      "framework": "cross-system-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "grab-variants246",
+      "command": [
+        "node",
+        "tests/grab-variants246.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "subway-audio246",
+      "command": [
+        "node",
+        "tests/subway-audio246.cjs"
+      ],
+      "framework": "environment-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "worker-reaction246",
+      "command": [
+        "node",
+        "tools/qa484/contract-python.cjs",
+        "tools/qa483/worker-reaction.py"
+      ],
+      "framework": "current-contract481",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports246/worker-reaction-components.json",
+        "reports481/worker-current.json"
+      ]
+    },
+    {
+      "id": "subway247",
+      "command": [
+        "node",
+        "tests/subway247.cjs"
+      ],
+      "framework": "combat-progression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "subway247-view",
+      "command": [
+        "node",
+        "tests/subway247-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "counter-weapon248",
+      "command": [
+        "node",
+        "tests/counters248.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "combat-art248",
+      "command": [
+        "python",
+        "tests/art248.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "weapon-render248",
+      "command": [
+        "node",
+        "tests/counters248-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "weapon-proficiency249",
+      "command": [
+        "node",
+        "tools/qa484/weapon-current.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "weapon-art249",
+      "command": [
+        "python",
+        "tests/art249.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "weapon-render249",
+      "command": [
+        "node",
+        "tests/weapons249-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "worker-crew250",
+      "command": [
+        "node",
+        "tests/workers250.cjs"
+      ],
+      "framework": "ai-behavior-validation",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "worker-regular233",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-regular.cjs"
+      ],
+      "framework": "current-contract481",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "worker-heavy233",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-heavy.cjs"
+      ],
+      "framework": "current-contract481",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "worker-grabs233",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-grabs.cjs"
+      ],
+      "framework": "current-contract481",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "worker-integration233",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/worker-suite.cjs",
+        "workers233-integration.cjs"
+      ],
+      "framework": "current-contract481",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "nightshade-foundation251",
+      "command": [
+        "node",
+        "tests/nightshade251.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-art252",
+      "command": [
+        "python",
+        "tests/nightshade252-art.py"
+      ],
+      "framework": "asset-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-input251",
+      "command": [
+        "node",
+        "tests/nightshade251-input.cjs"
+      ],
+      "framework": "controller-input",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-view252",
+      "command": [
+        "node",
+        "tests/nightshade252-view.cjs"
+      ],
+      "framework": "asset-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-repair252",
+      "command": [
+        "node",
+        "tests/nightshade252.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-size-quality253",
+      "command": [
+        "node",
+        "tests/nightshade253.cjs"
+      ],
+      "framework": "asset-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-gun255",
+      "command": [
+        "node",
+        "tests/nightshade255.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-gun-view255",
+      "command": [
+        "node",
+        "tests/nightshade255-view.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-ammo256",
+      "command": [
+        "node",
+        "tests/nightshade256.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-ammo-levels256",
+      "command": [
+        "node",
+        "tests/nightshade256-levels.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-ammo-view256",
+      "command": [
+        "node",
+        "tests/nightshade256-view.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-ammo-economy256",
+      "command": [
+        "node",
+        "tests/nightshade256-economy.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-gate4-melee257",
+      "command": [
+        "node",
+        "tests/nightshade257.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-gate4-input257",
+      "command": [
+        "node",
+        "tests/nightshade257-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-gate4-view257",
+      "command": [
+        "node",
+        "tests/nightshade257-view.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-directional258",
+      "command": [
+        "node",
+        "tests/nightshade258.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-directional-input258",
+      "command": [
+        "node",
+        "tests/nightshade258-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-directional-view258",
+      "command": [
+        "node",
+        "tests/nightshade258-view.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair259-regressions",
+      "command": [
+        "node",
+        "tests/repair259.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade259-input-recovery",
+      "command": [
+        "node",
+        "tests/nightshade259.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "controls260-negative-fixtures",
+      "command": [
+        "node",
+        "tests/controls260-negative.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "controls260-policy",
+      "command": [
+        "node",
+        "tests/controls260.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "controls260-input",
+      "command": [
+        "node",
+        "tests/controls260-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "flint211-full",
+      "command": [
+        "node",
+        "tests/flint211.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fairways261-view-status",
+      "command": [
+        "node",
+        "tests/fairways261.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fairways196-progression",
+      "command": [
+        "node",
+        "tests/estates196.cjs"
+      ],
+      "framework": "level-integrity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fairways261-art-import",
+      "command": [
+        "python",
+        "tests/fairways261-art.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fairways-nightshade262",
+      "command": [
+        "node",
+        "tests/repair262.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair262-asset-certification",
+      "command": [
+        "python",
+        "tests/repair262-art.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair262-prone-view",
+      "command": [
+        "node",
+        "tests/repair262-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-gate6-263",
+      "command": [
+        "node",
+        "tests/nightshade263.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-gate6-input263",
+      "command": [
+        "node",
+        "tests/nightshade263-input.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-gate6-view263",
+      "command": [
+        "node",
+        "tests/nightshade263-view.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-gate7-264",
+      "command": [
+        "node",
+        "tests/nightshade264.cjs"
+      ],
+      "critical": true,
+      "profiles": [
+        "initial",
+        "release"
+      ]
+    },
+    {
+      "id": "nightshade-gate7-input264",
+      "command": [
+        "node",
+        "tests/nightshade264-input.cjs"
+      ],
+      "critical": true,
+      "profiles": [
+        "initial",
+        "release"
+      ]
+    },
+    {
+      "id": "nightshade-gate7-view264",
+      "command": [
+        "node",
+        "tests/nightshade264-view.cjs"
+      ],
+      "critical": true,
+      "profiles": [
+        "initial",
+        "release"
+      ]
+    },
+    {
+      "id": "playback265",
+      "command": [
+        "node",
+        "tests/playback265.cjs"
+      ],
+      "framework": "precision-playback",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "playback265-input",
+      "command": [
+        "node",
+        "tests/playback265-input.cjs"
+      ],
+      "framework": "precision-playback",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "stats266",
+      "command": [
+        "node",
+        "tests/stats266.cjs"
+      ],
+      "framework": "character-statistics",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade267",
+      "command": [
+        "node",
+        "tests/nightshade267.cjs"
+      ],
+      "framework": "nightshade-integration",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "devmenu268",
+      "command": [
+        "node",
+        "tests/devmenu268.cjs"
+      ],
+      "framework": "controller-input-reliability",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina269",
+      "command": [
+        "node",
+        "tests/reina269.cjs"
+      ],
+      "framework": "combat-animation-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina269-view",
+      "command": [
+        "node",
+        "tests/reina269-view.cjs"
+      ],
+      "framework": "combat-animation-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina270",
+      "command": [
+        "node",
+        "tests/reina270.cjs"
+      ],
+      "framework": "combat-animation-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina270-view",
+      "command": [
+        "node",
+        "tests/reina270-view.cjs"
+      ],
+      "framework": "combat-animation-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion271-assets",
+      "command": [
+        "python",
+        "tests/orion271-assets.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion271-view",
+      "command": [
+        "node",
+        "tests/orion271-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hook272",
+      "command": [
+        "node",
+        "tests/hook272.cjs"
+      ],
+      "framework": "combat-animation-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hook272-view",
+      "command": [
+        "node",
+        "tests/hook272-view.cjs"
+      ],
+      "framework": "combat-animation-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hook272-assets",
+      "command": [
+        "python",
+        "tests/hook272-assets.py"
+      ],
+      "framework": "combat-animation-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "combat274",
+      "command": [
+        "node",
+        "tests/combat274.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "combat274-view",
+      "command": [
+        "node",
+        "tests/combat274-view.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "combat274-assets",
+      "command": [
+        "python",
+        "tests/combat274-assets.py"
+      ],
+      "framework": "asset-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reaction-settings274",
+      "command": [
+        "node",
+        "tests/reaction-settings274.cjs"
+      ],
+      "framework": "developer-overrides",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "presentation275",
+      "command": [
+        "node",
+        "tests/presentation275.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "presentation275-assets",
+      "command": [
+        "python",
+        "tests/presentation275-assets.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade276-runtime",
+      "command": [
+        "node",
+        "tests/nightshade276.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade276-input",
+      "command": [
+        "node",
+        "tests/nightshade276-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade276-view",
+      "command": [
+        "node",
+        "tests/nightshade276-view.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade276-water",
+      "command": [
+        "node",
+        "tests/nightshade276-water.cjs"
+      ],
+      "framework": "environment-simulation",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair277-runtime",
+      "command": [
+        "node",
+        "tests/repair277.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair277-assets",
+      "command": [
+        "python",
+        "tests/repair277-assets.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina278-runtime",
+      "command": [
+        "node",
+        "tests/reina278.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina278-assets",
+      "command": [
+        "python",
+        "tests/reina278-assets.py"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina279-runtime",
+      "command": [
+        "node",
+        "tests/reina279.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina279-input",
+      "command": [
+        "node",
+        "tests/reina279-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina279-view",
+      "command": [
+        "node",
+        "tests/reina279-view.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina279-assets",
+      "command": [
+        "python",
+        "tests/reina279-assets.py"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review280-runtime",
+      "command": [
+        "node",
+        "tests/review280.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review280-input",
+      "command": [
+        "node",
+        "tests/review280-input.cjs"
+      ],
+      "framework": "input-reliability",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review280-assets",
+      "command": [
+        "python",
+        "tests/review280-assets.py"
+      ],
+      "framework": "asset-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review280-view",
+      "command": [
+        "node",
+        "tests/review280-view.cjs"
+      ],
+      "framework": "asset-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review280-levels",
+      "command": [
+        "node",
+        "tests/review280-levels.cjs"
+      ],
+      "framework": "level-integrity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review281-runtime",
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "command": [
+        "node",
+        "tests/review281.cjs"
+      ],
+      "framework": "level-integrity"
+    },
+    {
+      "id": "review281-view",
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "command": [
+        "node",
+        "tests/review281-view.cjs"
+      ],
+      "framework": "asset-animation-certification"
+    },
+    {
+      "id": "review281-assets",
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "command": [
+        "python",
+        "tests/review281-assets.py"
+      ],
+      "framework": "asset-animation-certification"
+    },
+    {
+      "id": "review281-baseline",
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "command": [
+        "node",
+        "tests/review281-baseline.cjs"
+      ],
+      "framework": "level-integrity"
+    },
+    {
+      "id": "review282-runtime",
+      "command": [
+        "node",
+        "tests/review282.cjs"
+      ],
+      "framework": "level-integrity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review282-view",
+      "command": [
+        "node",
+        "tests/review282-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review282-assets",
+      "command": [
+        "python",
+        "tests/review282-assets.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review282-water",
+      "command": [
+        "python",
+        "tests/review282-water.py"
+      ],
+      "framework": "environmental-simulation",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review282-baseline",
+      "command": [
+        "node",
+        "tests/review282-baseline.cjs"
+      ],
+      "framework": "level-integrity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "practice282",
+      "command": [
+        "node",
+        "tests/practice282.cjs"
+      ],
+      "framework": "cross-system-interaction",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "niko283-runtime",
+      "command": [
+        "node",
+        "tests/niko283.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "niko283-view",
+      "command": [
+        "node",
+        "tests/niko283-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "niko283-assets",
+      "command": [
+        "python",
+        "tests/niko283-assets.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "niko283-baseline",
+      "command": [
+        "node",
+        "tests/niko283-baseline.cjs"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "niko284-regression",
+      "command": [
+        "node",
+        "tests/niko284.cjs"
+      ],
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "framework": "existing-regression"
+    },
+    {
+      "id": "niko284-view",
+      "command": [
+        "node",
+        "tests/niko284-view.cjs"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reverse-ddt285",
+      "command": [
+        "node",
+        "tests/reverse285.cjs"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reverse-ddt285-view",
+      "command": [
+        "node",
+        "tests/reverse285-view.cjs"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "legthrow286",
+      "command": [
+        "node",
+        "tests/legthrow286.cjs"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "legthrow286-view",
+      "command": [
+        "node",
+        "tests/legthrow286-view.cjs"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "legthrow286-assets",
+      "command": [
+        "python",
+        "tests/legthrow286-assets.py"
+      ],
+      "framework": "existing-regression",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording287-runtime",
+      "command": [
+        "node",
+        "tests/recording287.cjs"
+      ],
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "framework": "existing-regression"
+    },
+    {
+      "id": "recording287-pixels",
+      "command": [
+        "node",
+        "tests/recording287-render.cjs"
+      ],
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "framework": "existing-regression"
+    },
+    {
+      "id": "recording287-assets",
+      "command": [
+        "python",
+        "tests/recording287-assets.py"
+      ],
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "framework": "existing-regression"
+    },
+    {
+      "id": "recording287-view",
+      "command": [
+        "node",
+        "tests/recording287-view.cjs"
+      ],
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "framework": "existing-regression"
+    },
+    {
+      "id": "recording287-baseline",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/recording287-baseline.cjs"
+      ],
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "framework": "existing-regression"
+    },
+    {
+      "id": "casino293",
+      "command": [
+        "node",
+        "tools/casino293/test.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "review294",
+      "command": [
+        "node",
+        "tests/review294.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "ground294-world",
+      "command": [
+        "node",
+        "tools/review294/world-anchor.cjs"
+      ],
+      "framework": "animation-ground-contact",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "ground294-pixels",
+      "command": [
+        "node",
+        "tools/review294/render.cjs"
+      ],
+      "framework": "animation-ground-contact",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "continuity296-runtime",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/continuity296.cjs"
+      ],
+      "framework": "animation-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "continuity296-view",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/continuity296-view.cjs"
+      ],
+      "framework": "animation-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "continuity296-equivalence",
+      "command": [
+        "node",
+        "tools/continuity296/equivalence.cjs"
+      ],
+      "framework": "animation-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "attack297-runtime",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/attack297.cjs"
+      ],
+      "framework": "attack-animation-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "attack297-view",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/attack297-view.cjs"
+      ],
+      "framework": "attack-animation-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "attack297-equivalence",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tools/attack297/equivalence.cjs"
+      ],
+      "framework": "attack-animation-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reactions298-runtime",
+      "command": [
+        "node",
+        "tests/reactions298.cjs"
+      ],
+      "framework": "hit-reactions-and-stun",
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports298/runtime-validation.json",
+        "reports298/historical-receipts.json"
+      ]
+    },
+    {
+      "id": "reactions298-view",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/reactions298-view.cjs"
+      ],
+      "framework": "hit-reactions-and-stun",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "knockdowns299-runtime",
+      "command": [
+        "node",
+        "tests/knockdowns299.cjs"
+      ],
+      "framework": "knockdown-and-getup-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "knockdowns299-view",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/knockdowns299-view.cjs"
+      ],
+      "framework": "knockdown-and-getup-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "grapples301-runtime",
+      "command": [
+        "node",
+        "tests/grapples301.cjs"
+      ],
+      "framework": "synchronized-grapple-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "grapples301-view-reap-thug",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/grapples301-view.cjs",
+        "reap-thug"
+      ],
+      "framework": "synchronized-grapple-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "grapples301-view-reap-enforcer",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/grapples301-view.cjs",
+        "reap-enforcer"
+      ],
+      "framework": "synchronized-grapple-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "grapples301-view-german-thug",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/grapples301-view.cjs",
+        "german-thug"
+      ],
+      "framework": "synchronized-grapple-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "grapples301-view-german-enforcer",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/grapples301-view.cjs",
+        "german-enforcer"
+      ],
+      "framework": "synchronized-grapple-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "grapples301-view-powerbomb-enforcer",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/grapples301-view.cjs",
+        "powerbomb-enforcer"
+      ],
+      "framework": "synchronized-grapple-continuity",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "contact302-runtime",
+      "command": [
+        "node",
+        "tests/contact302.cjs"
+      ],
+      "framework": "contact-feedback",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "contact302-view",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/contact302-view.cjs"
+      ],
+      "framework": "contact-feedback",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "crowd303-runtime",
+      "command": [
+        "node",
+        "tests/crowd303.cjs"
+      ],
+      "framework": "crowd-coordination",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "crowd303-view",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/crowd303-view.cjs"
+      ],
+      "framework": "crowd-coordination",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "plane304-runtime",
+      "command": [
+        "node",
+        "tests/plane304.cjs"
+      ],
+      "framework": "combat-plane-accuracy",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "plane304-weapons",
+      "command": [
+        "node",
+        "tests/plane304-weapons.cjs"
+      ],
+      "framework": "combat-plane-accuracy",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "plane304-ui",
+      "command": [
+        "node",
+        "tests/plane304-ui.cjs"
+      ],
+      "framework": "combat-plane-accuracy",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "plane304-view",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/plane304-view.cjs"
+      ],
+      "framework": "combat-plane-accuracy",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "plane304-height",
+      "command": [
+        "node",
+        "tests/plane304-height.cjs"
+      ],
+      "framework": "combat-plane-accuracy",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "civilians305-runtime",
+      "command": [
+        "node",
+        "tests/civilians305.cjs"
+      ],
+      "framework": "background-civilian-continuity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "civilians305-view-source",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/civilians305-view.cjs",
+        "source"
+      ],
+      "framework": "background-civilian-continuity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "civilians305-view-subway",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/civilians305-view.cjs",
+        "subway"
+      ],
+      "framework": "background-civilian-continuity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "civilians305-view-mall",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/civilians305-view.cjs",
+        "mall"
+      ],
+      "framework": "background-civilian-continuity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "civilians305-view-fairways",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/civilians305-view.cjs",
+        "fairways"
+      ],
+      "framework": "background-civilian-continuity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "civilians305-view-spa",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/civilians305-view.cjs",
+        "spa"
+      ],
+      "framework": "background-civilian-continuity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "civilians305-view-uptown",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/civilians305-view.cjs",
+        "uptown"
+      ],
+      "framework": "background-civilian-continuity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "civilians305-view-train",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/civilians305-view.cjs",
+        "train"
+      ],
+      "framework": "background-civilian-continuity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording306-runtime",
+      "command": [
+        "node",
+        "tests/recording306.cjs"
+      ],
+      "framework": "mall-recording-regressions",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording306-ai",
+      "command": [
+        "node",
+        "tests/recording306-ai.cjs"
+      ],
+      "framework": "mall-recording-regressions",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording306-view",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/recording306-view.cjs"
+      ],
+      "framework": "mall-recording-regressions",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "diagnostics307-runtime",
+      "command": [
+        "node",
+        "tests/diagnostics307.cjs"
+      ],
+      "framework": "developer-diagnostics",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "diagnostics307-input",
+      "command": [
+        "node",
+        "tools/qa484/history-current.cjs",
+        "input"
+      ],
+      "framework": "developer-diagnostics",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "diagnostics307-ui",
+      "command": [
+        "node",
+        "tests/diagnostics307-ui.cjs"
+      ],
+      "framework": "developer-diagnostics",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "quality308-A",
+      "command": [
+        "node",
+        "tests/quality308.cjs",
+        "A"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "quality308-B",
+      "command": [
+        "node",
+        "tests/quality308.cjs",
+        "B"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "quality308-C",
+      "command": [
+        "node",
+        "tests/quality308.cjs",
+        "C"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "quality308-D",
+      "command": [
+        "node",
+        "tests/quality308.cjs",
+        "D"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "quality308-E",
+      "command": [
+        "node",
+        "tests/quality308.cjs",
+        "E"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "quality308-specialists",
+      "command": [
+        "node",
+        "tests/quality308-specialists.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "airport309",
+      "command": [
+        "node",
+        "tests/airport309.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "airport310-progression",
+      "command": [
+        "node",
+        "tests/airport310-progression.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "style310-view",
+      "command": [
+        "node",
+        "tests/style310-view.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "style310-native",
+      "command": [
+        "node",
+        "tests/style310-native.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "style310-mechanics",
+      "command": [
+        "node",
+        "tests/style310-mechanics.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "unique311-runtime",
+      "command": [
+        "node",
+        "tests/unique311.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "unique311-input",
+      "command": [
+        "node",
+        "tests/unique311-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "unique311-render",
+      "command": [
+        "node",
+        "tools/unique311/render.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording312-enemies",
+      "command": [
+        "node",
+        "tools/recording312/enemy-test.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording312-enemy-view",
+      "command": [
+        "node",
+        "tools/recording312/enemy-view-test.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording312-reina",
+      "command": [
+        "node",
+        "tools/recording312/reina-test.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording312-weather",
+      "command": [
+        "node",
+        "tools/recording312/weather-test.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording313-runtime",
+      "command": [
+        "node",
+        "tools/recording313/runtime-test.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "recording313-render",
+      "command": [
+        "node",
+        "tools/recording313/view.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "stadium313-runtime",
+      "command": [
+        "node",
+        "tools/stadium313/runtime.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "stadium313-render",
+      "command": [
+        "node",
+        "tools/stadium313/render.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy313-runtime",
+      "command": [
+        "node",
+        "tools/enemy313/runtime.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "enemy313-render",
+      "command": [
+        "node",
+        "tools/enemy313/view.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hospital314-runtime",
+      "command": [
+        "node",
+        "tests/hospital314.cjs"
+      ],
+      "framework": "level-integration",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hospital314-render",
+      "command": [
+        "node",
+        "tools/hospital314/render.cjs"
+      ],
+      "framework": "level-integration",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hospital315-runtime",
+      "command": [
+        "node",
+        "tests/hospital315.cjs"
+      ],
+      "framework": "mission-integration",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hospital315-render",
+      "command": [
+        "node",
+        "tools/hospital315/render.cjs"
+      ],
+      "framework": "mission-integration",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "pcbi316-combat",
+      "command": [
+        "node",
+        "tests/pcbi316-gates.cjs"
+      ],
+      "framework": "integration316",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "feds316-runtime",
+      "command": [
+        "node",
+        "tests/feds316.cjs"
+      ],
+      "framework": "integration316",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "energy316-runtime",
+      "command": [
+        "node",
+        "tests/energy316.cjs"
+      ],
+      "framework": "integration316",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "pcbi316-art",
+      "command": [
+        "node",
+        "tools/pcbi316/check.cjs"
+      ],
+      "framework": "integration316",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "feds316-render",
+      "command": [
+        "node",
+        "tools/feds316/render.cjs"
+      ],
+      "framework": "integration316",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "energy316-baseline-comparison",
+      "command": [
+        "node",
+        "tools/energy316/balance.cjs"
+      ],
+      "framework": "integration316",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "energy316-ui",
+      "command": [
+        "node",
+        "tests/energy316-ui.cjs"
+      ],
+      "framework": "developer-ui316",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "industrial317-runtime",
+      "command": [
+        "node",
+        "tests/industrial317.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "industrial317-render",
+      "command": [
+        "node",
+        "tools/industrial317/render.cjs"
+      ],
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "charge318-runtime",
+      "command": [
+        "node",
+        "tests/charge318.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "items319-runtime",
+      "command": [
+        "node",
+        "tests/items319.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "items319-loot-baseline",
+      "command": [
+        "node",
+        "tests/items319-loot.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "items319-render",
+      "command": [
+        "node",
+        "tools/items319/render.cjs"
+      ],
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reserve320-runtime",
+      "command": [
+        "node",
+        "tests/reserve320.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reserve320-ui",
+      "command": [
+        "node",
+        "tests/reserve320-ui.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reserve320-render",
+      "command": [
+        "node",
+        "tools/reserve320/render.cjs"
+      ],
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reserve320-equivalence",
+      "command": [
+        "node",
+        "tests/reserve320-equivalence.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "pickups321-runtime",
+      "command": [
+        "node",
+        "tests/pickups321.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repairs322-runtime",
+      "command": [
+        "node",
+        "tests/repairs322.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repairs322-visual",
+      "command": [
+        "node",
+        "tools/repairs322/visual.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "phone323-ui",
+      "command": [
+        "node",
+        "tests/phone323-ui.cjs"
+      ],
+      "framework": "input-reliability",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "industrial324",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/industrial324.cjs"
+      ]
+    },
+    {
+      "id": "promptdrop325",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/promptdrop325.cjs"
+      ]
+    },
+    {
+      "id": "promptdrop325-ui",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/promptdrop325-ui.cjs"
+      ]
+    },
+    {
+      "id": "astro326",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/astro326.cjs"
+      ]
+    },
+    {
+      "id": "astro326-ui",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/astro326-ui.cjs"
+      ]
+    },
+    {
+      "id": "astro326-loaders",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/astro326-loaders.cjs"
+      ]
+    },
+    {
+      "id": "home327",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/home327.cjs"
+      ]
+    },
+    {
+      "id": "home327-ui",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/home327-ui.cjs"
+      ]
+    },
+    {
+      "id": "home327-data",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/home327-data.cjs"
+      ]
+    },
+    {
+      "id": "home328-ui",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/home328-ui.cjs"
+      ]
+    },
+    {
+      "id": "home338-navigation",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "command": [
+        "node",
+        "tests/home338.cjs"
+      ]
+    },
+    {
+      "id": "home338-input",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "command": [
+        "node",
+        "tools/home338/ui-flow.cjs"
+      ]
+    },
+    {
+      "id": "home338-weather",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "command": [
+        "node",
+        "tools/home338/weather.cjs"
+      ]
+    },
+    {
+      "id": "home338-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "command": [
+        "node",
+        "tools/home338/heroes.cjs"
+      ],
+      "generatedArtifacts": [
+        "reports338/four-heroes.png",
+        "reports338/hero-render-checks.json"
+      ]
+    },
+    {
+      "id": "home339-interactions",
+      "command": [
+        "node",
+        "tests/home339.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports339/restoration-checks.json"
+      ]
+    },
+    {
+      "id": "home339-integration",
+      "command": [
+        "node",
+        "tests/home339-extra.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports339/extra-checks.json"
+      ]
+    },
+    {
+      "id": "home339-ui",
+      "command": [
+        "node",
+        "tools/home339/ui.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "home339-assets",
+      "command": [
+        "python",
+        "tests/home339-art.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports339/art-checks.json"
+      ]
+    },
+    {
+      "id": "home339-render",
+      "command": [
+        "node",
+        "tools/home339/render.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports339/render-checks.json",
+        "reports339/visual/seven-heroes-seating.png"
+      ]
+    },
+    {
+      "id": "home339-replay",
+      "command": [
+        "node",
+        "tools/repair456/home-replay.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports339/replay-checks.json"
+      ],
+      "framework": "current-contract460"
+    },
+    {
+      "id": "player-resources340",
+      "command": [
+        "node",
+        "tests/player-resources340.cjs"
+      ],
+      "framework": "combat-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "player-resources340-ui",
+      "command": [
+        "node",
+        "tests/player-resources340-ui.cjs"
+      ],
+      "framework": "combat-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "grounded-crop-surfaces",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/grounded-crop-surfaces.cjs"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "grounded-pose-cache",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/grounded-pose-cache.cjs"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fighter-render-prerequisites",
+      "command": [
+        "node",
+        "tools/fighter-render/prerequisites.cjs"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fighter-render-prerequisite-tests",
+      "command": [
+        "node",
+        "tests/fighter-render-prerequisites.cjs"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fighter-render-bootstrap",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/fighter-render-bootstrap.cjs"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fighter-grapples-forest",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/fighter-grapple-render.cjs",
+        "forest"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fighter-grapples-niko",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/fighter-grapple-render.cjs",
+        "niko"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fighter-grapples-broxton",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/fighter-grapple-render.cjs",
+        "broxton"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fighter-grapples-nightshade",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/fighter-grapple-render.cjs",
+        "nightshade"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fighter-grapples-shared",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tests/fighter-grapple-render.cjs",
+        "shared"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fighter-render-shipping-browser",
+      "command": [
+        "node",
+        "tools/fighter-render/browser.cjs"
+      ],
+      "framework": "current-fighter-render",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "forest-grapples177",
+      "command": [
+        "node",
+        "tests/forest177.cjs"
+      ],
+      "framework": "forest-current-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "forest-protection177",
+      "command": [
+        "node",
+        "tests/forest-protection177.cjs"
+      ],
+      "framework": "forest-current-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "forest-balance177",
+      "command": [
+        "node",
+        "tests/forest-balance177.cjs"
+      ],
+      "framework": "forest-current-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "forest-fixture177",
+      "command": [
+        "node",
+        "tests/forest-fixture177.cjs"
+      ],
+      "framework": "forest-current-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "crowd-grapple-receipt-tests",
+      "command": [
+        "node",
+        "--test",
+        "tests/crowd-grapple-receipts.cjs"
+      ],
+      "framework": "crowd-grapple-source-provenance",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "crowd-grapple-historical-receipts",
+      "command": [
+        "node",
+        "tools/crowd-grapple/receipts.cjs"
+      ],
+      "framework": "crowd-grapple-source-provenance",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "ai-decision-reasons",
+      "command": [
+        "node",
+        "tests/ai-decision-reasons.cjs"
+      ],
+      "framework": "ai-diagnostics",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "direct-start-director-admission",
+      "command": [
+        "node",
+        "tests/direct-start-director-admission.cjs"
+      ],
+      "framework": "combat-state-transition",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reactions298-receipt-tests",
+      "command": [
+        "node",
+        "--test",
+        "tests/reactions298-receipts.cjs"
+      ],
+      "framework": "historical-source-evidence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reactions298-historical-receipts",
+      "command": [
+        "node",
+        "tools/reactions298/receipts.cjs"
+      ],
+      "framework": "historical-source-evidence",
+      "profiles": [
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports298/historical-receipts.json"
+      ]
+    },
+    {
+      "id": "post-hit-reassessment",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "command": [
+        "node",
+        "tests/post-hit-reassessment.cjs"
+      ]
+    },
+    {
+      "id": "hitstun-eligibility",
+      "command": [
+        "node",
+        "tests/hitstun-eligibility.cjs"
+      ],
+      "framework": "hit-reactions-and-stun",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "knockdown-admission",
+      "command": [
+        "node",
+        "tests/knockdown-admission.cjs"
+      ],
+      "framework": "knockdown-recovery-admission",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "actionability-diagnostics",
+      "command": [
+        "node",
+        "tests/actionability-diagnostics.cjs"
+      ],
+      "framework": "combat-state-diagnostics",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reaction-deadline-metadata",
+      "command": [
+        "node",
+        "tests/reaction-deadline-metadata.cjs"
+      ],
+      "framework": "combat-state-diagnostics",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "playback-flight-diagnostics",
+      "command": [
+        "node",
+        "tests/playback-flight-diagnostics.cjs"
+      ],
+      "framework": "combat-state-diagnostics",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina-airborne-hurtbox",
+      "command": [
+        "node",
+        "tests/reina-airborne-hurtbox.cjs"
+      ],
+      "framework": "collision-projection",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "niko-phase-labels",
+      "command": [
+        "node",
+        "tests/niko-phase-labels.cjs"
+      ],
+      "framework": "combat-state-diagnostics",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "plane304-receipt-tests",
+      "command": [
+        "node",
+        "--test",
+        "tests/plane304-receipts.cjs"
+      ],
+      "framework": "combat-plane-accuracy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "plane304-historical-receipts",
+      "command": [
+        "node",
+        "tools/plane304/receipts.cjs"
+      ],
+      "framework": "combat-plane-accuracy",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "downtown345-runtime",
+      "command": [
+        "node",
+        "tests/downtown345.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "downtown345-optional-rooms",
+      "command": [
+        "node",
+        "tests/downtown-rooms345.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade345-drone",
+      "command": [
+        "node",
+        "tests/nightshade345.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade346-choreography",
+      "command": [
+        "node",
+        "tests/nightshade346.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade346-authored-art",
+      "command": [
+        "node",
+        "tests/nightshade346-art.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade347-runtime",
+      "command": [
+        "node",
+        "tests/nightshade347.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade347-presentation",
+      "command": [
+        "node",
+        "tests/nightshade347-art.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade348-runtime",
+      "command": [
+        "node",
+        "tests/nightshade348.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade348-presentation",
+      "command": [
+        "node",
+        "tests/nightshade348-art.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade348-input",
+      "command": [
+        "node",
+        "tests/nightshade348-input.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade349",
+      "command": [
+        "node",
+        "tests/nightshade349.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade349-combat",
+      "command": [
+        "node",
+        "tests/nightshade349-combat.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "flint350",
+      "command": [
+        "node",
+        "tests/flint350.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "downtown350",
+      "command": [
+        "node",
+        "tests/downtown350.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade350",
+      "command": [
+        "node",
+        "tests/nightshade350.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade350-combat",
+      "command": [
+        "node",
+        "tests/nightshade350-combat.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "effects350",
+      "command": [
+        "node",
+        "tests/effects350.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "flint351",
+      "command": [
+        "node",
+        "tests/flint351.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "aerial351",
+      "command": [
+        "node",
+        "tests/aerial351.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "interactions351",
+      "command": [
+        "node",
+        "tests/interactions351.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade351",
+      "command": [
+        "node",
+        "tests/nightshade351.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade351-combat",
+      "command": [
+        "node",
+        "tests/nightshade351-combat.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "effects351",
+      "command": [
+        "node",
+        "tests/effects351.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "blitz352",
+      "command": [
+        "node",
+        "tests/blitz352.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade352",
+      "command": [
+        "node",
+        "tests/nightshade352.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade352-combat",
+      "command": [
+        "node",
+        "tests/nightshade352-combat.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade353",
+      "command": [
+        "node",
+        "tests/nightshade353.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade353-combat",
+      "command": [
+        "node",
+        "tests/nightshade353-combat.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "blitz353",
+      "command": [
+        "node",
+        "tests/blitz353.cjs"
+      ],
+      "framework": "native-runtime",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina354-palette",
+      "command": [
+        "node",
+        "tests/reina354-palette.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "katana355-render",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tools/katana355/check.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "broxton356-native-render",
+      "command": [
+        "node",
+        "--expose-gc",
+        "tools/broxton356/capture.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup371-current",
+      "command": [
+        "node",
+        "tests/backup371.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup374-current",
+      "command": [
+        "node",
+        "tests/backup374.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup375-current",
+      "command": [
+        "node",
+        "tests/backup375.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup376-current",
+      "command": [
+        "node",
+        "tests/backup376.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup377-current",
+      "command": [
+        "node",
+        "tests/backup377.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "broxton366-current",
+      "command": [
+        "node",
+        "tests/broxton366.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina378-input-current",
+      "command": [
+        "node",
+        "tests/reina378-input.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina378-current",
+      "command": [
+        "node",
+        "tests/reina378.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina381-current",
+      "command": [
+        "node",
+        "tests/reina381.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina382-current",
+      "command": [
+        "node",
+        "tests/reina382.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina383-current",
+      "command": [
+        "node",
+        "tests/reina383.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "support370-current",
+      "command": [
+        "node",
+        "tests/support370.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "qa242-integrity",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa242-integrity.cjs"
+      ],
+      "framework": "qa-integrity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "qa242-release-integrity",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa242-release-integrity.cjs"
+      ],
+      "framework": "qa-integrity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "source-integrity",
+      "command": [
+        "node",
+        "--test",
+        "tests/source-integrity.cjs"
+      ],
+      "framework": "qa-integrity",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina383-render-audit",
+      "command": [
+        "node",
+        "tools/reina383/audit.cjs"
+      ],
+      "framework": "current-rendered-evidence",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "broxton369-gait-order",
+      "command": [
+        "node",
+        "tools/broxton369/gait-order.cjs"
+      ],
+      "framework": "current-rendered-evidence",
+      "profiles": [
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "backup365-current",
+      "command": [
+        "node",
+        "tests/backup365.cjs"
+      ],
+      "framework": "current-build383-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "qa242-policy",
+      "command": [
+        "node",
+        "tools/qa460/policy.cjs"
+      ],
+      "framework": "qa242-policy-and-shared-controls",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "gamepad-current",
+      "command": [
+        "node",
+        "tests/gamepad.test.cjs"
+      ],
+      "framework": "qa242-policy-and-shared-controls",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "controller157-current",
+      "command": [
+        "node",
+        "tests/controller157.cjs"
+      ],
+      "framework": "qa242-policy-and-shared-controls",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "qa242-pilot",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa242-pilot.cjs"
+      ],
+      "framework": "qa-policy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nova333-current",
+      "command": [
+        "node",
+        "tools/qa242/run-nova333.cjs",
+        "tests/nova333.cjs"
+      ],
+      "framework": "current-character-coverage",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports333/runtime-checks.json"
+      ]
+    },
+    {
+      "id": "orion-current-coverage",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/qa242-orion-current.cjs"
+      ],
+      "framework": "current-orion-simulation-coverage",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports242/orion-current.json"
+      ]
+    },
+    {
+      "id": "orion-current-assets-v1",
+      "command": [
+        "node",
+        "tools/qa242/current-evidence.cjs",
+        "orion"
+      ],
+      "framework": "current-only-replacement-contract-v1",
+      "profiles": [
+        "initial"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nightshade-current-behavior-v1",
+      "command": [
+        "node",
+        "tools/qa242/current-evidence.cjs",
+        "nightshade"
+      ],
+      "framework": "current-only-replacement-contract-v1",
+      "profiles": [
+        "initial"
+      ],
+      "critical": true
+    },
+    {
+      "id": "diagnostics-current-preservation-v1",
+      "command": [
+        "node",
+        "tools/qa242/current-evidence.cjs",
+        "diagnostics"
+      ],
+      "framework": "current-only-replacement-contract-v1",
+      "profiles": [
+        "initial"
+      ],
+      "critical": true
+    },
+    {
+      "id": "energy-current-measurements-v1",
+      "command": [
+        "node",
+        "tools/qa242/current-evidence.cjs",
+        "energy"
+      ],
+      "framework": "current-only-replacement-contract-v1",
+      "profiles": [
+        "initial"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports242/current-energy-measurements.json"
+      ]
+    },
+    {
+      "id": "orion384-motion-import",
+      "command": [
+        "python",
+        "tests/orion384-import.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion385-locomotion",
+      "command": [
+        "node",
+        "--test",
+        "tests/orion385-locomotion.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion385-walk-import",
+      "command": [
+        "python",
+        "tests/orion385-walk.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion386-counters",
+      "command": [
+        "node",
+        "--test",
+        "tests/orion386-counters.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports386/counters.json"
+      ]
+    },
+    {
+      "id": "qa242-recovered-history",
+      "command": [
+        "node",
+        "tools/qa484/history-current.cjs",
+        "history"
+      ],
+      "framework": "qa242-policy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion387-hit-registration",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/orion387-hit-registration.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-foundation",
+      "command": [
+        "node",
+        "tests/orion228-foundation.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-physical",
+      "command": [
+        "node",
+        "tests/orion228-physical.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-repair",
+      "command": [
+        "node",
+        "tests/orion228-repair.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-grabs",
+      "command": [
+        "node",
+        "tests/orion228-grabs.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-specials",
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/orion228-specials.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion228-integration",
+      "command": [
+        "node",
+        "tests/orion228-integration.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "orion388-weapon-aim",
+      "command": [
+        "node",
+        "--test",
+        "tests/orion388-weapon-aim.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-input",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina389-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-preservation",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina389-preservation.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-view",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina389-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-art",
+      "command": [
+        "python",
+        "tests/reina389-art.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina389-native-render",
+      "command": [
+        "node",
+        "tools/qa242/reina389-render-audit.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports389/repaired-native.json",
+        "reports389/repaired-native-R.webp",
+        "reports389/repaired-native-L.webp",
+        "reports389/repaired-scene.webp"
+      ]
+    },
+    {
+      "id": "reina390-input",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina390-input.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina390-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina390-native.cjs"
+      ],
+      "framework": "combat-regression",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina390-view",
+      "command": [
+        "node",
+        "--test",
+        "tests/reina390-view.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina390-art",
+      "command": [
+        "python",
+        "tests/reina390-art.py"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina390-render",
+      "command": [
+        "node",
+        "tools/qa242/reina390-render-audit.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports390/native-R.webp",
+        "reports390/native-L.webp",
+        "reports390/native-render.json"
+      ]
+    },
+    {
+      "id": "reina392-render",
+      "command": [
+        "node",
+        "tools/qa242/reina392-render-audit.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports392/native-R.webp",
+        "reports392/native-L.webp",
+        "reports392/native-render.json"
+      ]
+    },
+    {
+      "id": "reina393-published-render",
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "393"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports484/reina393/published-render.json"
+      ]
+    },
+    {
+      "id": "downtown394-facade-contract",
+      "command": [
+        "node",
+        "tools/qa242/facade394-contract.cjs"
+      ],
+      "framework": "qa-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports394/facade-contract.json"
+      ]
+    },
+    {
+      "id": "reina394-published-native",
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "394"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports484/reina394/native.json"
+      ]
+    },
+    {
+      "id": "reina395-art-contract",
+      "command": [
+        "node",
+        "tools/qa242/reina395-contract.cjs"
+      ],
+      "framework": "qa-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina395-completed-swings",
+      "command": [
+        "node",
+        "tests/reina395-recovery.cjs"
+      ],
+      "framework": "node-assert",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina395-native-contact-art",
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "395"
+      ],
+      "framework": "headless-native-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 600000,
+      "generatedArtifacts": [
+        "reports484/reina395/native-render.json"
+      ]
+    },
+    {
+      "id": "reina396-hair-contract",
+      "command": [
+        "node",
+        "tools/qa242/reina396-contract.cjs"
+      ],
+      "framework": "qa-contract",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina396-native-preservation",
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "396"
+      ],
+      "framework": "native-current-replay",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reina396-native-hair-render",
+      "command": [
+        "node",
+        "tools/qa242/reina396-hair-audit.cjs"
+      ],
+      "framework": "headless-native-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 600000,
+      "generatedArtifacts": [
+        "reports-reina396/hair-native.json"
+      ]
+    },
+    {
+      "id": "reina399-art-contract",
+      "command": [
+        "node",
+        "tools/qa242/reina399-contract.cjs"
+      ],
+      "framework": "asset-animation-certification",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "reina399-native-source",
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "399"
+      ],
+      "framework": "native-current-replay",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "reina399-recording-render",
+      "command": [
+        "node",
+        "tools/qa242/reina399-render-audit.cjs"
+      ],
+      "framework": "headless-native-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000,
+      "generatedArtifacts": [
+        "reports-reina399/native-render.json"
+      ]
+    },
+    {
+      "id": "reina399-costume-native",
+      "command": [
+        "node",
+        "tools/qa484/reina-current.cjs",
+        "costume",
+        "reports484/reina-costume-native.json"
+      ],
+      "framework": "headless-native-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000,
+      "generatedArtifacts": [
+        "reports484/reina-costume-native.json",
+        "reports484/reina-costume-native.json.blend.json"
+      ]
+    },
+    {
+      "id": "level-world-anchors",
+      "command": [
+        "node",
+        "--test",
+        "tests/level-world-anchors.cjs"
+      ],
+      "framework": "level-placement-regressions",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "level-world-anchor-render",
+      "command": [
+        "node",
+        "tools/qa242/level-anchor-render.cjs"
+      ],
+      "framework": "level-placement-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "generatedArtifacts": [
+        "reports-level-anchors/restaurant-window.png",
+        "reports-level-anchors/retail-window.png",
+        "reports-level-anchors/condo-window.png",
+        "reports-level-anchors/nightlife-window.png",
+        "reports-level-anchors/exit-2600.png",
+        "reports-level-anchors/exit-2700.png",
+        "reports-level-anchors/render.json"
+      ]
+    },
+    {
+      "id": "environment156-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment156.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment156-combat-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment-integration156.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment162-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment162.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment217-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment217.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment218-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment218.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "forest-road",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/forest-road.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "forest-road-shipping-browser",
+      "profiles": [
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/forest-road/browser-smoke.cjs"
+      ],
+      "timeoutMs": 240000,
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "weather-level-matrix",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/weather-level-matrix.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "weather-wind",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/weather-wind.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "weather-lighting",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/weather-lighting.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "weather-surfaces",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "--test",
+        "tests/weather-surfaces.test.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment229-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment229.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment229-integration-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment229-integration.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "environment229-hud-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment229-hud.cjs"
+      ],
+      "framework": "world-environment-regression",
+      "critical": true
+    },
+    {
+      "id": "government-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/government-rebuild.cjs"
+      ],
+      "framework": "existing-level-progression-and-render",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/chinatown-rebuild.cjs"
+      ],
+      "framework": "existing-level-progression-and-render",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "casino-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/casino-rebuild.cjs"
+      ],
+      "framework": "existing-level-progression-and-render",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "district443-render-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/district443.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports443/render-native.json"
+      ]
+    },
+    {
+      "id": "district443-package-dependencies",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/package443.cjs"
+      ],
+      "framework": "decoded-runtime-asset-dependencies",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports443/package-dependencies.json"
+      ]
+    },
+    {
+      "id": "government182-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/government182.cjs"
+      ],
+      "framework": "existing-government",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "government190-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/government190.cjs"
+      ],
+      "framework": "existing-government",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown235-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/chinatown235.cjs"
+      ],
+      "framework": "existing-chinatown",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown235-view-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/chinatown235-view.cjs"
+      ],
+      "framework": "existing-chinatown",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "chinatown235-campaign-legacy",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/contract-run.cjs",
+        "tests/chinatown235-campaign.cjs"
+      ],
+      "framework": "existing-chinatown",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "district443-package-verify",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "framework": "current-deployment-package",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "route74-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "route"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "slums-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/slums-rebuild.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "prison-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/prison-rebuild.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "routes444-render-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/routes-current.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports444/render-state.json"
+      ]
+    },
+    {
+      "id": "routes444-package-verify",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "subway247-current-view",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes444/subway247-view.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "subway238-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes444/subway238.cjs"
+      ],
+      "framework": "source-bound-level-progression",
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "cache444-world-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/cache444.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports444/cache-world.json"
+      ]
+    },
+    {
+      "id": "caches336-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/caches336.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "slums337-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/slums-current.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "messages335-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/messages335.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "cache444-view",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/cache444-view.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000,
+      "generatedArtifacts": [
+        "reports444/cache-view.json",
+        "reports444/cache-room.jpg"
+      ]
+    },
+    {
+      "id": "environment444-equivalence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/environment444-equivalence.cjs"
+      ],
+      "framework": "source-bound-world-state",
+      "critical": true,
+      "timeoutMs": 300000
+    },
+    {
+      "id": "routes445-level-repairs",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/routes445.cjs"
+      ],
+      "framework": "source-bound-level-rendering",
+      "critical": true,
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports445/repair-tests.json",
+        "reports445/civilian-poses.jpg"
+      ]
+    },
+    {
+      "id": "routes445-package-verify",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "framework": "source-bound-package",
+      "critical": true,
+      "timeoutMs": 180000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "glass445-compositor-equivalence",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/glass445-equivalence.cjs"
+      ],
+      "critical": true,
+      "framework": "source-bound-pixel-equivalence",
+      "timeoutMs": 180000,
+      "generatedArtifacts": [
+        "reports445/glass-equivalence.json"
+      ]
+    },
+    {
+      "id": "route445-rebuild-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes445/route-rebuild.cjs"
+      ],
+      "critical": true,
+      "framework": "versioned-current-preservation",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "broxton445-current-view",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes445/broxton244-view.cjs"
+      ],
+      "critical": true,
+      "framework": "versioned-current-preservation",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "routes445-retained-levels",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/routes445/routes444.cjs"
+      ],
+      "critical": true,
+      "framework": "versioned-current-preservation",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports444/render-state.json"
+      ]
+    },
+    {
+      "id": "levels446-render-state",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/levels446.cjs"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "financial446-native",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/financial446.cjs"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "mall446-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tests/mall-rebuild.cjs"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "hospital446-current",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/levels446/hospital-rebuild.cjs"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "hospital421-frozen-render",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "hospital"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000
+    },
+    {
+      "id": "levels446-package",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "hospital447-glass",
+      "command": [
+        "node",
+        "tests/hospital447-glass.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "hospital447-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels448-render-state",
+      "command": [
+        "node",
+        "tests/levels448.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-render-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "feds448-current",
+      "command": [
+        "node",
+        "tests/feds-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "airport448-current",
+      "command": [
+        "node",
+        "tests/airport-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "highway448-current",
+      "command": [
+        "node",
+        "tests/highway-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels448-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-package",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels449-render-state",
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "levels"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 180000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels449-glass",
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "glass"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "yacht449-current",
+      "command": [
+        "node",
+        "tests/yacht-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "yacht449-native",
+      "command": [
+        "node",
+        "tests/yacht195.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "docks449-current",
+      "command": [
+        "node",
+        "tests/docks-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "industrial449-frozen",
+      "command": [
+        "node",
+        "tools/qa484/scene-adapter.cjs",
+        "industrial"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "industrial449-current",
+      "command": [
+        "node",
+        "tools/levels449/industrial-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "plants449-current",
+      "command": [
+        "node",
+        "tests/industrial-plants428.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels449-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-level-audit-repair",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels450-sky",
+      "command": [
+        "node",
+        "tests/levels450-sky.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-sky-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels450-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-sky-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "docks451-glass",
+      "command": [
+        "node",
+        "tests/docks451-glass.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "glass451-current",
+      "command": [
+        "node",
+        "tools/levels451/glass-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels451-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-live-glazing-correction",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels454-world",
+      "command": [
+        "node",
+        "tests/levels454.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels454-sky",
+      "command": [
+        "node",
+        "tests/levels454-sky.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "hydro454-native",
+      "command": [
+        "node",
+        "tests/hydro-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "stadium454-native",
+      "command": [
+        "node",
+        "tests/stadium-rebuild.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels454-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "hydro-stadium-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "levels454-glass",
+      "command": [
+        "node",
+        "tests/levels454-glass.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "actual-glass-registration",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-inventory",
+      "command": [
+        "node",
+        "tests/remaining455-inventory.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports455/inventory.json"
+      ]
+    },
+    {
+      "id": "remaining455-downtown",
+      "command": [
+        "node",
+        "tests/remaining455-downtown.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-uptown",
+      "command": [
+        "node",
+        "tools/repair456/uptown-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-caches",
+      "command": [
+        "node",
+        "tests/remaining455-caches.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-home",
+      "command": [
+        "node",
+        "tests/remaining455-home.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-glass",
+      "command": [
+        "node",
+        "tests/remaining455-glass.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "remaining455-rooms-current",
+      "command": [
+        "node",
+        "tools/remaining455/rooms-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-room-contract-adapter",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports345/rooms-runtime.json"
+      ]
+    },
+    {
+      "id": "uptown455-native",
+      "command": [
+        "node",
+        "tools/repair456/uptown-native.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "lab455-native",
+      "command": [
+        "node",
+        "tests/lab149.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "lab455-workers",
+      "command": [
+        "node",
+        "tools/repair456/worker-ground.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "river455-native",
+      "command": [
+        "node",
+        "tests/riverfront160.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "park455-frozen",
+      "command": [
+        "node",
+        "tools/repair456/park.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "home455-native",
+      "command": [
+        "node",
+        "tests/home434.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports434/navigation-checks.json"
+      ]
+    },
+    {
+      "id": "home455-ui",
+      "command": [
+        "node",
+        "tests/home434-ui.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "home455-balcony",
+      "command": [
+        "node",
+        "tests/home433.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports433/navigation-checks.json"
+      ]
+    },
+    {
+      "id": "home455-training",
+      "command": [
+        "node",
+        "tests/home-completion431.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "controller455-frozen",
+      "command": [
+        "node",
+        "tools/repair456/controller.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "current-contract460",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "home455-render",
+      "command": [
+        "node",
+        "tools/home434/render.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "native-remaining-area-regression",
+      "timeoutMs": 360000,
+      "generatedArtifacts": [
+        "reports434/render-checks.json",
+        "reports434/visual/balcony-day.png",
+        "reports434/visual/balcony-floor.png",
+        "reports434/visual/balcony-night.png",
+        "reports434/visual/balcony-rain.png",
+        "reports434/visual/balcony-snow.png",
+        "reports434/visual/bedroom-door.png",
+        "reports434/visual/chair-0.2.png",
+        "reports434/visual/chair-0.45.png",
+        "reports434/visual/chair-0.7.png",
+        "reports434/visual/chair-1.png",
+        "reports434/visual/contact.jpg",
+        "reports434/visual/gym-window-weights.png",
+        "reports434/visual/living.png",
+        "reports434/visual/sofa-seated.png",
+        "reports434/visual/stairs-0.18.png",
+        "reports434/visual/stairs-0.4.png",
+        "reports434/visual/stairs-0.55.png",
+        "reports434/visual/stairs-0.73.png",
+        "reports434/visual/stairs-0.94.png",
+        "reports434/visual/stairs-0.png",
+        "reports434/visual/stairs-1.png",
+        "reports434/visual/three-costume-seat-poses.png",
+        "reports434/visual/walk-run-frames.png",
+        "reports434/visual/weights-12.png",
+        "reports434/visual/weights-23.png"
+      ]
+    },
+    {
+      "id": "remaining455-sky",
+      "command": [
+        "node",
+        "tests/remaining455-sky.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "remaining-area-world-state",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-native",
+      "command": [
+        "node",
+        "tests/repair456.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-industrial",
+      "command": [
+        "node",
+        "tests/repair456-industrial.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-worker-ground",
+      "command": [
+        "node",
+        "tools/repair456/worker-ground.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-park",
+      "command": [
+        "node",
+        "tools/repair456/park.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-controller",
+      "command": [
+        "node",
+        "tools/repair456/controller.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-home-replay",
+      "command": [
+        "node",
+        "tools/repair456/home-replay.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-direct-admission",
+      "command": [
+        "node",
+        "tools/repair456/direct-start-director-admission.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-knockdown-admission",
+      "command": [
+        "node",
+        "tools/repair456/knockdown-admission.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-uptown",
+      "command": [
+        "node",
+        "tools/repair456/uptown-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-uptown-native",
+      "command": [
+        "node",
+        "tools/repair456/uptown-native.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-scientists",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa483/scientists.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-flint-preserved",
+      "command": [
+        "node",
+        "tests/flint-grip.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-fixtures",
+      "command": [
+        "node",
+        "tools/qa484/fixtures-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair456-jesse-preserved",
+      "command": [
+        "node",
+        "tests/jesse-firearm.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "repair456-current-contracts",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa242-filesystem-containment",
+      "command": [
+        "node",
+        "tools/qa460/filesystem-containment.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 120000,
+      "framework": "qa460-policy",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa460-contracts",
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 120000,
+      "framework": "qa460-policy",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa460-door",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "qa460-door"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa460-preservation",
+      "command": [
+        "node",
+        "tools/qa484/door-history.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "qa460-visual",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa460-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "framework": "qa460-package",
+      "timeoutMs": 360000,
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-gates",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair461-gates"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-preservation",
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "461"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-mt-valor",
+      "command": [
+        "node",
+        "--test",
+        "tests/mt-valor.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461-new-areas",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-private-airstrip",
+      "command": [
+        "node",
+        "--test",
+        "tests/private-airstrip.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461-new-areas",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-syndicate-base",
+      "command": [
+        "node",
+        "--test",
+        "tests/syndicate-base.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461-new-areas",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair461-wrestling-arena",
+      "command": [
+        "node",
+        "--test",
+        "tests/wrestling-arena.test.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair461-new-areas",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "audit472-world",
+      "command": [
+        "node",
+        "tests/audit472-world.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "audit472",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "audit472-visual",
+      "command": [
+        "node",
+        "tests/audit472-visual.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "audit472",
+      "generatedArtifacts": [
+        "reports472/visual/result.json",
+        "reports472/visual/mountain-foothills-day.png",
+        "reports472/visual/mountain-foothills-night.png",
+        "reports472/visual/mountain-overlook-day.png",
+        "reports472/visual/mountain-overlook-night.png",
+        "reports472/visual/mountain-upper-day.png",
+        "reports472/visual/mountain-upper-night.png",
+        "reports472/visual/mountain-summit-day.png",
+        "reports472/visual/mountain-summit-night.png",
+        "reports472/visual/mountain-creek-cave-day.png",
+        "reports472/visual/mountain-creek-cave-night.png",
+        "reports472/visual/mountain-crystal-cave-day.png",
+        "reports472/visual/mountain-crystal-cave-night.png",
+        "reports472/visual/mountain-laboratory-day.png",
+        "reports472/visual/mountain-laboratory-night.png",
+        "reports472/visual/airstrip-runway-day.png",
+        "reports472/visual/airstrip-runway-night.png",
+        "reports472/visual/airstrip-apron-day.png",
+        "reports472/visual/airstrip-apron-night.png",
+        "reports472/visual/airstrip-hangar-day.png",
+        "reports472/visual/airstrip-hangar-night.png",
+        "reports472/visual/airstrip-gate-day.png",
+        "reports472/visual/airstrip-gate-night.png",
+        "reports472/visual/base-checkpoint-day.png",
+        "reports472/visual/base-checkpoint-night.png",
+        "reports472/visual/base-yard-day.png",
+        "reports472/visual/base-yard-night.png",
+        "reports472/visual/base-motor-day.png",
+        "reports472/visual/base-motor-night.png",
+        "reports472/visual/base-helipad-day.png",
+        "reports472/visual/base-helipad-night.png",
+        "reports472/visual/base-warehouse-day.png",
+        "reports472/visual/base-warehouse-night.png",
+        "reports472/visual/base-mezzanine-day.png",
+        "reports472/visual/base-mezzanine-night.png",
+        "reports472/visual/base-barracks-day.png",
+        "reports472/visual/base-barracks-night.png",
+        "reports472/visual/base-mess-day.png",
+        "reports472/visual/base-mess-night.png",
+        "reports472/visual/base-infirmary-day.png",
+        "reports472/visual/base-infirmary-night.png",
+        "reports472/visual/base-gym-day.png",
+        "reports472/visual/base-gym-night.png",
+        "reports472/visual/base-armory-day.png",
+        "reports472/visual/base-armory-night.png",
+        "reports472/visual/base-comms-day.png",
+        "reports472/visual/base-comms-night.png",
+        "reports472/visual/base-bunker-day.png",
+        "reports472/visual/base-bunker-night.png",
+        "reports472/visual/base-brig-day.png",
+        "reports472/visual/base-brig-night.png",
+        "reports472/visual/base-power-day.png",
+        "reports472/visual/base-power-night.png",
+        "reports472/visual/base-depot-day.png",
+        "reports472/visual/base-depot-night.png",
+        "reports472/visual/base-lab-day.png",
+        "reports472/visual/base-lab-night.png",
+        "reports472/visual/base-tunnels-day.png",
+        "reports472/visual/base-tunnels-night.png",
+        "reports472/visual/arena-street-day.png",
+        "reports472/visual/arena-street-night.png",
+        "reports472/visual/arena-lobby-day.png",
+        "reports472/visual/arena-lobby-night.png",
+        "reports472/visual/arena-locker-day.png",
+        "reports472/visual/arena-locker-night.png",
+        "reports472/visual/arena-concourse-day.png",
+        "reports472/visual/arena-concourse-night.png",
+        "reports472/visual/arena-ring-day.png",
+        "reports472/visual/arena-ring-night.png"
+      ]
+    },
+    {
+      "id": "audit472-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "audit472-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "audit472-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "audit472",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair476-sky",
+      "command": [
+        "node",
+        "tests/repair476-sky.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair476",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair476-portals",
+      "command": [
+        "node",
+        "tests/repair476-portals.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair476",
+      "generatedArtifacts": [
+        "reports476/visual/result.json",
+        "reports476/visual/assembly-main-1-stairs.png",
+        "reports476/visual/assembly-main-2-lift.png",
+        "reports476/visual/assembly-catwalk-0-catwalk.png",
+        "reports476/visual/assembly-catwalk-1-catwalk.png",
+        "reports476/visual/assembly-lower-0-lift.png",
+        "reports476/visual/assembly-lower-1-lift.png",
+        "reports476/visual/assembly-far-1-stairs.png",
+        "reports476/visual/assembly-far-2-lift.png",
+        "reports476/visual/chemical-main-1-stairs.png",
+        "reports476/visual/chemical-main-2-lift.png",
+        "reports476/visual/chemical-catwalk-0-catwalk.png",
+        "reports476/visual/chemical-catwalk-1-catwalk.png",
+        "reports476/visual/chemical-lower-0-lift.png",
+        "reports476/visual/chemical-lower-1-lift.png",
+        "reports476/visual/chemical-far-1-stairs.png",
+        "reports476/visual/chemical-far-2-lift.png",
+        "reports476/visual/smelter-main-1-stairs.png",
+        "reports476/visual/smelter-main-2-lift.png",
+        "reports476/visual/smelter-catwalk-0-catwalk.png",
+        "reports476/visual/smelter-catwalk-1-catwalk.png",
+        "reports476/visual/smelter-lower-0-lift.png",
+        "reports476/visual/smelter-lower-1-lift.png",
+        "reports476/visual/smelter-far-1-stairs.png",
+        "reports476/visual/smelter-far-2-lift.png"
+      ]
+    },
+    {
+      "id": "repair476-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair476-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair476-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000,
+      "framework": "repair476",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair476-performance",
+      "command": [
+        "node",
+        "tools/repair476/benchmark.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": false,
+      "timeoutMs": 360000,
+      "framework": "repair476",
+      "generatedArtifacts": [
+        "reports476/performance.json"
+      ]
+    },
+    {
+      "id": "repair477-layers",
+      "command": [
+        "node",
+        "tests/repair477-layers.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair477",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair477-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair477-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair477-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair477",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair477-sprites",
+      "command": [
+        "node",
+        "tools/qa484/scene-regressions.cjs",
+        "sprites"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "repair477",
+      "generatedArtifacts": [
+        "reports484/repair477-visual/press-0.png",
+        "reports484/repair477-visual/press-0.94.png",
+        "reports484/repair477-visual/press-1.03.png",
+        "reports484/repair477-visual/press-1.12.png",
+        "reports484/repair477-visual/press-1.3.png",
+        "reports484/repair477-visual/press-1.6.png",
+        "reports484/repair477-visual/press-2.1.png"
+      ]
+    },
+    {
+      "id": "repair478-floor",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair478-floor"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "current-contract481",
+      "generatedArtifacts": [
+        "reports479/visual/open-press.png"
+      ]
+    },
+    {
+      "id": "repair478-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair478-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair478-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair478",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair479-grips",
+      "command": [
+        "node",
+        "tests/repair479-grips.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair479",
+      "generatedArtifacts": [
+        "reports479/visual/regular-grips.png",
+        "reports479/visual/heavy-grips.png"
+      ]
+    },
+    {
+      "id": "repair479-press",
+      "command": [
+        "node",
+        "tests/repair479-press.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair479",
+      "generatedArtifacts": [
+        "reports479/visual/open-press.png"
+      ]
+    },
+    {
+      "id": "repair479-preservation",
+      "command": [
+        "node",
+        "tools/qa484/current.cjs",
+        "tools/qa481/bridge.cjs",
+        "repair479-preservation"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "current-contract481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair479-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair479",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair480-grip",
+      "command": [
+        "node",
+        "tests/repair480-grip.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair480",
+      "generatedArtifacts": [
+        "reports480/visual/flint-pipe-grip.png"
+      ]
+    },
+    {
+      "id": "repair480-preservation",
+      "command": [
+        "node",
+        "tools/qa484/preservation-current.cjs",
+        "480"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair480",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair480-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair480",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa481-production",
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "qa481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa481-contracts",
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "qa481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa481-portals",
+      "command": [
+        "node",
+        "tools/qa481/portals.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "qa481",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair482-grips",
+      "command": [
+        "node",
+        "tests/repair482-grips.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair482",
+      "generatedArtifacts": [
+        "reports482/grips.png",
+        "reports482/results.json"
+      ]
+    },
+    {
+      "id": "repair482-preservation",
+      "command": [
+        "node",
+        "tools/qa484/repair482-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair482",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair482-package",
+      "command": [
+        "python",
+        "tools/qa484/package-verify.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "repair482",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa483-guards",
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa483",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-contracts",
+      "command": [
+        "node",
+        "tests/qa484-contracts.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-contracts-history",
+      "command": [
+        "node",
+        "tests/qa484-contracts-history.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-history-current",
+      "command": [
+        "node",
+        "tests/qa484-history-current.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-guards",
+      "command": [
+        "node",
+        "tests/qa484-guards.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-scenes",
+      "command": [
+        "node",
+        "tests/qa484-scenes.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 300000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-preserved-consumers",
+      "command": [
+        "node",
+        "tests/qa484-preserved-consumers.cjs"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "qa484-package",
+      "command": [
+        "python",
+        "tests/qa484-package.py"
+      ],
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000,
+      "framework": "qa484",
+      "generatedArtifacts": []
+    },
+    {
+      "id": "repair493-combat",
+      "command": [
+        "node",
+        "--test",
+        "tests/nightshade-video493-combat.test.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair493-effects",
+      "command": [
+        "node",
+        "tests/nightshade493-burn.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair493-scenes",
+      "command": [
+        "node",
+        "tests/scenes493.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "repair493-flint",
+      "command": [
+        "node",
+        "tests/flint493-render.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair493-visual",
+      "command": [
+        "node",
+        "tests/nightshade493-visual.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "repair493-knife",
+      "command": [
+        "node",
+        "tests/knife493-render.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "repair493-preservation",
+      "command": [
+        "node",
+        "tools/repair493/verify-preservation.cjs"
+      ],
+      "framework": "versioned-repair493-provenance",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair493-package",
+      "command": [
+        "python",
+        "tools/repair493/package-verify.py"
+      ],
+      "framework": "versioned-repair493-provenance",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "repair493-grips",
+      "command": [
+        "node",
+        "tests/flint493-grips.cjs"
+      ],
+      "framework": "native-runtime-and-real-canvas",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true
+    },
+    {
+      "id": "defense496-native",
+      "command": [
+        "node",
+        "--test",
+        "tests/defense496.test.cjs",
+        "tests/nightshade-counters496.test.cjs"
+      ],
+      "framework": "current-defense496",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "defense496-visual",
+      "command": [
+        "node",
+        "tests/nightshade-counter-view496.cjs"
+      ],
+      "framework": "current-defense496",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 360000
+    },
+    {
+      "id": "defense496-preservation",
+      "command": [
+        "node",
+        "tools/defense496/verify-preservation.cjs"
+      ],
+      "framework": "current-defense496",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "defense496-package",
+      "command": [
+        "python",
+        "tools/defense496/package-verify.py"
+      ],
+      "framework": "current-defense496",
+      "profiles": [
+        "initial",
+        "release"
+      ],
+      "critical": true,
+      "timeoutMs": 180000
+    }
+  ],
+  "manualGates": [
+    "approved-screenshots",
+    "art-style-review",
+    "all-moves-coverage",
+    "physical-dualsense",
+    "human-balance"
+  ],
+  "policy": "No failed test is waived by a known-issue entry. Release remains blocked until critical failures are resolved."
+}

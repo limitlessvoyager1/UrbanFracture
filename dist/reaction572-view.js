@@ -1,0 +1,16 @@
+(function(r){'use strict';
+const V=r.Reaction571View,D=r.Reaction572Data,N=r.NeonCombat,im=new Image(),ready=new Promise((ok,fail)=>{im.onload=ok;im.onerror=()=>fail(Error('Missing Hitch gait572'));});im.src=D.hitchGait.path;V.images.set(D.hitchGait.path,im);V.ready=Promise.all([V.ready,ready]);r.PolishedSprites.ready=Promise.all([r.PolishedSprites.ready,ready]);
+for(const name of['ethan','nora'])V.data.workers[name].main.frames[10]=D.workerRecoveryCells[name];
+const before={workers:V.workers,hitch:V.hitch,reinaVictim:V.reinaVictim};
+function waist(e){const v=e.pairVisual;if(v?.owner?.type!=='reina'||!(v.contact118||v.contact123))return null;const source=D.waists[e.type]||(r.LegThrowView286?.marcusEligible543(e)?D.waists.marcus:null),native=v.waist118||v.waist123,base=v.action?.pair?.waist||native;if(!source||!native||!base)return null;return{source,native,base,delta:[native[0]-base[0],native[1]-base[1]],offset:[base[0]-source[0],base[1]-source[1]]};}
+function calibrated(c,e,draw){const q=waist(e);if(!q)return draw();c.save();c.translate(...q.offset);try{return draw();}finally{c.restore();}}
+V.workers=function(c,e){const joint=waist(e),family=V.data.workers[e.type];if(joint&&e.labWorker166&&family){const b=V.cell(family.main,9);if(!b)return false;const k=b.scale;c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.translate(-joint.source[0]-joint.delta[0],-joint.source[1]-joint.delta[1]);c.drawImage(b.canvas,-b.f.anchor[0]*k,-b.f.anchor[1]*k,b.canvas.width*k,b.canvas.height*k);c.restore();return true;}return before.workers(c,e);};
+V.reinaVictim=function(c,e){return calibrated(c,e,()=>before.reinaVictim(c,e));};
+function gaitIndex(e){return(e.running?8:0)+Math.floor((((e.walkPhase||0)%1)+1)%1*8);}
+V.hitch=function(c,e){if(e.hitch&&e.walk&&!e.act&&!e.down&&!e.flight&&!e.stun&&!e.shock&&!e.hitFlash&&!e.heldBy&&!e.pairVisual&&e.hp>0){const b=V.cell(D.hitchGait,gaitIndex(e));if(!b)return false;const k=b.scale;c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.drawImage(b.canvas,-b.f.anchor[0]*k,-b.f.anchor[1]*k,b.canvas.width*k,b.canvas.height*k);c.restore();return true;}return calibrated(c,e,()=>before.hitch(c,e));};
+const launches=new WeakMap();
+function releaseSocket(g,e,dir=e.dir){const q=V.data.workers[e.type]?.main,f=q?.frames[4];if(!f?.hand)return null;const ring=r.WrestlingArena?.ringScale(g,e.y)??1,k=(r.NightshadeWorld348?.visualFighterScale(e,g)??1)*ring;return{x:e.x+dir*(f.hand[0]-f.anchor[0])*q.scale*k,y:e.y+(f.hand[1]-f.anchor[1])*q.scale*k};}
+function flaskPoint(g,f){const e=f.owner;if(!e?.labWorker166||!V.data.workers[e.type])return null;let origin=launches.get(f);if(!origin){const dir=e.dir||1,at={...e,x:f.fromX-dir*25,y:f.fromY},socket=releaseSocket(g,at,dir);if(!socket)return null;origin={dx:socket.x-f.fromX,dy:socket.y-(f.fromY-105)};launches.set(f,origin);}const u=N.clamp(f.t/f.total,0,1),fade=(1-u)*(1-u);return{x:(f.x??f.fromX)+origin.dx*fade,y:(f.y??f.fromY)-(f.z??105)+origin.dy*fade,u};}
+function flask(c,g,f,paint,color){const q=flaskPoint(g,f);if(!q)return false;paint(c,q.x-g.camera,q.y,color,q.u*4);return true;}
+r.Reaction572View={ready,waist,calibrated,gaitIndex,releaseSocket,flaskPoint,flask,before,data:D};
+})(globalThis);

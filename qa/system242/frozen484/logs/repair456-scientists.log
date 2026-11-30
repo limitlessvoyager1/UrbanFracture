@@ -1,0 +1,21 @@
+PASS166:16 hero/room/variant throws, telegraph/tracked release/fixed arc, shared2-slot reservations, full-pool melee/evasion, acid friendly fire/5s/60vs120Hz, sticky controls/grace, quick wake/retreat/interruption, one-worker rooms/nonblocking waves/reset
+PASS166 coordinated rear flask/front melee respects pressure cap; sticky aggression and exported diagnostics
+PASS166 88 synchronized worker-victim grapples across11 moves/both variants/facings/lanes; no premature wake or lane drift
+PASS166 moving attacks cancel immediately on sticky contact before strike, including attack immunity; all4 heroes
+evalmachine.<anonymous>:5
+function body482(image,frame,row,index,walking){const key=[walking,row,index].join('|');if(bodyCache482.has(key))return bodyCache482.get(key);const [x,y,w,h]=frame.rect,cv=document.createElement('canvas');cv.width=w;cv.height=h;const q=cv.getContext('2d',{willReadFrequently:true});q.drawImage(image,x,y,w,h,0,0,w,h);const pix=q.getImageData(0,0,w,h),a=pix.data,seen=new Uint8Array(w*h);let largest=[];for(let j=0;j<w*h;j++){if(seen[j]||a[j*4+3]<16)continue;const todo=[j];seen[j]=1;for(let n=0;n<todo.length;n++){const u=todo[n],ux=u%w,uy=Math.floor(u/w);for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const xx=ux+dx,yy=uy+dy,v=yy*w+xx;if(xx<0||xx>=w||yy<0||yy>=h||seen[v]||a[v*4+3]<16)continue;seen[v]=1;todo.push(v);}}if(todo.length>largest.length)largest=todo;}const keep=new Uint8Array(w*h);for(const j of largest)keep[j]=1;for(let j=0;j<w*h;j++)if(!keep[j])a[j*4+3]=0;q.putImageData(pix,0,0);
+                                                                                                                                                                            ^
+
+ReferenceError: document is not defined
+    at body482 (evalmachine.<anonymous>:5:173)
+    at S.draw (evalmachine.<anonymous>:16:748)
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\repair456\scientists.cjs:30:233)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+
+Node.js v22.21.0

@@ -1,0 +1,1787 @@
+{
+  "schema": 1,
+  "status": "working-tree-pending-final-commit",
+  "certified": false,
+  "sourceCommit": null,
+  "baseCommit": "8dbe598fc9b639c840d8df3f4ab1f501b65c15fc",
+  "domains": [
+    {
+      "feature": "campaign-world",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/financial.js",
+          "sha": "cd68628456c5e9f65961cd5b7791b481567e34c1",
+          "sha256": "156a633823241e26669e0373128ea26b259c263b22b11d267d09465f1e4f1adb"
+        },
+        {
+          "path": "dist/weather67.js",
+          "sha": "bdf999f275a1ef5a5fdb78b5ce2da40c7526b916",
+          "sha256": "b2ac1d8dadf10fe40a9bafe958a2c5ec99a49905eced088b82812639925c5418"
+        },
+        {
+          "path": "dist/scenes71.js",
+          "sha": "1520f79d7e9e4a4c4524e3e4048494a882c98777",
+          "sha256": "25f81a5bf311d90c74b3b0d80cb7008b6cdc9660aefdf86bf624b0baa2cccacd"
+        },
+        {
+          "path": "dist/club76.js",
+          "sha": "e181a2c350d6ecdde4e87685bcec0ba6a20e5ee4",
+          "sha256": "322de809b678c54d9d81f234aa867a27ebec8a0f299424774415986ab13d8c93"
+        },
+        {
+          "path": "dist/uptown113.js",
+          "sha": "3cef4ba8c7bcaf5365926342d480b482053e4d8d",
+          "sha256": "59c793a621a63811b8047dd0286384e4975cb0b6ca35766b45ae580f03e45c62"
+        },
+        {
+          "path": "dist/traffic333-data.js",
+          "sha": "dce294825810e191ea72d73ddc659ed431ca2016",
+          "sha256": "ed4c749b201950d70c11138b855061c6b817beb2e56bcf7cc025c873aff6ee01"
+        },
+        {
+          "path": "dist/uptown-view113.js",
+          "sha": "240ba438eb2fdb7e2d4447e6b03e6f71c74c4116",
+          "sha256": "22ce60766fd585af0270b8a5c378e707bba7e672bcde5d82e828e9885cd33157"
+        },
+        {
+          "path": "dist/lab149.js",
+          "sha": "b902ace94e9a9a96b938a3c141f25f22ed8676d8",
+          "sha256": "1fe5bf74154b0ea11b8555f483af86393710f99c6f170a6dd4f4df7dac40fd41"
+        },
+        {
+          "path": "dist/riverfront151.js",
+          "sha": "1904a9569979f8ea077e9c27e38e7c358a8e36df",
+          "sha256": "10780ae02cc0613b719f94c3c807751f73eee0e081072f071162db6b3ac364ee"
+        },
+        {
+          "path": "dist/sterling152.js",
+          "sha": "aef55c0bc0e5f30dd9be69bf942739d52bd93acc",
+          "sha256": "158de6691151805c23176afe1f13e964e1e937f1d8e404f463754088ef9f8290"
+        },
+        {
+          "path": "dist/lab-workers166.js",
+          "sha": "607416e023774c72a1c5f738949fc74388ff922a",
+          "sha256": "9beee2fc045328685d3d692d22fb6cca9a55b83b604a4c0f76f46aaa07e6f10c"
+        },
+        {
+          "path": "dist/street155.js",
+          "sha": "ee1fab475a3617b61319182b1396929f26ec5ee5",
+          "sha256": "aa9018308230966c0fc750eee00bb88f0fad52a4b248264a0ac3ad94d1f8749d"
+        },
+        {
+          "path": "dist/environment156.js",
+          "sha": "51707dbb684e02abe973d0c23f530e3e9ad76f04",
+          "sha256": "109cf9d37909729e315c96ec1b8e4fbaf430d981874a54b0444c5b3c60931ca6"
+        },
+        {
+          "path": "dist/environment-game156.js",
+          "sha": "4cf4119c4406312641f7bcef2754e4b7ea68d706",
+          "sha256": "48d6e0b99919dcc41b3001f9ec6511b8594d2c97df94d63302909f78f3da8713"
+        },
+        {
+          "path": "dist/environment-controller162.js",
+          "sha": "6411a2d96dc55c173f470a73b614c40ad2b3fd19",
+          "sha256": "82a955dc9b65afbb7de40450d1901074f1ec2e52f304b5b0e978c9e5145a8900"
+        },
+        {
+          "path": "dist/government182.js",
+          "sha": "3366bb18914d191ad02352a72b050d904df5eb88",
+          "sha256": "d6f784a4257f5033b2f05d3f852993c2af7c0031b5dc68526fa8e1ddea1cecfd"
+        },
+        {
+          "path": "dist/destination183.js",
+          "sha": "2665bfbe6796f186648c17635d75ff68992815e6",
+          "sha256": "5574b41a843ee4b9355ca7066b8a7ad4068bea2ed7d7ee044169c6eb1b29819e"
+        },
+        {
+          "path": "dist/government-polish190.js",
+          "sha": "0ec0804d66427f60e905ba78b76a3987de13fcb3",
+          "sha256": "4651ab2cd69b0ab8317a3704b0afa754a68745b4b49dbb272c6af8f9aac63f4b"
+        },
+        {
+          "path": "dist/casino192.js",
+          "sha": "57ce752fd365a47e9a3066c306d884b5acf6aa78",
+          "sha256": "3a5f14a4d7625e9df073c0df2bb9951917554c2eac3b036b0742c86f06863aff"
+        },
+        {
+          "path": "dist/yacht195.js",
+          "sha": "0e32e42bf34d44d62a251e11ae16372d56d8a67d",
+          "sha256": "d8330cf8c9bea2e4bff8eaf9f8cab52f8a044e69edc62485d097b326c206da93"
+        },
+        {
+          "path": "dist/estates196.js",
+          "sha": "0b3a733d48fa12c88b89ec411fb3949cd7ca8e74",
+          "sha256": "5f8c104dd42dd6aeb3a79e57a267e0deb7e0073a0c7792e3ee8a5620e85d39bb"
+        },
+        {
+          "path": "dist/route74197.js",
+          "sha": "e4ddd65077aaeeea2037e01395aed94b852deca8",
+          "sha256": "dbb98261210793f51ea0ef59d15d818fa3d3a03e1428272d309d03defe0b2acd"
+        },
+        {
+          "path": "dist/rooftop201.js",
+          "sha": "275b7d521852073217e1a1908129950564786c8c",
+          "sha256": "f9a94678acf18f8875e1688b3704358785a12a43b9b5ec06fcb4811b738051c4"
+        },
+        {
+          "path": "dist/slums202.js",
+          "sha": "1cef60700194d5f2c55a38a1a86baeda1ee7c7bd",
+          "sha256": "fb02bc04421d4802c7f5748727e37c515663f4acd0bd820d0faba57550a6a582"
+        },
+        {
+          "path": "dist/slums203.js",
+          "sha": "c425c2c67944b0f0746b369b8cff85a5d4bd8112",
+          "sha256": "47170ae2a85ca88351a1895b8ee82fa543bdd2181b80c30b9156eab546b1b6f7"
+        },
+        {
+          "path": "dist/slums204.js",
+          "sha": "7d1fd1b69491018f076a8c662a53b8150ec8a479",
+          "sha256": "ddd205143d7aa640b12bd1310d33577e9f4296ed2d38f842ffaafb94029bb849"
+        },
+        {
+          "path": "dist/street209.js",
+          "sha": "01558fe40555c96decb5f37b19686dd929d657cc",
+          "sha256": "eeb39ab833496ec7040fc047332a0ddb346d7b2c7ec9837faba62dce65887e05"
+        },
+        {
+          "path": "dist/prison224.js",
+          "sha": "d0181bf6ae59659e19c67cd3dd90f00093900e04",
+          "sha256": "e718b665e1d6be7c56baa8c82340db68149c433212806c2340883f9c35ece031"
+        },
+        {
+          "path": "dist/docks231.js",
+          "sha": "c5adfac0c2dd6059c4560f59c54d84edf78fbd6c",
+          "sha256": "7b418b7c1cc1f22b4dde6fd35ae49a34b2c946f2636acd8ab4c0763122030076"
+        },
+        {
+          "path": "dist/highway234.js",
+          "sha": "ae3abd8e9e41d1a8cb984506b596edd1b9f93b6c",
+          "sha256": "e7d4d2ad814185b415a9a5d6c51fb2d70225257ae43fed1de1caf089d0bc8151"
+        },
+        {
+          "path": "dist/chinatown235.js",
+          "sha": "242b1f45e4a366b19bd90a632be3a572b201de73",
+          "sha256": "3f31f2ce69edc2ee1f629e791638c8d9076391ad716ef04e67b59a0e1e8f45df"
+        },
+        {
+          "path": "dist/mall236.js",
+          "sha": "c2ceae0e70c2c4a81f9922778793743497867806",
+          "sha256": "b4b5328c96a7b1cce26945aef342e5e4dcce7ae8720a9fc22d4e3cc7854078fb"
+        },
+        {
+          "path": "dist/stadium237.js",
+          "sha": "f1616d1b63fe8a5806423b5778df36b9afbcd735",
+          "sha256": "d554c6dca0eddddb93a6c6e644dbc641330ae10806a5a84841285c39f09a7888"
+        },
+        {
+          "path": "dist/subway238.js",
+          "sha": "3cc7d1e5d90efd5f382fee2f04afca3078bdcc86",
+          "sha256": "6dd46af93e1827d7f8add96fef4a60bae493e0910d3262837c4f9e31a000e073"
+        },
+        {
+          "path": "dist/hydro243.js",
+          "sha": "3a77f4a39522bc1efe3bb0de7f5280629a1f6d0d",
+          "sha256": "26f12d087018da2b667679f3d8cabdc2e45b1163850238f803425170e6a837a4"
+        },
+        {
+          "path": "dist/civilians305.js",
+          "sha": "9ea371abc74a4cfba4ea510a726ecf069e4b600a",
+          "sha256": "3d1eac0fc0cf817f5f113e8a18ddba24aad527bdc4c0fa0a4b52bec0532892d9"
+        },
+        {
+          "path": "dist/airport309.js",
+          "sha": "0cbc87a46147b094e154db4cb0ac59475cb0789b",
+          "sha256": "ccce52b98ced43c2004b82011489037c3755b536553f617e18048af3d9a1682d"
+        },
+        {
+          "path": "dist/stadium313.js",
+          "sha": "683dec63768bddb9635e4f6793ca80f88220172f",
+          "sha256": "b953b0e5706f32ce662bbe540988d6fc1938341280cc5fc74c54deef1ce96a1b"
+        },
+        {
+          "path": "dist/hospital314.js",
+          "sha": "6a6b4c100feda623fee87a9ed538387c384d672d",
+          "sha256": "335b947295e4edfb26e938f6ba046a7a21c3fe34c4d6f1ea63dce03d204ff584"
+        },
+        {
+          "path": "dist/hospital-mission315.js",
+          "sha": "69c4e5d4552d1dfc5391b418cccba389da461fc1",
+          "sha256": "a359893529f1a7bb816ffd68959eb041771ba07c87dca17e275c737bdd0de953"
+        },
+        {
+          "path": "dist/feds316.js",
+          "sha": "05fe8608defa3bdf91207aaf8a06afb5ff58bec7",
+          "sha256": "f82e2f75d43988ac471fe0772eebee464d9d1211bad0ca2aad20331cfe1f9e1e"
+        },
+        {
+          "path": "dist/industrial-plants428-data.js",
+          "sha": "da3c31aeba392c8a9a6f1e1179ad38714fcc0af3",
+          "sha256": "320bac552912a259dbf552e245dd541859b5dc396b42bbf82fa2f65d1d140d0d"
+        },
+        {
+          "path": "dist/industrial317.js",
+          "sha": "a6e6e5c013a8666cefc7a73b473bc36bb6f68b09",
+          "sha256": "87059a2607a67aac3b45507753682ea9a1c154a1cab9e7bb673fd9fc00050bf2"
+        },
+        {
+          "path": "dist/industrial-plants428.js",
+          "sha": "0a0097823c0c274d248c5630acfb0b64c066aa91",
+          "sha256": "d81d60a3e14e2049de638592352cfa9dd5f1acee59aa453d8fb16d59af14887b"
+        },
+        {
+          "path": "dist/home327.js",
+          "sha": "85bc6499747b6fb3ae937c2c6902e7cc4fe0b973",
+          "sha256": "c1993bc326add6a5625b19f1d8dc09eab4db6c0555f5dbbf6c75dcf79cd4985c"
+        },
+        {
+          "path": "dist/city334.js",
+          "sha": "0c0f8bb84baf2fcc997096553467b9d3908f411d",
+          "sha256": "544b52f09ed4ab8690e541d8f1234dcad0e388e688d31fca909438ba0dea2b1a"
+        },
+        {
+          "path": "dist/cache-rooms336.js",
+          "sha": "94a6493141296802fec2d191e0b7fc4b5f691700",
+          "sha256": "bdd71b6653e05802fc31494d83edab0dd67c81e09cfd62ed1bc2a61eb6fade6d"
+        },
+        {
+          "path": "dist/messages335.js",
+          "sha": "8c9c2bf017062644171c284ed99fbdb7bb0b39dc",
+          "sha256": "7f27bf79b77f581d8e45b3ea4b54c3be172d9f46b929e9ea48f11d5705d337c0"
+        },
+        {
+          "path": "dist/notifications336.js",
+          "sha": "67361d8ae744a685c494633e1285f3f4c4522f31",
+          "sha256": "180339f4393ee591605b80cf71bed3fa7923e5f73595adaa560d8cb8c9f84173"
+        },
+        {
+          "path": "dist/home338.js",
+          "sha": "3d569a9b93dc8f6b641da591aca1360886554294",
+          "sha256": "10dbe1d73b55553c80cad8548cc4e47eef34b7b01aa1570b48457b9b03a92a44"
+        },
+        {
+          "path": "dist/home-interactions339.js",
+          "sha": "f8ea6bb7c9ccac93b80ca47a1aae9accd076d7ea",
+          "sha256": "52a3467cebee75868c25a24f5265e5499321038626f8c45b64bd9759fdf84772"
+        },
+        {
+          "path": "dist/home-completion431.js",
+          "sha": "b2d4645e2f543c91e33c5170366413f5f1162e41",
+          "sha256": "b6723107d5f7c245f312f15ee59cf18258579c2d502f2b47dbaff48ddf488619"
+        },
+        {
+          "path": "dist/home433.js",
+          "sha": "9e69c9a2f74b1826b87e2a39c03e3f0ddf6598cc",
+          "sha256": "35c4da8a6b3ad8d57c4e1d8028ce1b95bd8bab39a24f92a7c209124e5fedab20"
+        },
+        {
+          "path": "dist/home434.js",
+          "sha": "8e82a5ae5673a548b8028cb480c51993b5300992",
+          "sha256": "230faaba806bcf8cacb16245df78277335e9b6cf13136d01c5b924f46d3a6699"
+        },
+        {
+          "path": "dist/park-visitors-view161.js",
+          "sha": "45d7346ce8e8224fa7886ac00f07695edd3c7509",
+          "sha256": "db1a89ff95430c1ba39a7d1720a707af3e91ffd7b62ba2f4ebdcf7f388993a9d"
+        },
+        {
+          "path": "dist/lab-view149.js",
+          "sha": "12ec4f59dd212172fb253b38a76a81ec0bae7b7b",
+          "sha256": "4f5b293c6386d4a7dd2c6dd42a39b120c64941377d9c8bf919a04a98f99c466d"
+        },
+        {
+          "path": "dist/riverfront-view151.js",
+          "sha": "36ece746d47034494ca126f65c408af8c387c973",
+          "sha256": "e65a7d07e06d4751939496f7fbc1fe1ea366e33a383e67d80378fca1a8507a26"
+        },
+        {
+          "path": "dist/sterling-view152.js",
+          "sha": "520459410277e13f1c96d693f2b043dcd96d9469",
+          "sha256": "a734107207bce9b2a5f4ea0ab02afada5f6561ce35881e13a2634a680d969e6b"
+        },
+        {
+          "path": "dist/route-view167.js",
+          "sha": "a926c9b1e2ea7e5ab6988e6dbcb099ef6d8aa7de",
+          "sha256": "277269b4aebc8e7a0bfc2b41e13c26e2385005e43f0400c86c53b5be2543bd0a"
+        },
+        {
+          "path": "dist/scenery230.js",
+          "sha": "1b0185f5b4928097e0ce16576b811a947dcee7e3",
+          "sha256": "ef59f923331c039731d458470895d91fc99af15d54fcfdcbdf16a67ba04f9f5a"
+        },
+        {
+          "path": "dist/environment-view156.js",
+          "sha": "7f220cac58306a612bd279060520b86bee8375dc",
+          "sha256": "940175787fa9c539ede26c8d9c953b25cfa95eee1e1bda8edd9935a1639b0fae"
+        },
+        {
+          "path": "dist/outdoor-template-view162.js",
+          "sha": "e6c55a607f6c3229cd1ba2b907313ddc7ae9edb3",
+          "sha256": "3e3009e2a1f4708650e12a1021141fc69d84d961aa30e815a867aa4262c458eb"
+        },
+        {
+          "path": "dist/environment-ui156.js",
+          "sha": "9ddc89b400915b96a0388f17af5a6b231d17b374",
+          "sha256": "57b5d05c9ba5b928f890c9b7b168caa673c6ae60857b4b4b7652d267e724b6b6"
+        },
+        {
+          "path": "dist/destination-ui183.js",
+          "sha": "21328953846bc1739c9769726f01d449c82a21d6",
+          "sha256": "f886084457c4b99f28707f9198c28b14b48ae3173fc97d748455d73e4444a602"
+        },
+        {
+          "path": "dist/estates-view196.js",
+          "sha": "9afe2e22c41715d10153a5368347c1891e6b9b57",
+          "sha256": "9cea353d7025bd93856917185fa6401d64e2cae7829336f13e6dcfdbe43fc7a0"
+        },
+        {
+          "path": "dist/rooftop-view201.js",
+          "sha": "501c95cfed124b7370ecaee4f8a7c5b45b8775c3",
+          "sha256": "9916cfd9317c887e2586c66e774a7594855156b0d62c116ef1c0d4383ad31d31"
+        },
+        {
+          "path": "dist/rooftop-ui201.js",
+          "sha": "0d749d12ad7346509e8ba9e65c22b641cf54a621",
+          "sha256": "a869e253c77b90cf32cccb02b972b2c95d11092c98b63993b23bc9f526a5c097"
+        },
+        {
+          "path": "dist/slums-view202.js",
+          "sha": "d241224f72611d912c7c92eefb7ef9313c87d5ed",
+          "sha256": "d11b1bf1ef0d29b85cf469511ddc4b15279b6f6a548638ea655f3a5e8de7a96d"
+        },
+        {
+          "path": "dist/slums-view203.js",
+          "sha": "5aeec6b3a1dbad918ce8ee9944e87336b7fe7d9c",
+          "sha256": "2a6e7276ec3d4721ae7e9fedcdad169a4c1171b152a65a9c3da45a6fd96af55f"
+        },
+        {
+          "path": "dist/highway-view234.js",
+          "sha": "4bf492c1a50ebffbaa70329bd22f85e90909ff64",
+          "sha256": "7f4c26a0987f92301580c919b59819530191707286eda1df6fea246ec1fb3833"
+        },
+        {
+          "path": "dist/chinatown-view235.js",
+          "sha": "5124e3ad9ef61317e857d3f0ebd9561751d6f602",
+          "sha256": "fdae35d614967e5157b81c5bdf53f24816f38d3abccb95b3df9cf23332a8250c"
+        },
+        {
+          "path": "dist/mall-view236.js",
+          "sha": "442261b1da2317fb7258638f0659b6c48b79c4c6",
+          "sha256": "64ef0bf3ba206e991bab091af99ec4a1c0e6107eb8c7805f2d012cbfe7db2589"
+        },
+        {
+          "path": "dist/stadium-view237.js",
+          "sha": "6c3cd155b629ae961f3314b6f2d4de338eb6591e",
+          "sha256": "4d4306097132011169788891b807335f6d89a33c78fffbd5bbf04b0c9484f092"
+        },
+        {
+          "path": "dist/subway-view238.js",
+          "sha": "f596e30f079a2463b8cbb5bb80e3b86bff72631a",
+          "sha256": "48d01c922cd6aa419ede87b22e195ae1f69fbc306e1dac98d2de5396fa24e231"
+        },
+        {
+          "path": "dist/subway-audio238.js",
+          "sha": "15b3dc55c2f86ca06594a4a0f3f6a21f88920d80",
+          "sha256": "653fa2e2d1bcc650c7610e55c062277ad20ca2c6c22ad41248eecf25a6ef82ef"
+        },
+        {
+          "path": "dist/hydro-view243.js",
+          "sha": "8064f8bff82f686045e49193ad176d6c12db2b57",
+          "sha256": "4b852bfe869f91ed32e24f5681da41ca0c14af46a8e7242d40b13375b665d6cd"
+        },
+        {
+          "path": "dist/environment217.js",
+          "sha": "db3a209949b9c75498c841869906c592f4cfdb81",
+          "sha256": "8302f0f2b7c1853a19319fa13546bc716c12530febc68f93cc130010c5dbf2e7"
+        },
+        {
+          "path": "dist/environment218.js",
+          "sha": "828cf835ce705e2d2d635d7cafb116198fc890aa",
+          "sha256": "ca0e942700bb03da8a1e5b15d74510aec8e78b2e28c65fa40af8f9ea0e344cec"
+        },
+        {
+          "path": "dist/airport-view309.js",
+          "sha": "5a7ff4f9015e94a6c27122babb1af8ce80488a1c",
+          "sha256": "4f225f8f6d871335f8dc55f0c1920c28aa6cbf6ba6aa1a01b793a8489779aa5a"
+        },
+        {
+          "path": "dist/airport-weather312.js",
+          "sha": "92db302d2501d2350d439ed3eee9f7b7fb2f3486",
+          "sha256": "33d9d16961bba41812987cba8abfb638851cf8d6690f6a4cb7971dd3db757e0f"
+        },
+        {
+          "path": "dist/airport-view312.js",
+          "sha": "c17018a4ad39b9303d3090cadfe83fc8649ef69b",
+          "sha256": "e2d54b4733586557662d29efc1ac0ff44048cc0b826e4f92699cbf5654d58935"
+        },
+        {
+          "path": "dist/hospital-mission-view315.js",
+          "sha": "9250485505da560d8735dfcc338cd14939610d80",
+          "sha256": "7f5b990dee9f26fca437f561c380127edc960bc5c3c6fd1ac7246c6ea2f97cf9"
+        },
+        {
+          "path": "dist/feds-view316.js",
+          "sha": "069cf4884c84cd5a951a349cc23b0b668e70c57f",
+          "sha256": "cdac92220784e35b565a85f270b65a813e7b4ce534b1467dba569ed2f2757d87"
+        },
+        {
+          "path": "dist/industrial-view317.js",
+          "sha": "6a81a9d94d4d311a0f938ce98053bb64b728f5af",
+          "sha256": "42d30493b61c7fec67cd40aef0d13849e841af81a3824ee2b534634b8086d8f0"
+        },
+        {
+          "path": "dist/phone323.js",
+          "sha": "f9651c514c08b159b16cc96fe33ca5c89e78957c",
+          "sha256": "8d322f710a346fb9b8406cf0ecccbb12067a45dfe816517f09246c07309560d1"
+        },
+        {
+          "path": "dist/home-view338.js",
+          "sha": "1c9a25351fa063adaec71f3b783e1029f1e97dd0",
+          "sha256": "c9fc3282e407ef703cd4134dee645c8f193c7dc8e51bd29f44ceff19a226e1d4"
+        },
+        {
+          "path": "dist/home-view339.js",
+          "sha": "9a143281f8cfde76f6e412ee5af08c57215463f9",
+          "sha256": "2e42ed4a726746641a1354c2a44694ff9263097ee6b848ad419cbf25c4f77c0c"
+        },
+        {
+          "path": "dist/home-room-ui339.js",
+          "sha": "515b4ad4e874fe0bdcd6dd8767b7372f358d020b",
+          "sha256": "c46928bbc3c312dc036b7b172b46475b138031a417b70f70b30e28db5a936c2a"
+        },
+        {
+          "path": "dist/home-ui327.js",
+          "sha": "6cc90bf38db002901ebfaae2bed97742a3d14dc0",
+          "sha256": "4bb6f430e5a42c91973a88dd0d3300e8416a9057d4a78d9a350f451a08d03e1b"
+        },
+        {
+          "path": "dist/messages-ui335.js",
+          "sha": "effecd41281c9cc1dbe1a5fdf369cda37abd4a55",
+          "sha256": "859f5121363744307feeaf2d6a28a8937b3d6a40fe63ecda58a42eecaaf3355f"
+        },
+        {
+          "path": "dist/cache-rooms-view336.js",
+          "sha": "8bbb79352f92f5c6b553bc001d506479fa84b886",
+          "sha256": "e97187bd3afc9084d9f2fc77e9c0ea3fc0fb2f9d6af70597e24c87f7d7e0d447"
+        },
+        {
+          "path": "dist/notifications-ui336.js",
+          "sha": "93ecb0a7ed6eed6a7ee5b8b83811e6737d368bed",
+          "sha256": "397c940c0af93c373a3b854c3617789e361e42abe98a115a9117db082acf0673"
+        },
+        {
+          "path": "dist/downtown-rooms350.js",
+          "sha": "4371c19b588c8a71fa4ad8bf9cdba2a4fb1de8bf",
+          "sha256": "d77446edd79ad375c0a94e3e19d6f42b73ea820f39b7acac4fe40e4077d8e2f4"
+        },
+        {
+          "path": "dist/downtown-art345.js",
+          "sha": "c358d25ee5f562945fe5dd4f64e805f3729f869a",
+          "sha256": "1ff631629b85b56ae33c5a799a85de0118426e5e8b923e5cd929ee8e315edc7e"
+        },
+        {
+          "path": "dist/forest-road-layout.js",
+          "sha": "5ad2a2440340368f8a4c25f4d5af05fbb6b6bf22",
+          "sha256": "433658d040d44b698341331beaa24f118dbd7c4d98150b2a59805f4e2f47534b"
+        },
+        {
+          "path": "dist/forest-road.js",
+          "sha": "0b368e4e6d1d007a65143dc87eb643c067e94819",
+          "sha256": "300abbaee3731d313edb16061c6d9ec0e7b68f9cc7977daeff4c25ae8147ddba"
+        },
+        {
+          "path": "dist/forest-road-events.js",
+          "sha": "bc2a02a1e9bbf3e70e00a1cd619011cad78a0f55",
+          "sha256": "0cb944427851451b59846437711329aa8b516dd63bbd4294d670b800593fb68d"
+        },
+        {
+          "path": "dist/forest-road-view.js",
+          "sha": "76b74c591d1bd42e3cbc8a440243db2b7a9875de",
+          "sha256": "907620df2458c143b1c1d9538d86a3ebb71df2017be3ef2607580af968c70004"
+        },
+        {
+          "path": "dist/subway-ui238.js",
+          "sha": "845d061853a9ddce87d2201c1c48e22390cde9a0",
+          "sha256": "99462f69ea430e76279afcfc2e70120cd7c5ecb90e7876f6f0a2f5e36e80e808"
+        }
+      ]
+    },
+    {
+      "feature": "hero-broxton",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/broxton.js",
+          "sha": "84cb5bbf9aad50c148f142216d12a35781c100e3",
+          "sha256": "5699e884c43272227265b0085fe7992771f47377ba40a19364d351c4d42bc8be"
+        },
+        {
+          "path": "dist/broxton-counters51.js",
+          "sha": "eb2e4bb622507bc809c7abe77b1f7bb92b9e55b2",
+          "sha256": "c9dbe6114cfab821f0f53b901878bf54b3c4c23cce82fa3ee9bf6267fffcb2f6"
+        },
+        {
+          "path": "dist/broxton-shuffle52.js",
+          "sha": "57ff36abf81434c1de1fe964f98bf7e0c614359a",
+          "sha256": "1cb366d2665fd77dd0d4211e1d0ed9fb25f401ec7b92be6591d7aa0c6fb738d7"
+        },
+        {
+          "path": "dist/broxton-audit142.js",
+          "sha": "468818b0d1b7ef9027e2cc9986c3c1f62e4e56c4",
+          "sha256": "63d7bf72d3c337fbfa19c8b6648cde61754e76a222e168976d95ed4f4a4fb691"
+        },
+        {
+          "path": "dist/broxton-lariat244-data.js",
+          "sha": "dcc475be7b2cdbffb1e4eb7426aa3971cda3e6c9",
+          "sha256": "d3abec74e912206dc96a10c935c261e32043c8fda5a8dc58624ef3ddf2c8bb16"
+        },
+        {
+          "path": "dist/broxton-throw245-data.js",
+          "sha": "356fa0bc8386cf3662ea5d91c160f10319953e87",
+          "sha256": "462a332802280e01727b348ae450c1c191f74a5742485af2e9b8f7d31b343fb3"
+        },
+        {
+          "path": "dist/broxton179.js",
+          "sha": "cf69047d576fba846a76a27727d3411a4f045990",
+          "sha256": "2d3fe5ff3f7a41697eae67fc5ebb20eb88feaac5c9feca4450f47167c0609c6d"
+        },
+        {
+          "path": "dist/shield181.js",
+          "sha": "dd201558766c69c1b43cc98e4b1196b6b6101e90",
+          "sha256": "4d6bdca96ca9ff1e1c07e7c5e791ae731e61d94e5cbb1c662203e05e9d7261ae"
+        },
+        {
+          "path": "dist/broxton-repair189.js",
+          "sha": "692c1288c534f5a593ad5a6d736f3f0853c308a1",
+          "sha256": "fdea03be3635d56ab715e90f826bf6206d49744d64f3b4e9fdbadf7e090b40fc"
+        },
+        {
+          "path": "dist/backup365.js",
+          "sha": "c76e039aeba9e54451d1568ed9bc27798f70da09",
+          "sha256": "494661054f87e22fc233fcb17d88fac189ffa79758b06c0fbcf4df26fadc3779"
+        },
+        {
+          "path": "dist/backup371.js",
+          "sha": "d6a51f3b04cf8e6cdb9ba64f60d03bf29d1a838f",
+          "sha256": "4ce31a4819d376341865d2ec065e0bac161bb10ac5b65746322648622c29675b"
+        },
+        {
+          "path": "dist/backup377.js",
+          "sha": "05cbba565d3d74b361e8cdaaaff48e329f5ead80",
+          "sha256": "507fef6b9b867db95cb608219d678bc5000197b13cc2b9315b6908987f5b1e3c"
+        },
+        {
+          "path": "dist/backup-voice375.js",
+          "sha": "97401ca32745c7333dd8378b80b8e97b8f1ad339",
+          "sha256": "fb4c755d7a482cca44bca9d38d003653e185c57ea1ab9382b230bff071aa4ba3"
+        }
+      ]
+    },
+    {
+      "feature": "shared-combat-admission",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/paired-motion.js",
+          "sha": "70dc2151b307f654beb34657d066a475e8890aaf",
+          "sha256": "0367cee5756b3a65e654ee3ade3ac61940c197472c3c08c3200b20b6718c097e"
+        },
+        {
+          "path": "dist/counters.js",
+          "sha": "4220b6217f4467a666c589741ea703c0d5e610bc",
+          "sha256": "67cc677fb29c3a513ed859fcc1185df77fd3dcd4331cf45ae2399e3a50582825"
+        },
+        {
+          "path": "dist/encounters.js",
+          "sha": "e48358113aedba4a2abf3dc647b683b815b9aeac",
+          "sha256": "221f3bfaf73167230c961d3ac32a9b33186efc5c8aadc70f30ad8ea0ed967e70"
+        },
+        {
+          "path": "dist/balance48.js",
+          "sha": "ada44f4735d53dab57970a32c9cbf37328c06a5e",
+          "sha256": "14a29cdbccf03125622c4163776dd46897e4c4d28f8c5d49077164e35704abe8"
+        },
+        {
+          "path": "dist/balance49.js",
+          "sha": "676c6728019cd897baab3c3bb6b9bb4eb6be997a",
+          "sha256": "8649fde2008185b93ba089930420466669474d773c63a7844f5be271ae88082d"
+        },
+        {
+          "path": "dist/open-cue62.js",
+          "sha": "3942e7ff6eeeb0a3027e86e4649cc85220b95952",
+          "sha256": "e1576f7da21643458b9a47f5d0975edec49c630adeee76bde67af48d42a166e9"
+        },
+        {
+          "path": "dist/pressure101.js",
+          "sha": "69adaf74085c8b83359ac85dedef8d883197505d",
+          "sha256": "55412c42292cea6a38092f256599d680f2fb9c3ce53d3f67267a2daf08ade908"
+        },
+        {
+          "path": "dist/grapple-recovery119.js",
+          "sha": "5bc86d71866cb483162198a0cd90720e3b22db65",
+          "sha256": "1b747454858e5c73ff72f6060bdde19fb532a0bf6e17fc7fc39a041de85210b2"
+        },
+        {
+          "path": "dist/grip124.js",
+          "sha": "187ad5978d3a851e7b34450b4385be347c2afc38",
+          "sha256": "c7efbf8bc1adef52f1d3452b0df157115d82d19fc269abd45cff2df038699b20"
+        },
+        {
+          "path": "dist/locomotion127.js",
+          "sha": "0133e0995f23838c217a26bec2a47b196607978a",
+          "sha256": "48901c6d8b125edc62981871c34603938e197f1e36dd3bd82e8c186af8ff8f18"
+        },
+        {
+          "path": "dist/combo-confirm129.js",
+          "sha": "06d054ec948c9f938e39320ba6b6a541fabbb816",
+          "sha256": "ee8d4f0675bd82a67527bb59ff6038ef9ec98838f239c857b7251ec5e0112966"
+        },
+        {
+          "path": "dist/charge130.js",
+          "sha": "1e7edb48e71ea927907ea8ccec0df4c7002dcd5d",
+          "sha256": "a765e3a1ace7fe8c7fbab6e2f15d0cfc4fef754a29c0595b3ed78df0ed849c26"
+        },
+        {
+          "path": "dist/combat134.js",
+          "sha": "af5bbf1a2e6e4358fbe23c16b2f8d37ff7dafe6d",
+          "sha256": "cc3bae5e718aa09389fea2e5da4a15a6af16b6617ad345302b1acaa6a0f151f6"
+        },
+        {
+          "path": "dist/powerbomb136.js",
+          "sha": "71c44719cab4f07c9231e1c142eb40f8a34a6168",
+          "sha256": "9cb8586780a7379f42bcb1dd5d7cf6cbe8def0857d94e5b5fbd83cf4a4412dab"
+        },
+        {
+          "path": "dist/stabilize143.js",
+          "sha": "5171edc1027fd3fc89eaf867a71b242665016848",
+          "sha256": "41c1c59087d399fa75e865fd65b5aad9f75ed832bf2aa0886d1c41c1c7d08287"
+        },
+        {
+          "path": "dist/quality167.js",
+          "sha": "111a921beb6fbd2c1335bf8a82a9262dc2806fd8",
+          "sha256": "879434a744eda87793d9637ef6343152c89c558af20e992e45b7997d83553a8e"
+        },
+        {
+          "path": "dist/grab198.js",
+          "sha": "9a57cb66314057704e2b4d308dc059df381d1135",
+          "sha256": "c3273d877f801be4d5f41b3dee5ea8bdef9e30fec366cadfcff39c3036e8bc9e"
+        },
+        {
+          "path": "dist/combat200.js",
+          "sha": "b5a9215fb6a59a45e619028633856d23325e8573",
+          "sha256": "bf7c7ccf54c924cbbd113d196ed5c2d05eb88725073ec578cced9e1cd92af388"
+        },
+        {
+          "path": "dist/repair262-data.js",
+          "sha": "e1b92d0fbb18ffc05767851878e86b7c0c6a6471",
+          "sha256": "d4dd3df42bf161d59bbe4c1d6c14f0fc93ed2a242a86a39dcade6ec25e8ce6fb"
+        },
+        {
+          "path": "dist/encounter-config222.js",
+          "sha": "e348d270c009daf26f27190b9891e8101568cc8f",
+          "sha256": "bb3154ba2f71ee6258e2eeb5947ce455d72ae1799d7698a4b196b2ae62f68d39"
+        },
+        {
+          "path": "dist/input226.js",
+          "sha": "639b8cc55e1024542e5da1c0d856a4717114fcf0",
+          "sha256": "5e12ad7ab4510e708e14b2770b76ec5637117a55565d07a3e268d6c0aa555192"
+        },
+        {
+          "path": "dist/counters248.js",
+          "sha": "4e510451a92219fe26a906366f1514b68de3021e",
+          "sha256": "980260255501f3c28f825dfa9e726c0756f5cc1581278fa1faeb8ea0e0de9044"
+        },
+        {
+          "path": "dist/repair277-data.js",
+          "sha": "663965381e9153f64faf9b8f41b1ceff0873befe",
+          "sha256": "7a4df693deecffaf028175685e531e3a1dc60bfbd490ab1acaa5409d5d42f7e0"
+        },
+        {
+          "path": "dist/combat269.js",
+          "sha": "5064f3c9a50437fdba93e35f4acaae68e66a1236",
+          "sha256": "0648ebfda44666294f25891e79c6e28d2aff01466f5aa3b7f300c45e1fde9ad2"
+        },
+        {
+          "path": "dist/combat274.js",
+          "sha": "72279b877ac97bf4e66851b5fd1c772283e88352",
+          "sha256": "44b34a85296a4f542b2a94adc50cf62ca4aac02e5629b492f102f3b73dd56af5"
+        },
+        {
+          "path": "dist/hook-ground275.js",
+          "sha": "94542b6a19ff61e0535d46fabbd698447f388400",
+          "sha256": "ede928b64aeb4451ad3fda69669701c8a64d8492bf3483bbac793c0d7c2832b2"
+        },
+        {
+          "path": "dist/grapples301.js",
+          "sha": "99fef84619c69d43c26d7a37e5f550fb4a32de42",
+          "sha256": "912f4fbadd691561cd4790b30ea713a44bc62815f83a109a7600f37bdcd47734"
+        },
+        {
+          "path": "dist/repairs330.js",
+          "sha": "061eeea3bfcaa1134b4d207c6e00a3645c4ef7a5",
+          "sha256": "049b24b31216088540b7c2e42479d2de42381ca3afd9928212f1c373a2a092ca"
+        },
+        {
+          "path": "dist/repairs337.js",
+          "sha": "e007dfa59bed93b0ebff913697d023396d4c1e51",
+          "sha256": "175c1f4fec95a765ddb11d515ed5b93a5f51e1347f40c9dec47bca307da0bac0"
+        },
+        {
+          "path": "dist/support370.js",
+          "sha": "a78aac26eb49473cddf6a1885d6b6b7b000233dd",
+          "sha256": "dd494c8bab99893f41ba3b5495dd9a3f19e70192ba89e7f614c09ec5d3076ec9"
+        },
+        {
+          "path": "dist/combat-audio.js",
+          "sha": "a8221bfcf78f0fe4aff9995e35952a952886d74f",
+          "sha256": "69221e6ad4485d9fbd42bf5ac26e670614f65bdf3c72eb6faa754e1aa7ca7b31"
+        },
+        {
+          "path": "dist/repair259.js",
+          "sha": "c239ac95aa0407f72cbcb56e39ff87d3923fc509",
+          "sha256": "8734197d00b9bd2e110edf72655f124fea8e83801cb2ff652f64f12d22fb2fe2"
+        }
+      ]
+    },
+    {
+      "feature": "hero-nova",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/nova77.js",
+          "sha": "6332e3111df076b62dd103597835d166e1a89d92",
+          "sha256": "656e54a225207770ffa1a8c6488fb27fca91335421d5e0e7fefb371ee50d382c"
+        },
+        {
+          "path": "dist/nova105.js",
+          "sha": "3c83fd998c1084b2e9f504c6c8d80261729a8763",
+          "sha256": "b4196b6351a640f97203e0d1f95b545e7d65e9c3c8b062e1ba8b7ed6d4fe04a6"
+        },
+        {
+          "path": "dist/nova107.js",
+          "sha": "f1bcfb65751e9c8730ee9c00600cac647f56531b",
+          "sha256": "d972c6ac98a9c3c99fc69a26fc1e4cef11b3806d85ab8af42bbf5292a7672c20"
+        },
+        {
+          "path": "dist/nova108.js",
+          "sha": "44361c220d55f6cc3b9972badd57ed91e3e2154d",
+          "sha256": "e11d77792fd9b9094c58325cef8351e86e6444c2048b503384f801aa2700299d"
+        },
+        {
+          "path": "dist/nova116.js",
+          "sha": "2fccfc03953fd65369c0550d7f6496bb457a06f0",
+          "sha256": "d583c9eb1633b51673d589341a9ed403a28dc8553290d14c9848cac17fc7e136"
+        },
+        {
+          "path": "dist/nova128.js",
+          "sha": "49a7e0dd88e353dc4c99735aa7603382b49c34ca",
+          "sha256": "5f58828c1f12638efec5b9eff2902d1ed7b0bde4936bac91a61cb955147bb63a"
+        },
+        {
+          "path": "dist/nova-shock130.js",
+          "sha": "70b93c5dbc04372d783b0def570de2cdd8f9882f",
+          "sha256": "f0ca3b2e95106b30895aa9197de24ae643eefa280fd87d0a78a814c9434022a1"
+        },
+        {
+          "path": "dist/nova333.js",
+          "sha": "0718f3452350c02eaaf64a82364351964a58ac31",
+          "sha256": "d60fdaac4c82a747206c113c2de1c47231d949a11d117c67f06511b58ee2c56a"
+        },
+        {
+          "path": "dist/showstopper435.js",
+          "sha": "19849f16f9f82cf4648e75eb86c8cb0db2e47fea",
+          "sha256": "2725337e8be9d8b0543b4a58722f7b9617dec7ea84a1c336aec81b59ccebd4de"
+        },
+        {
+          "path": "dist/showstopper436.js",
+          "sha": "e395aa8628975c981902541319ff6be7a4794de9",
+          "sha256": "01c55526116b16dcd3e1d5faa26525cb8cd78d1536ced0d36a11e9586d63fd57"
+        },
+        {
+          "path": "dist/showstopper437.js",
+          "sha": "dce4f1e674feaba320a47c5c47614a5ab55efdc6",
+          "sha256": "9596764099537d0bcfd2e015aa6beb305122af823e0cfd2129538fceb898b157"
+        },
+        {
+          "path": "dist/showstopper438.js",
+          "sha": "8226c1b74824ddbaf69e26040f684e09218d34ff",
+          "sha256": "ed2d4acfc720bde2b794a06c15f329ea44a55c61da7dd5bba9e176961a16ed9f"
+        },
+        {
+          "path": "dist/nova-audio128.js",
+          "sha": "2666841b433bace7d635efc2b4ae900dd2bcd670",
+          "sha256": "acf9c52c275a655fd256fa08ed5124bed6f80576cc8ccb62126ceacaf6ad3f95"
+        }
+      ]
+    },
+    {
+      "feature": "npc-combat",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/jackal100.js",
+          "sha": "94709dc6236afef6312f831467c762fcd04b95de",
+          "sha256": "42d458755057f39eb956808a04e28031b13d69a1e54110cc9e576e3a732a9d9f"
+        },
+        {
+          "path": "dist/leroy102.js",
+          "sha": "05d2d424e6978cf1e94f5de34a9714fafe1ec3ff",
+          "sha256": "e51a134a2bbcc91f56ddbd06d0a5f4d217827f947168e579fed8727c3a047399"
+        },
+        {
+          "path": "dist/dragon121.js",
+          "sha": "d8144764723b242bf3d1e24e8ff9cc05a5b90c2a",
+          "sha256": "13742b6f3278a4ce3063e5249395a4cf7e4d973ed569ee3c00f1a67d17d3b5fd"
+        },
+        {
+          "path": "dist/bruno130.js",
+          "sha": "3afdbce4917b391d02292b6625a71c7ac347b5d2",
+          "sha256": "8fc7373a0a5f917887e212ba68e6ae0ff231923abba385fdd551450fe6fa13fa"
+        },
+        {
+          "path": "dist/dorian153.js",
+          "sha": "23f3f43302511967048636f6442df5eac5808712",
+          "sha256": "8dbacbf8617f0d89e1ce4e13de609efea0a3e0463413042bef838ae292b42055"
+        },
+        {
+          "path": "dist/pool-boss193.js",
+          "sha": "4577227956e97ccb29b42d8c1d834d1014464c15",
+          "sha256": "d4100a027c34fe71bbb0979a633c4dc6ceaa2b54ba2d3ff6461cb67143eba6cc"
+        },
+        {
+          "path": "dist/flint208.js",
+          "sha": "1debf1d47cf6d2e9ce030824d2dc60868dd24fa8",
+          "sha256": "452d44b4a0318c8589d98957f75a38bdbb560d0d7238083a87db6963e6a0ccce"
+        },
+        {
+          "path": "dist/enemies210.js",
+          "sha": "fbdba464082667e28ea49905cc3fbfadcc41ba3e",
+          "sha256": "739c75099a7165d733258a5f7b966d5300088236f1b288508053bbdcd811717b"
+        },
+        {
+          "path": "dist/flint211.js",
+          "sha": "f7ebe1ca37ca4852f0576401ad34ac9cf94b0d1e",
+          "sha256": "fe3e54e2f6dc67612bcd1c58ea5069416286efa654c20d560d17ddcd8125d745"
+        },
+        {
+          "path": "dist/martial212.js",
+          "sha": "46ba9f397048e070b75502239d5ccd91c291c22a",
+          "sha256": "66f98d2c149a65e6b85f9e7891119487305a1e46703b831ab7db0cc579d3256f"
+        },
+        {
+          "path": "dist/jesse213.js",
+          "sha": "abce8b566e46d9cdb0a51e03169acded28199550",
+          "sha256": "28adb115b429ca1f31229a9206aab6cb4d5aaf3b08dafa45cb1c2174bbbbd682"
+        },
+        {
+          "path": "dist/chemical214.js",
+          "sha": "fe555b8040ea993e8a8bb4523a7365d1398fd23f",
+          "sha256": "6174d46709917b35b31e1b22bf5770904d35002ac43beb9950fb8cce5a14fb6f"
+        },
+        {
+          "path": "dist/security216.js",
+          "sha": "7b48250474d17e2112a037310cd5ebf87a4e3443",
+          "sha256": "b2526d137168b51a0e25491a9314aa865fdbde3249272d433f8ac32d970fd57e"
+        },
+        {
+          "path": "dist/gus219.js",
+          "sha": "9badf69d29e1a2d5b47c2904d63315ba516c58cf",
+          "sha256": "00e95376e75527e779167d87fbd46318891de47281173ab5be481fb06a117ee1"
+        },
+        {
+          "path": "dist/aidan221.js",
+          "sha": "2aae1a3645ad42fd4c9c70d2a11db0433687a348",
+          "sha256": "57d1fa660db3e92efcf13afab49bcd2e193490783161ec4c42322167c8d79d62"
+        },
+        {
+          "path": "dist/enemy-identity233.js",
+          "sha": "54be98c7e1f128d61422f8d9346312337d61d7e8",
+          "sha256": "4108dafd3bd8ac5a560a130ad661c07a6d3b690945873f4c54a3763625b1684b"
+        },
+        {
+          "path": "dist/workers233.js",
+          "sha": "b5b777ec6eba89c4f09faeef77bfb6cbae4e9b50",
+          "sha256": "27a0f1b2c550a14005974a088c0e2be3271080c1834157e32b1387d912ba584a"
+        },
+        {
+          "path": "dist/heavy-workers233.js",
+          "sha": "a4ce95fddee1fb399c01ecd412d5850d7995f17a",
+          "sha256": "e44d2a2e1b8696bef754cd954a5b52be71c5d01d715b3e28a55dd906b428eb0c"
+        },
+        {
+          "path": "dist/worker-encounters233.js",
+          "sha": "96a7544e5154f9bc6d326328c438ccf661a82b05",
+          "sha256": "50a74edf2f3257007a133c793efb1fd2cd4a2b69ccdb57e7b9f0ae1f6a74657e"
+        },
+        {
+          "path": "dist/baylor237.js",
+          "sha": "cb222601462ab01b7db36bad50623ae98f4040b8",
+          "sha256": "4a3c12dc2b76ea7146b46eaffd3a84d21962934d21b3a249cc855b68746445ec"
+        },
+        {
+          "path": "dist/enemy-motion281.js",
+          "sha": "0c3107a6d320a45482f84c6bfe54da0154aa2f5b",
+          "sha256": "1ad850bfa15baab8b98d459b9fccbcc95c1811e11f7941c5a516ff6f4949b3e7"
+        },
+        {
+          "path": "dist/unique311.js",
+          "sha": "b4b712a50b50631f49e57c2b9c2c453d1aa0a6e4",
+          "sha256": "096826adba982ffadb5ab563dc6235dbf8f05172e398b06df198a471b11b3645"
+        },
+        {
+          "path": "dist/astro326.js",
+          "sha": "d89f09bda199d647f9758116a959024879e5ac37",
+          "sha256": "5e32555d61b06b30f22df5448346a1972d8bad25449377d2c34f9da1318afd7c"
+        },
+        {
+          "path": "dist/frankie-frames.js",
+          "sha": "a39a0c52a64c96d03a7aa023a8f1b730ec317f84",
+          "sha256": "527f2e502d24a57cd4c661b9de7da6447230e9b91141805e10e7a40857cb2999"
+        },
+        {
+          "path": "dist/carmen-taser.js",
+          "sha": "ccba36ae3ec85c7e4de624b7084450a3b58af8c8",
+          "sha256": "8e09f32ac02dff6e0c7ae1709dca35e2626a72aa35bb6b518724c5e64c5fdb19"
+        },
+        {
+          "path": "dist/carmen-baton.js",
+          "sha": "a2e8ff4f0d806f2abbb09095a81d84c7c9275369",
+          "sha256": "ad918c098c7d4bb4fbcfd8894b5f97207b83c4a3617ce5c35c87f9f03e2f5ece"
+        }
+      ]
+    },
+    {
+      "feature": "hero-reina",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/reina118.js",
+          "sha": "d22167f10d4f317eec854549923742ce37ddb4be",
+          "sha256": "72465b5762f756532b5edffea497d8b17ea0a62ad5bf5c81ec528790cf79c630"
+        },
+        {
+          "path": "dist/reina119.js",
+          "sha": "470f915433110937db7cad44af6c2f410f44b737",
+          "sha256": "945258a03418671498984849b70317f0754a29f46c734af8b893ae0ff9d2e3e3"
+        },
+        {
+          "path": "dist/reina120.js",
+          "sha": "17800dc9ac9d54228ed7e076d096f3e140d9b3e8",
+          "sha256": "cc9ae0f9ac9631f47052a804f90c32665479c39fcc040ae7be0b509a867e06fd"
+        },
+        {
+          "path": "dist/reina123.js",
+          "sha": "4c3303c2c832d410b182b440accfeab25eab9031",
+          "sha256": "ed73b69f39ac579c4a07dd721ea7abf68d89a43284cfcc0097da177f17c53276"
+        },
+        {
+          "path": "dist/tornado130.js",
+          "sha": "925210a86256b3f80dd4d1df6b97b4fc74d334f9",
+          "sha256": "76290de28dec7fadd931937c25145a9310118b58eeef29fdea65dbba912480f3"
+        },
+        {
+          "path": "dist/reina-grip155.js",
+          "sha": "157a26b80204926997539c9ac9a72df9ff86fcb3",
+          "sha256": "bfd2d67f7fd6881f89e3394664d36bf537aeb9a6491e2daaf42166c7ad2f7927"
+        },
+        {
+          "path": "dist/reina-repair147.js",
+          "sha": "f01412026a582b43d18d0df1bca5a69b870360cf",
+          "sha256": "d7e61ad9bcc7a8b6e356a07dfc85c5ef54335ba3244cf72d82a52eb1fac2e493"
+        },
+        {
+          "path": "dist/rising-blade187.js",
+          "sha": "3921a681209ef1959b50e7b3f054e462574e9db7",
+          "sha256": "77e510f2300160afd3a4111881cc180fa725a5185a5c4395335b734503563cd7"
+        },
+        {
+          "path": "dist/reina-hook272.js",
+          "sha": "b73e5c933b247c8fefa0fef5e734f707f8cddbfb",
+          "sha256": "2e4011be70632c95938d89db343baf7f6fa1740458355021ec85580ec40177df"
+        },
+        {
+          "path": "dist/reina279.js",
+          "sha": "0f5bfdb8b7870fdf09ecd53a613fc608dd7fc2a1",
+          "sha256": "1a1f8f7775405c9e54de75cef44e03bc54b2da45f3037a10a13e4a3b81249f12"
+        },
+        {
+          "path": "dist/reina280.js",
+          "sha": "b3d0f7a48d1870d5579404cc37f411aa63880282",
+          "sha256": "a7b6a311b04aedea12a09b3c5b446702877e0e21823e0faf5775fe7bd4c2d4c8"
+        },
+        {
+          "path": "dist/reina282.js",
+          "sha": "d772610b09246dcb9c589beb7d423903657c3f10",
+          "sha256": "3c6de6feeed61a6eabbc8125549851867836553ae38554383528a398c05007e3"
+        },
+        {
+          "path": "dist/reina-stance378.js",
+          "sha": "0dde641b5d04af0af392bfa6369d78ae43917fc9",
+          "sha256": "36b1f09c763304a1f6542b213a76bc5e2c751bb59881d1d8d64cf7372ac00288"
+        },
+        {
+          "path": "dist/reina381.js",
+          "sha": "6077b3022758bda637eb95cbb99de0c1c32460c5",
+          "sha256": "afa826cf6a434b58a789a47caa6fa929e6ccc776152d8b42bc43fe3b3b0d19f4"
+        },
+        {
+          "path": "dist/reina382.js",
+          "sha": "7c79b8eb88fbfd4602337cb1179297be6b2874b9",
+          "sha256": "ba1702fedcbda49e1d4972c97009b1f503b434a4df6f6481b58225c0c597ae5d"
+        },
+        {
+          "path": "dist/reina383.js",
+          "sha": "de253bf075196d146ba05240d7f2e56932b38643",
+          "sha256": "dd26d0501ea47d44c71f9b35e5c27d1b4fc176a6c3a8ddfe47c9ef7dd0a5c656"
+        }
+      ]
+    },
+    {
+      "feature": "weapons-resources",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/weapon-counters122.js",
+          "sha": "0d065ce6d78f665cc5712ba070d4d6b92ba2446e",
+          "sha256": "caf4b00a8dc4e72b54122027435eb22921d5febc42b326732b61ee066a7fd8a7"
+        },
+        {
+          "path": "dist/taser206.js",
+          "sha": "57a6cab6fda28fbb3564831bcaf2ae59611fb246",
+          "sha256": "92a2d3b856e00989754bfac3a40c42ac817723ea6104c81f80ecd41cccfb8046"
+        },
+        {
+          "path": "dist/weapon-motion249.js",
+          "sha": "dbe83cb5f4e5171d5a7aaa800943dc021e9f32a2",
+          "sha256": "1484ff660334a6f9e5123ea7e853cdd9d40c15b49e1fa430d70e6cb79f663d64"
+        },
+        {
+          "path": "dist/weapons248.js",
+          "sha": "d8125a4ce1108e6f4e88847c31333186ac363952",
+          "sha256": "1abaffdc302d78db4b5bfc7c247b18b689eb350b70dc16552ddd9ea3400778d9"
+        },
+        {
+          "path": "dist/pcbi316-data.js",
+          "sha": "de6b11fed40a900574cee992bedc0c4588ff9896",
+          "sha256": "cda31c07f774656d035404476747f28c18af3743797e61ca93eccbe15bbbd637"
+        },
+        {
+          "path": "dist/pcbi316.js",
+          "sha": "b15440e07bb51df796737bc1330019482e5b6df6",
+          "sha256": "8146bab1a4bff6b22d78fab5f9d1f7740f0a3e3b1dbd9abc658fa793e9c56a97"
+        },
+        {
+          "path": "dist/pcbi-combat316.js",
+          "sha": "720a16bc2ba597c0bf035ca641ce15511b400aa6",
+          "sha256": "ab3f2b6deac9ad466b8774550933c9d171752db1ad5ffe55eb254caf5d6787a9"
+        },
+        {
+          "path": "dist/energy316.js",
+          "sha": "7a8bd812f6d35b0d8e13dd5d6426e2844051ffea",
+          "sha256": "272a8c26ed548817ea124088cc20ed6234424826aa2efd31877bbf56bccdefcf"
+        },
+        {
+          "path": "dist/energy-settings316.js",
+          "sha": "0dc4ef3c7eb1af65ad63c55d428a832f4934340e",
+          "sha256": "07cff65cdcba6fed7714a7402cb2586dd3fad11b3bc25edac526cd0fe4ebd5f2"
+        },
+        {
+          "path": "dist/items319.js",
+          "sha": "8cf84f1a04d96f435a819ff25b0908ffe2823477",
+          "sha256": "354248afd729b323589718929230447eb454ea6abe5f78a3591b006f3e24b160"
+        },
+        {
+          "path": "dist/player-resources340.js",
+          "sha": "58a56a85e2e5a372decf86e26e1a8ec643c062b9",
+          "sha256": "5f6c7cd32e7cfc707cd8eccb8e4dd7154522f5be836bc88118b34887a8dc692e"
+        },
+        {
+          "path": "dist/player-resources-ui340.js",
+          "sha": "3ddc3379fa36f3e8e47fd527ad07ea944165614c",
+          "sha256": "991dcc862e6d5f9db9ae9eea194a41b4bbd634816d5f9ed7722462ada1a86617"
+        },
+        {
+          "path": "dist/energy-view316.js",
+          "sha": "a8caae0a5d7b7239f2e3af88415a9ec8ab7f179e",
+          "sha256": "dabc33b44b2b231e34238f8fdd63c1580b3eaa72ca65ef4eddd51595cfe08b58"
+        },
+        {
+          "path": "dist/energy-ui316.js",
+          "sha": "93567e875a301b6c533c1e449af9e9b30b013194",
+          "sha256": "db415450dffc516b141526d6ced8040b5bfd04e203d5a8d5e1acd3ffcad7365a"
+        },
+        {
+          "path": "dist/pcbi-ui316.js",
+          "sha": "60f2fa13871adda4f70840ef86eaecce32d3ab54",
+          "sha256": "859bcb93207f01ebefd13b0b94f29c964aee21b50f4a1d6821425c8dd7529224"
+        },
+        {
+          "path": "dist/item-view319.js",
+          "sha": "82e85ab55100db57a3b181ad139a6570b1d080e3",
+          "sha256": "242247ca4a1eb1944568130216c932736c1c7088f64cd7386be9e75b867cda90"
+        }
+      ]
+    },
+    {
+      "feature": "hero-forest-gunner",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/forest125.js",
+          "sha": "78f172dd1747ca8cacab76aa4cd97061b79df8cd",
+          "sha256": "b564d25acf0016e3e1e05512029844e6aa53ed450645dc9ba23b393334e364c6"
+        },
+        {
+          "path": "dist/companion126.js",
+          "sha": "bcd07c5605c34208f9cbcfc16c22277db67f3f5b",
+          "sha256": "398935e31536d038a9f103b0d39a7cdee4b5fd3d3a4e789ee0b53059aab59089"
+        },
+        {
+          "path": "dist/forest-counters127.js",
+          "sha": "c0e1483803e7ea533c4f84fe66de8f45cc4d7e63",
+          "sha256": "d9037982b360e49d9f8703b8251401b86baa60fd74cb1c8b47f3265d15d43e83"
+        },
+        {
+          "path": "dist/spear137.js",
+          "sha": "dbd934e45f72f98e3a22958d80cc51cd2cdd45af",
+          "sha256": "ab591cef2368fb8777c55ab5b62cfbab952ac68afc970fce76340d70c3e64d57"
+        },
+        {
+          "path": "dist/forest-grip146.js",
+          "sha": "55b66d95bf755f2a8c1a50f17b5d96c16f994075",
+          "sha256": "2758afb7f7838806efdf37ccdbfdb45cbea9b39b41de831671b765985aa2cb03"
+        },
+        {
+          "path": "dist/woods-traversal148.js",
+          "sha": "27719270c6ae7e07f1313e88992663412ac341ff",
+          "sha256": "de918fee54afde3742ede67588377904b7083d570fa3810e3cb6e42c4aef92a4"
+        },
+        {
+          "path": "dist/gunner-tactics173.js",
+          "sha": "8fce44fa47bdd5970d6804720cf763eece4c52c3",
+          "sha256": "8e21b4d91e7cd24ffb8032bca10769d33db295a4eb2623edc5599e6e8a0eef06"
+        },
+        {
+          "path": "dist/maul175.js",
+          "sha": "74ac3fe5ecc6a0d4e4c0a6ebdc3f8be905936a1e",
+          "sha256": "afbd80eb8c3ba1afe0a6218dc1d3b23654146657178bca85e9e1ef538dfee2b0"
+        },
+        {
+          "path": "dist/forest-grapples177.js",
+          "sha": "0701576693df5b699268595abd9332e6c174590a",
+          "sha256": "48da4fbcceba87d46a82fe3e4461102ae3842bca6acc3580e6af82b811c39e70"
+        },
+        {
+          "path": "dist/forest-ai177.js",
+          "sha": "c9916afa16dc27beb4d890fd56167aa83fed52c3",
+          "sha256": "7222740ba84f0d27eff2901126b7a0e71cdb457e1934928a26e997413b30ea07"
+        },
+        {
+          "path": "dist/forest-qa239.js",
+          "sha": "902db9692828541973b0ec5e23d24f3aca11cc2a",
+          "sha256": "194eed5a9cade3bfbc5a1e440161f285982e1a386b5bdc8d8ebf054c0797e27a"
+        },
+        {
+          "path": "dist/woods139.js",
+          "sha": "43fa75c84afd50db97b5dd2e4ead7fe633be15f0",
+          "sha256": "2cb913b44172695493d121cc90645b69c3ea8922d34f2b5293c7f4f21d0e2f79"
+        },
+        {
+          "path": "dist/gunner-ui173.js",
+          "sha": "091aa517c673b8bb11bd687487783896a9b626c6",
+          "sha256": "4a3922d37a4fde76ab660295412fa94add40dcc8a8911edac9bd22776f2d4f23"
+        }
+      ]
+    },
+    {
+      "feature": "runtime-ui-diagnostics",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/audit135.js",
+          "sha": "10cf1a72c271fbb95241359b8146913dea26cb44",
+          "sha256": "456fc92c441975b3ce069bd43d1fc617199955c3ceb025ebd1536a20205bd469"
+        },
+        {
+          "path": "dist/review144.js",
+          "sha": "d2bc2bd9b20bc9dc5e2d47e5cda1871b4f8143a8",
+          "sha256": "43630207ddc972a5e903c20299012fcd2de9af9474934e8f39ef08cabb839a14"
+        },
+        {
+          "path": "dist/video207.js",
+          "sha": "6baea5aedd1ef7a2d57587152517b0019bed82c9",
+          "sha256": "dcfef11e223661bdb760389cd85a313227bab7329dbb3cf9b11ae3cbdc89c0ea"
+        },
+        {
+          "path": "dist/reaction-settings274.js",
+          "sha": "1e8a7009b809be12f5656086c9080bded867c08a",
+          "sha256": "bdbc2a2c50a4dfdb2077dca025a324e057ea678a4416fd24c5dec0cb9f4922d5"
+        },
+        {
+          "path": "dist/stats266.js",
+          "sha": "db337a0ed9d60bc68f380ec154cf462abb1c7a93",
+          "sha256": "2dca50eacac00467bcb4165a069303c6ccbf61b5b138956a961738114d1b6ac2"
+        },
+        {
+          "path": "dist/playback265.js",
+          "sha": "33c67ebde55086394607e5c643c0ec2a17a5dcec",
+          "sha256": "afdad51423deb1e6cec47328a99ece4368742142b4831e40890f15f3d4589790"
+        },
+        {
+          "path": "dist/practice278.js",
+          "sha": "e8941ee98b5c721c43b7a3b34e63b91b78afae0d",
+          "sha256": "14be1a998e12ce6df5415e62bd025eb014aaa4d803a6adf9b5bd60fb88bf463d"
+        },
+        {
+          "path": "dist/practice282.js",
+          "sha": "531d51b618ec700fee9edc2ea0f34ef458362685",
+          "sha256": "8bb25ab42e5e4bc4014f153c1241fb48621984c9a1ac117695ac750bc4400fad"
+        },
+        {
+          "path": "dist/recording287-art.js",
+          "sha": "eb9b4a00f17c2ac3c7c2abd734739ed89afce51b",
+          "sha256": "1987151ed4eeca44bbe84fa696faf932e3870b532dd3af91b370357d87c34287"
+        },
+        {
+          "path": "dist/recording287.js",
+          "sha": "f18a5af2ad5b614c441f1e1fa66e224b498db40d",
+          "sha256": "0a7ef8fa603a46900aff1d4fb516d4f7cbc63a9f4845e5e1001fded706436160"
+        },
+        {
+          "path": "dist/ai-observer288.js",
+          "sha": "4ff6d1478dd9a5810cfd498a3c99a6ed7c8138d1",
+          "sha256": "816a537bc48abe92bc811612d0e312c2727e5b8956cf6178d2220105ce9dce0c"
+        },
+        {
+          "path": "dist/recording306.js",
+          "sha": "e1c3f88b50af7361eb8e2c7be1ee8dc8af5de581",
+          "sha256": "717385eb17f802d18974686e102977ba60e9bbd76a2a4bf006f9b16ac4347218"
+        },
+        {
+          "path": "dist/recording313.js",
+          "sha": "72f09726ad751530ebeb40c1cdeebba92ef8f6a3",
+          "sha256": "3a9864e12ae85a081ea31989d22172388a9b1a077002a0f2507edd37887db857"
+        },
+        {
+          "path": "dist/diagnostics307.js",
+          "sha": "4744efec8fed2956d52f0098e6e5e6618def90fd",
+          "sha256": "01051ddaf29af42960ce8c38b891ac009a25e4871da38eddafa608876451c069"
+        },
+        {
+          "path": "dist/experiments307.js",
+          "sha": "c28c2f040b79442275291047bf381e1d4484d85c",
+          "sha256": "468ffb28363039b109d0cab7a43949c27c50476bd31ea32999f3775530b45e4b"
+        },
+        {
+          "path": "dist/recording312-enemies.js",
+          "sha": "023a242a712be3212bd461f7bb0f4820f9e690b7",
+          "sha256": "4b4bcf9ab1a2b757ac5096fd817e4c560d11a1859392444809bab64bd23601d3"
+        },
+        {
+          "path": "dist/recording313-enemies.js",
+          "sha": "c179ea04d29a25579c5b1fe593ddd3a886a4b2ef",
+          "sha256": "505f4aae4d3caa2c5313eafa656bdb259dcc1d64f4d86935ae24752e405eefcd"
+        },
+        {
+          "path": "dist/panel-options288.js",
+          "sha": "4cd05bdc012c605bdd8099739dcf02512340f626",
+          "sha256": "dc26b40b30c65700ccaeb8e46e5d43359aee3acc5d965ad2cc4848877f31d9ab"
+        },
+        {
+          "path": "dist/ai-inspector288.js",
+          "sha": "77a08413c85603e3a621885ecbbe96944300182f",
+          "sha256": "9335eecdfc2914211e84491a1206b3ce8f032860d4065b16710bbb4d9f4b81a6"
+        },
+        {
+          "path": "dist/stats-ui266.js",
+          "sha": "0baac5d64545baedff87245b1edaa43796b0b093",
+          "sha256": "f35e143f41a90fdd8407a8e0b43a4c1420fdc266b18637a9e7fe25b1c8c1fe84"
+        },
+        {
+          "path": "dist/playback-ui265.js",
+          "sha": "4a0c358d47305e9b1e41426142dbfa9af2fde3de",
+          "sha256": "ff3f8a4715754caff96e4e8b2239da0a451b56d13dfbe582ef486753eefdd6f8"
+        },
+        {
+          "path": "dist/reaction-ui274.js",
+          "sha": "0da2e4c24c4e8b36fcc0e7d140eb3608cbc19a1b",
+          "sha256": "79b5c54a8f9260a1464a2188267fd37f81849446b12bed5648ab8bf3fa576d90"
+        },
+        {
+          "path": "dist/review287-ui.js",
+          "sha": "8204b8937eff50a9664d87bf576c457557282ec8",
+          "sha256": "2a6c247c15d5888f1142f64d74e58e73d9fc2702498c4e93939b3a4c99180168"
+        },
+        {
+          "path": "dist/diagnostics-ui307.js",
+          "sha": "48d7fe985b7175de8a42143a55caa1a20a68ff08",
+          "sha256": "4e7abe9d2365e722ae78bbfbf81f2ace98ad55142a6449a1a51e5c5a3725d132"
+        },
+        {
+          "path": "dist/jack-protocols-view.js",
+          "sha": "d1a6de1380a4b0fb08fff7f6110e7226a7436236",
+          "sha256": "aeb7d6a2bf566df36f6afbcaba20ebb41bd9e50069009be360352e2ec73a0228"
+        },
+        {
+          "path": "dist/game360.js",
+          "sha": "ac888e744b8d2888f01cc983691b55095bf3c26b",
+          "sha256": "ddcf054b7e9ab398b681aa5dc338e8ce26b7319f5b74a7554245c6a11c6b6d09"
+        }
+      ]
+    },
+    {
+      "feature": "forest499",
+      "owner": "gameplay-and-visual-owner-review",
+      "modules": [
+        {
+          "path": "dist/forest-ground499.js",
+          "sha": "ea3973187200e9d84f904a013c8108a12433e6da",
+          "sha256": "a7b7e8e951238ff06be1d3a5b03ac4b3e61da060dd183f60e2b99da0f2f8e4f8"
+        },
+        {
+          "path": "dist/gunner499.js",
+          "sha": "8b42b2fb73fd73e22d822b132928f8410a381654",
+          "sha256": "2ac18597aff1bb4661034164d71e46a224b051d9a6b47ead0c1993de54742df5"
+        },
+        {
+          "path": "dist/bruno499-data.js",
+          "sha": "46ac3b5c93ed26a787cec9fc5e367f47cd7afb30",
+          "sha256": "737c296b16f183755cf1d4d3922f3d770600b0447c8f33028141b7b56a492949"
+        },
+        {
+          "path": "dist/bruno499-view.js",
+          "sha": "12b00b8d0ec937c91701f36947656bd383fe0eaf",
+          "sha256": "78c75674a1c05d89d417fa68ce26938b0d078db51c908ccce5607f5847c1a901"
+        },
+        {
+          "path": "dist/forest499-view.js",
+          "sha": "3b3758bf4edffa17630879e935dbca5526279e76",
+          "sha256": "492412a63a013642694488fdb18bcd5094b637bfcd938770c8be4d97d5155297"
+        }
+      ]
+    },
+    {
+      "feature": "hero-niko",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/niko185.js",
+          "sha": "8a274ce2f2ed01e7071a39193d342482f4718a00",
+          "sha256": "7d41e550d6431ce9669f001701a3dd40342102cc4034f29b2f25818d93ae8b00"
+        },
+        {
+          "path": "dist/niko-counters186.js",
+          "sha": "4aecac0097d669d2ac836a37531bfa23124201f6",
+          "sha256": "4fbc7aa9549c57b9de7312fac821888fed1be72b77c0a8cd6d3e4a3605c24ec1"
+        },
+        {
+          "path": "dist/niko283-data.js",
+          "sha": "05bc798f6921f30ef5475be83d5aad6c0b52ed81",
+          "sha256": "8ef4095d37fd1fcdb1579d2dc105bda5532fc647e9272f298bb1e80763088e7b"
+        },
+        {
+          "path": "dist/niko283.js",
+          "sha": "60f395d029cc1eb2172f3a049d2e285199c47842",
+          "sha256": "33fc21cb028d9909909968c589f1d04bbba94210d722c538d6b7872e040109e1"
+        },
+        {
+          "path": "dist/niko284.js",
+          "sha": "7323d03f6172e9f8c829a0b693f38305822b2615",
+          "sha256": "9adbbdd51cfd83ff85346878d15134822d2be2eac599dc7820d6a29d244e5da0"
+        },
+        {
+          "path": "dist/reverse-ddt285.js",
+          "sha": "79342a0410455690728799aa2419048a84274ccb",
+          "sha256": "640fdc4b305f8bf1a4d5a816010bc660e2dc93fe361b2f1dfc4d01661d3c5fa2"
+        },
+        {
+          "path": "dist/legthrow-art286.js",
+          "sha": "a8f21658b2c0cc12cb156224f4bb99e3e1d8f7d1",
+          "sha256": "dea2a941bffdfd1a1426f99669fae6860998202be31e2ce818472ce58e3aa8a9"
+        },
+        {
+          "path": "dist/legthrow286.js",
+          "sha": "406f9eea56c0a3047b8ea64af192d37624269237",
+          "sha256": "579d2d265b6e095e50c95753ea995aae77c73cfa0ca2c30df21ab9f0870e1ccb"
+        },
+        {
+          "path": "dist/reverse-ddt-ui285.js",
+          "sha": "0c4f76e84532220abaa14513a706e2e45191a99a",
+          "sha256": "607c6155850210ca6fda1f7d8205250e61eec4867fddfa1d1e835f8ab860838b"
+        },
+        {
+          "path": "dist/legthrow-ui286.js",
+          "sha": "3a84e0c7dc63fa2956f83b3c82877ed0ca6b8d7d",
+          "sha256": "c81aac9f4132c8643739020bbb186943eea24c8375b53900f809fb872a793aa8"
+        }
+      ]
+    },
+    {
+      "feature": "hero-orion",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/orion205.js",
+          "sha": "b056346e457adb1b4ecfa9b640c63c4ac2f6a457",
+          "sha256": "3e38e624f3b2d8ce0888986a6f46093811e80d2a9468e6c186f1aa9bb5bc4fdd"
+        },
+        {
+          "path": "dist/orion-combat205.js",
+          "sha": "cdd5236f0c50527391b01357cc34a25c2ce2fa3c",
+          "sha256": "f87768495b4cf2f5f40ba4c22ac13cc39db6ae723b905b582b3bccfa42d1fe8d"
+        },
+        {
+          "path": "dist/orion-special205.js",
+          "sha": "9891b49487f4e706c3a93d39c37f96e199b16c94",
+          "sha256": "f3d0a8f6d2d852b402035fcf23608cdca216fdce6598bef2a5ee8ed288c7e9f1"
+        },
+        {
+          "path": "dist/orion-integration205.js",
+          "sha": "8f55fa0b1770b770d396b523eccc48fe3df1d927",
+          "sha256": "f09de24b6db5cb94448e40b061936092c027c52452d0308b97894b8c51e851c6"
+        },
+        {
+          "path": "dist/orion384.js",
+          "sha": "d4124bddf05c8f444cec1f10226ffb3e8ddf8a72",
+          "sha256": "941db75e5271293f1ad3f797e9d477d17374d22cdeb66a07a1923bc64aeac506"
+        },
+        {
+          "path": "dist/orion391.js",
+          "sha": "83c968a1023fecef8c29999d0fd76fd402af38dc",
+          "sha256": "4a6ff8b81d13021a7863049cbb64973cc73e124daa4c53525f7ae9111b3465a1"
+        }
+      ]
+    },
+    {
+      "feature": "shared-fighter-rendering",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/orion400.js",
+          "sha": "f939830ca59a044c573516f8a936fc4458963c1b",
+          "sha256": "bce7a0c6548e494741e6354622b6033836fe95925f7abea6107c16e648459201"
+        },
+        {
+          "path": "dist/orion391-data.js",
+          "sha": "0ba7e563d83920ecd9a1a97e725273bc224212ea",
+          "sha256": "f72e892c4438ae97a47b765f2615793c04b7c3650f6306c428d4b8dc04589ea1"
+        },
+        {
+          "path": "dist/forest-throw-view.js",
+          "sha": "952db5c64409cd88ca528b3891a2de2b956f644d",
+          "sha256": "85190dd7a82041f1ae0fd3ac029b5ca5980b0921564e6d0dc6f22eaeba354e0b"
+        },
+        {
+          "path": "dist/orion384-data.js",
+          "sha": "2e392d852586d0bd0f0a99d09ec5018b585866cb",
+          "sha256": "43673def019d02a762f30893e53dfd3a059c8d11101ed70be88ed4fbd3dffffb"
+        },
+        {
+          "path": "dist/reina-pheasant432-data.js",
+          "sha": "ca7ec4fd1bf63339dc79d199f5de9f6d67c73532",
+          "sha256": "bbecaf74bed38ecca1afe74b7ad16f9d75f793739a9aa2cae2c0dd2e76c0c691"
+        },
+        {
+          "path": "dist/reina-pheasant432.js",
+          "sha": "c4fdbb70c80e03f5d9157fc15dacb8a419e94f90",
+          "sha256": "e423d1046767950a2e024bf5cecba504eb6670587a9c105c539f07ae5229a87a"
+        },
+        {
+          "path": "dist/home433-seating.js",
+          "sha": "49a02179d48d6b4ff52114486d7e4e50658a809c",
+          "sha256": "f8bcaa4a87447f9340efaa0be40c23e4082dd0e96bb29c72e855a64b0b6917aa"
+        },
+        {
+          "path": "dist/home433-data.js",
+          "sha": "755b49de673feb249029df205e5e9cc831e1aedb",
+          "sha256": "8e48caad39bce7b4d98fe14db083b56ebe0964fff861f05d262632683bc5b138"
+        },
+        {
+          "path": "dist/home434-data.js",
+          "sha": "45eb49fd2b17b8dcb4c27f33e70a95f7fbdc7e20",
+          "sha256": "77e391ccbb6e7bf49cf18e94917965681be77750a4ff3add6da4ca41149361dc"
+        },
+        {
+          "path": "dist/home434-view.js",
+          "sha": "530256aa72a3569564bcb4c4d22e502ea2950448",
+          "sha256": "0f4dd4beebbaff077acd9e086d226db91672086a830752be3d26232d473a4ed0"
+        },
+        {
+          "path": "dist/nightshade-art344.js",
+          "sha": "1195de06d50536745b697a28a1f2114ee51234ed",
+          "sha256": "6ecd1abc6a12a516e7c38bca5a843bce3cbd92bab51a4e4e82ad6099cbf2da64"
+        },
+        {
+          "path": "dist/nightshade-view344.js",
+          "sha": "87c1cbc03ec1f03915a1460f4f749f8b2484ad29",
+          "sha256": "3f7765f80059399132fd9d93a379680ef15f321e44889222f863c88cf95f8124"
+        },
+        {
+          "path": "dist/nightshade-art349.js",
+          "sha": "a06775aff8e35b9a71d6226cfdd9cf75feaa53a8",
+          "sha256": "7296e9b310ca5ba81eb44e26dbf5694a229a9e574083eac534c2cf85b1d804ff"
+        },
+        {
+          "path": "dist/nightshade-blitz352-data.js",
+          "sha": "d0288c9520cfc5c07463c23abbcf64f0ba62f71c",
+          "sha256": "1287d0232817afcff35a575902651588e4539bac2ef4c2ce3d4e13554839471c"
+        },
+        {
+          "path": "dist/nightshade-fire348.js",
+          "sha": "5f5882f71f848d22644a548a9b920438540660e9",
+          "sha256": "30265e18cb0f0a65d1a72d5677b4857b403c09d66ccba0b58f6b9d048da957cc"
+        },
+        {
+          "path": "dist/orion-view391.js",
+          "sha": "d3434f7a19db9089daeddf5fbe51c8ebcb075ee3",
+          "sha256": "1524016fed1668f082439cc20ada800e401a90983b3c7891138c89d0241ebacd"
+        },
+        {
+          "path": "dist/recording-view400.js",
+          "sha": "f0f0c689b3ad2d06bb2b0ec53e1fdca52593247e",
+          "sha256": "aeffedf1c1e727c5e72bf8c57debc761fc08b71cf8ddd2bd50ae3472ee57598c"
+        },
+        {
+          "path": "dist/showstopper435-data.js",
+          "sha": "d23083ab65184f97b0593bc761734dd12def2a2e",
+          "sha256": "d6d61701ed02f555747e270618ecdac360c5b6595ed30f5e1d3ec5d96ab1a67d"
+        },
+        {
+          "path": "dist/showstopper437-data.js",
+          "sha": "211d8abe9c6d47d7e3e10cc1bfa117d4f241b5c8",
+          "sha256": "fec2be250fe1e2ed1035e81815a7678fd1c9c071e49055e77e5b72a26956630a"
+        },
+        {
+          "path": "dist/showstopper-view435.js",
+          "sha": "3209216a4dff48a57f68e107bb8d7a04d2ce6d35",
+          "sha256": "ad90cd0abf5b1a9b51ba661bb46fcdec1abd94d9142ec6ab3a21890ddf6301b5"
+        },
+        {
+          "path": "dist/showstopper-kip-view437.js",
+          "sha": "04b7356848c502754bee8818ba7a204149fbf291",
+          "sha256": "256ba3675eebbc16264d1d1176773a2237a2a4920aa45329dabca2defbbb4d12"
+        },
+        {
+          "path": "dist/showstopper-provocation-view438.js",
+          "sha": "1c2771c9d79d75335bf31746e84582f93b03b646",
+          "sha256": "e117a29bb95a108943c3afd6e32e86efa50e693200fc4bf1f67a347266012a7c"
+        },
+        {
+          "path": "dist/flint351-art.js",
+          "sha": "437e97e4143a15c9c527dbd6e21bfa4a338f42c1",
+          "sha256": "315055584c8ca2c27fec3cd2298839fed217ff76ddae8ad2c374bd17c2ed8937"
+        },
+        {
+          "path": "dist/jack-taylor-data.js",
+          "sha": "a225a664d667e52eb28ce3b920953ec0dbe05ae3",
+          "sha256": "67e71d108f58c4b8bbbccd3934260afdc2dccd08fea7bc4b45f7ce6c4be16148"
+        },
+        {
+          "path": "dist/jack-taylor-view.js",
+          "sha": "a5aa62deb798caa54fc0496d38a6ea3cd7bafe76",
+          "sha256": "ae10430b4fbb9eebc523606482b7985d7f4179638eeab345fd4fcb3c1b9c62d1"
+        },
+        {
+          "path": "dist/forest-downtown-art.js",
+          "sha": "f697eb0b52b2243f1f1eb1aec4092693a5087ea4",
+          "sha256": "a410746498dae22cd677405d974c4fd9f09450cb538494aed916a8e5b88d7b3c"
+        },
+        {
+          "path": "dist/flint350-art.js",
+          "sha": "0377fd996cc27ebddcc7accc1cc43ff59de14e66",
+          "sha256": "00ccb051caec78dc0a56846812426096e6ad71fd3a76624135fbe1126cd5d1fb"
+        },
+        {
+          "path": "dist/nova-tracksuit-data.js",
+          "sha": "559dba0627452abeb38543d057eb17b46824ad69",
+          "sha256": "a32d236c1d0473597bc792c1e5c0fcbafae375d12b4f150fd3c7847819a47ea4"
+        },
+        {
+          "path": "dist/nova-costume.js",
+          "sha": "3f4ebea75e03ead9ba5a8296863ba03c53c67486",
+          "sha256": "2a90cccee3c6b769f2845e8ca6e106f13637aca25a46bc3f86ff2f78c7e76cc7"
+        },
+        {
+          "path": "dist/reina-registration502.js",
+          "sha": "47e785cf8793022ffdeffe8822c792404e22dba8",
+          "sha256": "597552bc269c082502dcdf60b1c4b63eee682d30401880d9190de6c3c93be60a"
+        },
+        {
+          "path": "dist/reina-registration503.js",
+          "sha": "195a250a168eb38b268b822b38286ff54a6af97b",
+          "sha256": "52779876932f51ebd62b5ce20e0cc1f9b9d0d2a77fcd89bc713f2f9a550ad2bb"
+        }
+      ]
+    },
+    {
+      "feature": "hero-nightshade",
+      "owner": "limitlessvoyager1",
+      "modules": [
+        {
+          "path": "dist/nightshade251.js",
+          "sha": "aedbcc7971f39583bb97540b71c3aee0cd58494f",
+          "sha256": "aecc6c50bc5cebe74998d1fe00ee9fca6cfbd3b910cfa7f388e423af10928e5d"
+        },
+        {
+          "path": "dist/nightshade-gun-art255.js",
+          "sha": "e58ff36d90bc5c67a233396aba1e58f4690edae8",
+          "sha256": "66b05b8a881f94e04b9f2bccf12656b65ed61427e3f9a51f10f12cf5506552a5"
+        },
+        {
+          "path": "dist/nightshade-gun255.js",
+          "sha": "ca948e01581a9d7d45be248f54cbca29075539c4",
+          "sha256": "d638820b36daa249882df586927525a346b16dd80ea1aedfe52874ec8f866425"
+        },
+        {
+          "path": "dist/nightshade-ammo256.js",
+          "sha": "69f088b1c6392626d0ed3dc13a245fa55c31a8cf",
+          "sha256": "30f7c484723ff60cb7547da5670d75b911fae53279546d371b9d6be7808d8bcb"
+        },
+        {
+          "path": "dist/nightshade-ammo-profiles256.js",
+          "sha": "72ae38c569ee8bba1970cb3ff6778f686e9974f0",
+          "sha256": "244d92bbcea4cc2a18612b320ad100a76140d00560538c8b526c53d596fe8f4c"
+        },
+        {
+          "path": "dist/nightshade-melee-art257.js",
+          "sha": "4cb1c5dc61d5dc05593db4d79bd0f25110c2f309",
+          "sha256": "35e351c75f3c4b3c220b7aa073012a407957ace5227daad5ba0b9a14e1e8a58a"
+        },
+        {
+          "path": "dist/nightshade-melee257.js",
+          "sha": "593e4f578d0972278094408bdaccd672ca40c26b",
+          "sha256": "f4a7bdb363964047be27d0ae2ee8bd2ea69446dad357a08efd11e18791b08618"
+        },
+        {
+          "path": "dist/nightshade-grab-art258.js",
+          "sha": "21bbe8531e06005de166e07486f3fd5c071ae3b0",
+          "sha256": "d1c7e319f62807f31c6c3b613f7bdafad440fc7804ffdf3a2638d953c94833f4"
+        },
+        {
+          "path": "dist/nightshade-grabs258.js",
+          "sha": "a8b7ed1f6f2fff5fa8499578e14216a34a174875",
+          "sha256": "fa3d30ef1e2f2bb369bd42a58fff9e93259037b1dbd48b37076282feefb6800c"
+        },
+        {
+          "path": "dist/nightshade-special-art263.js",
+          "sha": "766a45cf666ad93993e0e3b3121c9b38b5acce6e",
+          "sha256": "7b31bf84ba902748d9cf94d5e1a039867ea22e4670d570baaa1762a7986dbb3b"
+        },
+        {
+          "path": "dist/nightshade-blitz276-data.js",
+          "sha": "29801d7d15bad3a66fb22d35c8c0174f55d885f0",
+          "sha256": "cc023fa14c6963b503d354e627f0d75668674ce8203e0a728f095c6422912a6b"
+        },
+        {
+          "path": "dist/nightshade-special263.js",
+          "sha": "d98ea8d6018e6032980c18bdd52442b01ae92c33",
+          "sha256": "b652e4bbe424c359028ea219e8f2d54e2f4acc17a8de7baffbf920606d89a65f"
+        },
+        {
+          "path": "dist/nightshade-counter-art264.js",
+          "sha": "df248cad26b82b3404dd031edb4039d49d0db9a7",
+          "sha256": "495b7760938c6facfb06a2e7a7ae0ca380d0c7c5a2e6ada5dd8960a73892b4b3"
+        },
+        {
+          "path": "dist/nightshade-counter264.js",
+          "sha": "89539645df839700c3e81abfde63daa0139cd83b",
+          "sha256": "b30ac1adab634b46b57c5ca25a3964f6f095d7dcd030fd788a39ac1ee3c3e3ec"
+        },
+        {
+          "path": "dist/nightshade267.js",
+          "sha": "a38463a3f9c2c59987ace855f0dd0fc43af545e5",
+          "sha256": "a9649d11af3133df6dff167d26ce8c46ced6433acdcbf741aa852de9c8f80e60"
+        },
+        {
+          "path": "dist/nightshade-weapon276-data.js",
+          "sha": "1050a84ba6494823a079e1845fd3b554376801b7",
+          "sha256": "35c642aae9cc4e380047df50b4c99e0c88109c468298db6d51766c58604f3964"
+        },
+        {
+          "path": "dist/nightshade276.js",
+          "sha": "2c51e34780dadfa476d60cf25ec00866dce121ab",
+          "sha256": "d85f71abfe18ea49ab2eb39ecd55978cc98a6286a68cd10c680e8572f5985bd6"
+        },
+        {
+          "path": "dist/nightshade-ammo-view256.js",
+          "sha": "38de7c949345e644a9c44cf9fb7c2afb15d5f4ed",
+          "sha256": "90107934470b7161a1a7c76d8add4b9b07db6a4b6bde41a968bb4ffdf1687a85"
+        },
+        {
+          "path": "dist/nightshade-finish350.js",
+          "sha": "eb31453e435265fb890c96971994d44a7dc078d8",
+          "sha256": "6f5f2e9ea33297167fe1d663ea95d63a529c58782d904cbd88f75bb06dcbe4d0"
+        },
+        {
+          "path": "dist/nightshade-audio348.js",
+          "sha": "15cbd4a3d5d96043af41e45389490f109b805a5b",
+          "sha256": "e83725deda2c349f782d6c5fa0b1327ff5b48177169b09f8cb3c0597542a5b7d"
+        }
+      ]
+    },
+    {
+      "feature": "broxton498",
+      "owner": "gameplay-and-visual-owner-review",
+      "modules": [
+        {
+          "path": "dist/arena-pin498-art.js",
+          "sha": "e209cfc8988fcec7c310ba411b795f645447dca5",
+          "sha256": "0b9b7973a465bdf329b195ad05be517188b8bc0eadbc1cafbfd41de9a522d780"
+        },
+        {
+          "path": "dist/broxton-necklace-view498.js",
+          "sha": "0d2d1bf46e38eb185ee2b6dad73ede9386e6ed05",
+          "sha256": "4b12b53f061c00d09eaf63e10b1dc4c88a4b956b6e6832b54d6ba9ecfe40c689"
+        }
+      ]
+    },
+    {
+      "feature": "repair497",
+      "owner": "gameplay-and-visual-owner-review",
+      "modules": [
+        {
+          "path": "dist/broxton-chokeslam497-data.js",
+          "sha": "0402b1c3cd51adf433e7fcc6f6449d7c7f5c0c48",
+          "sha256": "71294857e9a937676b8714a26bbef4514ab7f9b6f773dfb4507f8e4808e20382"
+        },
+        {
+          "path": "dist/grab-contact497-data.js",
+          "sha": "4d9ddd521abc9a51c74d3d74a482264bfcd0b9dc",
+          "sha256": "fb9d6127f77f58a09d026adda04b3e928ca13f640079296869629e29365949e9"
+        },
+        {
+          "path": "dist/broxton-view497.js",
+          "sha": "bff899eb049ff79f3c342c6ed3b23f2f1cb59db8",
+          "sha256": "06e2e91d1bb3adab89c37462bf296827de92112bd46b6feefab94e6eb7011396"
+        },
+        {
+          "path": "dist/grab-view497.js",
+          "sha": "6e3b83c0271384ad7584d75f10f553dce59871e8",
+          "sha256": "bcceb7f896fdb7bffcde61f20b1678398d294f2e710dfbe19380e1b9d130c1cf"
+        },
+        {
+          "path": "dist/broxton-chokeslam497-view.js",
+          "sha": "2219d814e8a1061508fe550d9da294b9bc4d35f6",
+          "sha256": "511f405a2d43c74f8292c816d890379bad879b4f9a7c8dc078e7fdd96a4f0337"
+        },
+        {
+          "path": "dist/enemy-feedback-view497.js",
+          "sha": "ab18db38b997b5c18ab79e642998a564b5b6315f",
+          "sha256": "2c142eb4a64980e329dee659eeb14a5331510d73e47aa4410fa2be42294fcf3b"
+        },
+        {
+          "path": "dist/enemy-feedback497.js",
+          "sha": "4f55b733c4a4467fb1c4b43a583d508364b15d27",
+          "sha256": "0efd0b9b166edd5d35234188d89e48bf2aed8aa4b4f70fd3ad6d44c2a5fea515"
+        },
+        {
+          "path": "dist/broxton497.js",
+          "sha": "3392858420f35c8572d8bd0ee4a6c804350ade23",
+          "sha256": "05b9cfe3d604eb4b47d9969990462e8072ef53d504c47e8b09d0ff715ff9d564"
+        }
+      ]
+    }
+  ],
+  "unmapped": [],
+  "priorOwnershipSHA256": "d0318e2800329248dd534b3a14989922b55425186860ac3006cec73752b5fb75"
+}

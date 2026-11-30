@@ -1,0 +1,6 @@
+function cleanFamily558(input,W,H){const src=input.data,queue=new Int32Array(W*H),seen=new Uint8Array(W*H);let head=0,tail=0,removed=0;const fringe=i=>src[i*4+3]&&((src[i*4]>220&&src[i*4+1]<65&&src[i*4+2]<65)||(src[i*4]>220&&src[i*4+1]>190&&src[i*4+2]<65));
+ function add(i){if(i<0||i>=W*H||seen[i]||src[i*4+3]&&!fringe(i))return;seen[i]=1;queue[tail++]=i;}
+ for(let x=0;x<W;x++){add(x);add((H-1)*W+x);}for(let y=0;y<H;y++){add(y*W);add(y*W+W-1);}while(head<tail){const i=queue[head++],x=i%W;if(fringe(i)){src[i*4+3]=0;removed++;}if(x)add(i-1);if(x<W-1)add(i+1);add(i-W);add(i+W);}removed+=cleanHeldSource554(input,W,H);return removed;
+}
+const familyCleanCache558=new Map();
+function familyTexture558(index){if(familyCleanCache558.has(index))return familyCleanCache558.get(index);const q=family543.marcus.frames[index],im=images543.marcus,cv=document.createElement('canvas');cv.width=q.rect[2];cv.height=q.rect[3];const c=cv.getContext('2d',{willReadFrequently:true});c.drawImage(im,...q.rect,0,0,cv.width,cv.height);const pixels=c.getImageData(0,0,cv.width,cv.height),removed=cleanFamily558(pixels,cv.width,cv.height);c.putImageData(pixels,0,0);const body={image:cv,x:q.x,y:q.y,w:q.w,h:q.h,removed};familyCleanCache558.set(index,body);return body;}

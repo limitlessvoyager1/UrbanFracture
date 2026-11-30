@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "qa394-reconciliation",
+  "description": "Reconcile five concurrent Reina continuity source changes from6f061586 with QA393 without overwriting either side. New598-JS source receipt; prior341/392 receipts remain immutable. Validate changed renderers and rebuild private playtest artifact.",
+  "files": [
+    "dist/combat-view248.js",
+    "dist/hook-ground275.js",
+    "dist/presentation-view275.js",
+    "dist/reina-view382.js",
+    "dist/reina-view383.js",
+    "tools/qa394/preserved.cjs",
+    "tools/qa394/preservation.json",
+    "tests/qa392-preservation.cjs"
+  ],
+  "features": [
+    "qa242"
+  ],
+  "entities": {
+    "characters": [
+      "reina"
+    ],
+    "moves": [
+      "hook",
+      "weapon-throw",
+      "run-kick",
+      "walk",
+      "run"
+    ],
+    "systems": [
+      "source-preservation",
+      "rendering"
+    ],
+    "levels": [
+      "all"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "performance": true,
+    "visual": true,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": []
+}

@@ -1,0 +1,9 @@
+# Yacht, Docks and Industrial District presentation repair
+
+User-authorized audit and private playtest repairs.42sections:2yacht,12Docks,16Industrial district sections and12plant floors. Preserve all assets and simulation/input/combat/AI from dc0fa422f9f21b3cd6c793417fd010ecfe45182b. Four presentation modules only. No merge.
+
+Uniform native aspect; opaque architectural ownership; no mirrored signs; common indoor floor strips, with all native hazards/machinery/doors drawn above the strips. Yacht uses native shared rain and snow behind transparent cabin art. Docks source-defined openings use cached source-pixel stencils so iron, warm lamps, machinery, posts and interior floor remain protected; exact RGB source assets unchanged. Lighting/weather rendering does not advance the world clock.
+
+Frozen industrial-rebuild original test remains unchanged and its new failure stays visible. Separate current adapter renders the camera checks through production environment background/foreground, preserving original entropy/opacity thresholds; the wind raster checks use the isolated pair of source chimneys in the woods atcamera500 so offscreen-emitter ingress cannot invert a whole-screen centroid. Original wind displacement, reduced-motion and all other assertions retained. Hash guard rejects changed frozen test. This is current-only fixture correction, not historical equivalence.
+
+New source-bound tests cover294hero starts,1008weather/time renders, frame/lamp/hook/post protection, native yacht snow, sheltered floor and deliberate bad overlap/mirror/stretch/full-box fixtures. Native scenes with fighter stubs and representative live gameplay do not certify every move, physical hardware, full campaign/save persistence, performance or artistic quality. Hard joins, source repetition and complex source skyline/baked-light limits still need owner review. Prior failed evidence, assets, tests and receipts remain intact.

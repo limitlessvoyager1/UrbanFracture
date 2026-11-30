@@ -1,0 +1,3 @@
+# Build585 authorized repair-candidate publication
+
+Deploy the exact verified583runtime/artwork with584review evidence over unchanged live577source. Preserve prior577fallback and atomic private-object activation. Two canonical Marcus PNGs retain exact bytes. All665entry modules must equal tested source and retain script order. Preserve audience;reuse existing private asset authorization without exposing credentials. No GitHub stack merge. Four legacy failures and remaining manual/artwork/hardware/performance holds stay visible;publication does not certify them. Unregistered grip draft remains excluded. Keep initial failed capture and frozen receipts.

@@ -1,0 +1,1 @@
+'use strict';const cp=require('child_process');for(const p of Object.keys(require('./fixture-pins.json')).filter(p=>p.startsWith('tests/'))){const r=cp.spawnSync(process.execPath,['tools/reina593/historical-fixture.cjs',p],{stdio:'inherit'});if(r.status){process.exitCode=r.status;break;}}
