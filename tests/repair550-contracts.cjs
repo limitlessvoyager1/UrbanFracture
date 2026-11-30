@@ -1,0 +1,4 @@
+const fs=require('fs'),A=require('assert/strict'),H=b=>require('crypto').createHash('sha256').update(b).digest('hex'),q=require('../qa/system242/contracts550.json'),catalog=require('../qa/system242/suites.json');
+A.equal(H(fs.readFileSync(q.priorReport)),q.priorReportSHA256);A.equal(q.gameCertified,false);
+for(const x of q.mappings){A.equal(H(fs.readFileSync(x.original)),x.originalSHA256);A.equal(H(fs.readFileSync(x.current)),x.currentSHA256);A.equal(H(fs.readFileSync(x.failedLog)),x.failedLogSHA256);A.deepEqual(catalog.suites.find(s=>s.id===x.id).command,x.command);const tampered=Buffer.concat([fs.readFileSync(x.original),Buffer.from('changed')]);A.notEqual(H(tampered),x.originalSHA256);}
+A.equal(q.mappings.length,2);console.log('PASS550 explicit current QA mappings, untouched originals and frozen failed logs; no waiver of game acceptance');

@@ -1,0 +1,37 @@
+{
+  "revision": "gunner505-paired-candidate-v1",
+  "status": "bounded provisional actual-Native QA; not release/all-enemy certification",
+  "runtimeAssets": "source-art/gunner505/runtime/assets/gunner505",
+  "browserAssets": "assets/gunner505",
+  "assetCount": 15,
+  "assetBytes": 5151066,
+  "pins": {
+    "tools/gunner505/browser-factory.js": "86397248fd61fbd40cc41c7156d87d17e2820b7d6a8eb994f3a1b53233c03bc7",
+    "tools/gunner505/view.cjs": "97b5dcf710c41a40bd55ce39f9d4d35509e374a0425925336a80c5d37c5fd2b5",
+    "tools/gunner505/proxy.cjs": "373c8960166e35c612d630a25f5321490cab11bb35874397c92f9c027d36317d",
+    "source-art/gunner505/runtime/registry.json": "0858af83b44be17c68a1e71c4e67b151bf2a741585f7ae61b32fa53795745dde",
+    "source-art/gunner505/runtime/lossless-receipts.json": "65feb00c76d059856b6d74379eba890da0e4989ed0b5640be9a71c09d9e29518"
+  },
+  "install": [
+    "Load browser-factory.js before the wrapper; root.Gunner505Factory.create is pure.",
+    "Fetch bytes and validate each encodedSHA256 and decoded width/height before setting frame.sourceBound. Set family.sourceBound and registry.sourceBound only after all assets pass.",
+    "Explicit provisional review activation belongs to root: source registry review flags remain false.",
+    "Supply exact ordinary identity predicates and actual World350 visualFighterScale * arena matrix, with Plane304 authored paint-proxy policy as load.cjs.",
+    "Register root.Gunner505View, then late S.draw uses api.gameFor(actor) or actual game global; if api.draw returns false call prior owner. Join decoded image readiness to S.ready.",
+    "Keep Native Gunner499 rollout false. Native505 exact API/revision/source gates enable only matching ready paired sources."
+  ],
+  "localQA": "load(r,{registryPath: absolute runtime/registry.json,localAssets:true,qaReviewOverride:true}); no new bootstrap. Actual installed proof: approach-proof.run(r,{registryPath: absolute installed descriptor,...}) production uses installed API only.",
+  "coverage": {
+    "enforcer": "standing4/ground-front2/release2/growl1/gait4/leap2; actual auto+maul first approach both facings technical pass, special fresh retest required after strict planning-only held handoff",
+    "thug": "root separate standing4 only; no ground or release; does not satisfy full auto readiness",
+    "others": "original173 fallback",
+    "177legs": "original Forest held body/weapon owner retained",
+    "rearGround": "pending second authored key; no registration"
+  },
+  "preservation": [
+    "Whole joint drawn once on dog after both Native shadows; victim body suppressed only for exact ready pair.",
+    "No victim translation; actual dog root must match source within <=2 world units.",
+    "All 15 runtime WebPs decode exactly to retained canonical PNG RGBA; no downsample.",
+    "growl import canonicalization changed only invisible RGB where alpha==0; all alpha bytes and positive-alpha RGBA preserved; original retained."
+  ]
+}

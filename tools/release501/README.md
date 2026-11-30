@@ -1,0 +1,11 @@
+# Staged495 defense release
+
+User authorized publishing Nightshade block/counters and compatible gameplay first, with artwork repairs retained and the GitHub stack unmerged. This is explicitly based on saved495 commit8f919ce7236a9595940048b6ed7fc1ba451a623a, not the abandoned496 pixel-art release. Numeric496 module filenames identify the original defense repair, not adoption of that abandoned build.
+
+`build.py` takes all original495 JavaScript from that immutable Git object, then overlays only the enumerated defense, Nightshade, UI and compatible enemy timing/feedback modules. No Broxton497 or new artwork provider is active. `selection.json` pins every selected source string, effective entry, revision and asset ledger. All1428 original assets remain byte-identical. Source artwork, candidate code and original failing evidence remain in the repository and retained full repair500 artifact.
+
+Run `verify.py <artifact>` before QA and packaging. It produces an external source-bank projection used by `test-source.cjs`. The QA-only projection presents the independently verified staged bank to existing tests. `run-native.cjs <test>` uses the published Native factory with its prerequisite lists filtered to the actual staged entry and original assertions unchanged. Neither shim is shipped. It is a bounded gameplay/render test, not the complete browser game loop or hardware certification.
+
+Checks observed: shared defense10/10, Nightshade6/6, compatible enemy feedback/AI7/7, simulated gamepad pass, grounded-settlement unit pass, Nightshade446 actual Canvas cases pass. Legacy charge141 and controller144 fail unchanged assertions and remain open. Full impact run, physical controller acceptance, full rendered move/art consistency, performance and owner certification remain open. Original art repairs and Broxton/Forest/Marcus candidates are deferred, not certified. No GitHub stack merge.
+
+`promote.py` retains the complete oversized repair500 artifact externally before placing this verified staged candidate in `out`. The source helper must push the exact tracked selection and package that output. Check actual archive size against the hosting service256MiB input cap, then use native private save/deploy; wait for a terminal deployment result before claiming live.

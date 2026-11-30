@@ -1,0 +1,204 @@
+TAP version 13
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/446
+ok 1 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/446
+  ---
+  duration_ms: 71.0277
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/470
+ok 2 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/470
+  ---
+  duration_ms: 27.9398
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/504
+ok 3 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/-1/504
+  ---
+  duration_ms: 25.26
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/446
+ok 4 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/446
+  ---
+  duration_ms: 23.6488
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/470
+ok 5 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/470
+  ---
+  duration_ms: 21.9274
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/504
+ok 6 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 30/1/504
+  ---
+  duration_ms: 19.9548
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/446
+ok 7 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/446
+  ---
+  duration_ms: 31.8173
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/470
+ok 8 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/470
+  ---
+  duration_ms: 31.6005
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/504
+not ok 9 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/-1/504
+  ---
+  duration_ms: 21.1191
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\Publish548\\.sites-checkout\\tests\\reina595-approach.cjs:3:79'
+  failureType: 'testCodeFailure'
+  error: 'existing Native rush budget {"hz":60,"dir":-1,"y":504,"f":23,"step":3.0669338540491826,"cap":3.066666666666667,"walk":1,"rush":true}'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\Publish548\.sites-checkout\tests\reina595-approach.cjs:3:359)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/446
+not ok 10 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/446
+  ---
+  duration_ms: 2.9259
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\Publish548\\.sites-checkout\\tests\\reina595-approach.cjs:3:79'
+  failureType: 'testCodeFailure'
+  error: 'existing Native rush budget {"hz":60,"dir":1,"y":446,"f":0,"step":3.0832036843055266,"cap":3.066666666666667,"walk":1,"rush":true}'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\Publish548\.sites-checkout\tests\reina595-approach.cjs:3:359)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/470
+not ok 11 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/470
+  ---
+  duration_ms: 1.8945
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\Publish548\\.sites-checkout\\tests\\reina595-approach.cjs:3:79'
+  failureType: 'testCodeFailure'
+  error: 'existing Native rush budget {"hz":60,"dir":1,"y":470,"f":0,"step":3.1293482599238174,"cap":3.066666666666667,"walk":1,"rush":true}'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\Publish548\.sites-checkout\tests\reina595-approach.cjs:3:359)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/504
+ok 12 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 60/1/504
+  ---
+  duration_ms: 34.2672
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/446
+ok 13 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/446
+  ---
+  duration_ms: 60.0665
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/470
+not ok 14 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/470
+  ---
+  duration_ms: 1.8802
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\Publish548\\.sites-checkout\\tests\\reina595-approach.cjs:3:79'
+  failureType: 'testCodeFailure'
+  error: 'existing Native rush budget {"hz":120,"dir":-1,"y":470,"f":0,"step":1.5710202093524566,"cap":1.5333333333333334,"walk":1,"rush":true}'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\Publish548\.sites-checkout\tests\reina595-approach.cjs:3:359)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/504
+ok 15 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/-1/504
+  ---
+  duration_ms: 59.3419
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/446
+ok 16 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/446
+  ---
+  duration_ms: 61.9053
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/470
+ok 17 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/470
+  ---
+  duration_ms: 61.0112
+  type: 'test'
+  ...
+# Subtest: 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/504
+not ok 18 - 595 primary Marcus approaches beside grounded Reina without an accelerated step or shuffling 120/1/504
+  ---
+  duration_ms: 2.3534
+  type: 'test'
+  location: 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\Publish548\\.sites-checkout\\tests\\reina595-approach.cjs:3:79'
+  failureType: 'testCodeFailure'
+  error: 'existing Native rush budget {"hz":120,"dir":1,"y":504,"f":0,"step":1.5575031674217772,"cap":1.5333333333333334,"walk":1,"rush":true}'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\Publish548\.sites-checkout\tests\reina595-approach.cjs:3:359)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 595 free primary must approach before waiting; support wait and protected primary recovery are preserved
+ok 19 - 595 free primary must approach before waiting; support wait and protected primary recovery are preserved
+  ---
+  duration_ms: 1.1974
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 14
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 942.4842

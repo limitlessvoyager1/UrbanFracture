@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "feastfleet-economy396",
+  "description": "Retune wallet loot and propose a premium FeastFleet price ladder with unchanged PromptDrop prices.",
+  "acceptanceScope": "game-change",
+  "files": [
+    "dist/downtown360.html",
+    "dist/feastfleet-economy396.js",
+    "dist/index.html",
+    "qa/system242/changes/feastfleet-economy396.json",
+    "qa/system242/features.json",
+    "qa/system242/suites.json",
+    "reports396/FEASTFLEET-ECONOMY.md",
+    "reports396/economy-before.json",
+    "reports396/economy-candidate.json",
+    "reports396/package-verification.json",
+    "reports396/qa-results.json",
+    "tests/feastfleet-economy396.cjs",
+    "tests/qa392-preservation.cjs",
+    "tools/feastfleet/economy.cjs"
+  ],
+  "features": ["qa242", "weapons-resources", "shared-fighter-rendering"],
+  "entities": {
+    "characters": ["all-fighters"],
+    "moves": ["all-rendered-actions"],
+    "systems": ["weapons-resources", "fighter-rendering", "asset-loading"],
+    "levels": ["all", "downtown", "financial", "chinatown", "industrial"]
+  },
+  "newContent": [
+    {
+      "id": "feastfleet-economy396",
+      "type": "mechanic",
+      "spec": "reports396/FEASTFLEET-ECONOMY.md",
+      "suites": ["feastfleet-economy396"],
+      "visualScenarios": ["wallet-find-and-breakable-pickup"]
+    }
+  ],
+  "risks": {
+    "performance": true,
+    "visual": true,
+    "physicalController": false,
+    "majorIntegration": false
+  },
+  "issues": []
+}

@@ -1,0 +1,1 @@
+const fs=require('fs');for(const p of ['tools/reina574/native.cjs','tools/reina574/ai.cjs','tests/reap574-native-events.cjs']){let s=fs.readFileSync(p,'utf8').replaceAll('publish573','publish574').replaceAll('reina573','reina574').replaceAll('reports573','reports574');fs.writeFileSync(p,s);}

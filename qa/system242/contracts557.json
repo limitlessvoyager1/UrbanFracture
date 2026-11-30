@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "scope": "QA-only current-source preservation bridges; not game certification",
+  "priorReport": "reports242/runs/20261128T115458892Z-09f54592/report.json",
+  "priorReportSHA256": "2fd9b9ce5da05d25e5243c2df7811c60ac0358fb594c9cd9149928d8aa9c66cc",
+  "mappings": [
+    {
+      "id": "repair550-installed",
+      "previousCommand": [
+        "node",
+        "tests/repair550-installed.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/repair557-550-installed.cjs"
+      ],
+      "original": "tests/repair550-installed.cjs",
+      "originalSHA256": "4293e8438f090f6a0e61000e1865d3ffd00912b52e0d5bae30a7114153d6e367",
+      "originalLFSHA256": "4293e8438f090f6a0e61000e1865d3ffd00912b52e0d5bae30a7114153d6e367",
+      "current": "tests/repair557-550-installed.cjs",
+      "currentLFSHA256": "416487fa715394f7b45ccc24dbfdc2459d7a7357dd12012f05e8c0270ef4badc",
+      "failedLog": "reports242/runs/20261128T115458892Z-09f54592/logs/repair550-installed.log",
+      "failedLogSHA256": "bf8181550623a1a5aac23bee61124d7dcfd5a80f13a59bcc0d823bc9908e6884",
+      "reason": "Versioned current-source render/delivery/registry contract; all original assertions retained except explicit current evidence paths/counts and recorded prior550/516 mappings. No old receipt rewritten."
+    },
+    {
+      "id": "repair551-installed",
+      "previousCommand": [
+        "node",
+        "--test",
+        "tests/repair551-installed.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/repair557-551-installed.cjs"
+      ],
+      "original": "tests/repair551-installed.cjs",
+      "originalSHA256": "7d8843a23711091e9b46b71649b698df79251e060a3f5a0a4cf3cac778f40983",
+      "originalLFSHA256": "7d8843a23711091e9b46b71649b698df79251e060a3f5a0a4cf3cac778f40983",
+      "current": "tests/repair557-551-installed.cjs",
+      "currentLFSHA256": "73c2f315d6a46e4ced6d09660624466e825a6edebe61f67dc439e9c1fc75ea0c",
+      "failedLog": "reports242/runs/20261128T115458892Z-09f54592/logs/repair551-installed.log",
+      "failedLogSHA256": "550ece5b73e144afc0e04d9a7436e32403f28600e2ef0f062aaf7fb18e63d894",
+      "reason": "Versioned current-source render/delivery/registry contract; all original assertions retained except explicit current evidence paths/counts and recorded prior550/516 mappings. No old receipt rewritten."
+    },
+    {
+      "id": "repair552-installed",
+      "previousCommand": [
+        "node",
+        "--test",
+        "tests/repair552-installed.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/repair557-552-installed.cjs"
+      ],
+      "original": "tests/repair552-installed.cjs",
+      "originalSHA256": "e05400cfca8897a46da0be4ccd95af4d24f6e192a1b9287e33f5471ba34e069b",
+      "originalLFSHA256": "e05400cfca8897a46da0be4ccd95af4d24f6e192a1b9287e33f5471ba34e069b",
+      "current": "tests/repair557-552-installed.cjs",
+      "currentLFSHA256": "98971b2ded378ea91992af12eda8df12204bf3da9aefe3b2533e92d76173b248",
+      "failedLog": "reports242/runs/20261128T115458892Z-09f54592/logs/repair552-installed.log",
+      "failedLogSHA256": "5061b2f075db3e7f933c02deb8bd9b610c4a0be1aa5ad719254d7e829fec6f7b",
+      "reason": "Versioned current-source render/delivery/registry contract; all original assertions retained except explicit current evidence paths/counts and recorded prior550/516 mappings. No old receipt rewritten."
+    },
+    {
+      "id": "repair554-installed",
+      "previousCommand": [
+        "node",
+        "tests/repair554-installed.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/repair557-554-installed.cjs"
+      ],
+      "original": "tests/repair554-installed.cjs",
+      "originalSHA256": "fdb5e85fc74d289d3518632381eba70fa3a5b1ed5885cfb538d5b18c88cdcc59",
+      "originalLFSHA256": "fdb5e85fc74d289d3518632381eba70fa3a5b1ed5885cfb538d5b18c88cdcc59",
+      "current": "tests/repair557-554-installed.cjs",
+      "currentLFSHA256": "015532db52aea5b8891ed701239cbbc20d47feb7270c09c5c0febce54383910f",
+      "failedLog": "reports242/runs/20261128T115458892Z-09f54592/logs/repair554-installed.log",
+      "failedLogSHA256": "59ebb8e24205512c3ea58ebb2c9ab0919850e89ca852aa7cef724b67fab70812",
+      "reason": "Versioned current-source render/delivery/registry contract; all original assertions retained except explicit current evidence paths/counts and recorded prior550/516 mappings. No old receipt rewritten."
+    },
+    {
+      "id": "weather555-delivery",
+      "previousCommand": [
+        "node",
+        "tools/repair555/worker-test.mjs"
+      ],
+      "command": [
+        "node",
+        "tools/repair557/worker-test.mjs"
+      ],
+      "original": "tools/repair555/worker-test.mjs",
+      "originalSHA256": "e799ec7b7074f1cf5b53d17c8b85360786b622cf22e45d1b96ac0092b9203041",
+      "originalLFSHA256": "04df49e29792709806b15cb9088bfa5a604acb0c4db83d3490390dad9cf0df2e",
+      "current": "tools/repair557/worker-test.mjs",
+      "currentLFSHA256": "46678fd2ea61f6782c845f2f438e62f4bc12f36615ad05c5ca94794ab66fe1ea",
+      "failedLog": "reports242/runs/20261128T115458892Z-09f54592/logs/weather555-delivery.log",
+      "failedLogSHA256": "f32b43783e62cf54b8b0e2b34aa3785b4c2535f52cb68594f68fadfb5241b3bd",
+      "reason": "Versioned current-source render/delivery/registry contract; all original assertions retained except explicit current evidence paths/counts and recorded prior550/516 mappings. No old receipt rewritten."
+    },
+    {
+      "id": "repair556-delivery",
+      "previousCommand": [
+        "node",
+        "tools/repair556/worker-test.mjs"
+      ],
+      "command": [
+        "node",
+        "tools/repair557/worker-test.mjs"
+      ],
+      "original": "tools/repair556/worker-test.mjs",
+      "originalSHA256": "295798711c920190b1b4e12278c0167336f7ff26c57053aa750c421eaaec3e7d",
+      "originalLFSHA256": "295798711c920190b1b4e12278c0167336f7ff26c57053aa750c421eaaec3e7d",
+      "current": "tools/repair557/worker-test.mjs",
+      "currentLFSHA256": "46678fd2ea61f6782c845f2f438e62f4bc12f36615ad05c5ca94794ab66fe1ea",
+      "failedLog": "reports242/runs/20261128T115458892Z-09f54592/logs/repair556-delivery.log",
+      "failedLogSHA256": "0c516d6a0aba2090d9826f283bfdc72aec462182e38968b6730d3b6ec8a6fd17",
+      "reason": "Versioned current-source render/delivery/registry contract; all original assertions retained except explicit current evidence paths/counts and recorded prior550/516 mappings. No old receipt rewritten."
+    },
+    {
+      "id": "repair556-render",
+      "previousCommand": [
+        "node",
+        "tests/repair556-render.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/repair557-556-render.cjs"
+      ],
+      "original": "tests/repair556-render.cjs",
+      "originalSHA256": "812858a273632e965f61b1d2b4ee8965c76621780bfacc4b087a2c77ab6d3246",
+      "originalLFSHA256": "812858a273632e965f61b1d2b4ee8965c76621780bfacc4b087a2c77ab6d3246",
+      "current": "tests/repair557-556-render.cjs",
+      "currentLFSHA256": "68aafc13bc56d6d344f0264e9c12b7817fe0ebea2e0330d9e662417437a5c402",
+      "failedLog": "reports242/runs/20261128T115458892Z-09f54592/logs/repair556-render.log",
+      "failedLogSHA256": "2a9ef8b3cb20c6dab231b7abded20c57134ef71dbb8e7c3157a1e6df5c65c7d5",
+      "reason": "Versioned current-source render/delivery/registry contract; all original assertions retained except explicit current evidence paths/counts and recorded prior550/516 mappings. No old receipt rewritten."
+    },
+    {
+      "id": "qa500-registry",
+      "previousCommand": [
+        "node",
+        "--test",
+        "tools/qa500/registry.test.cjs"
+      ],
+      "command": [
+        "node",
+        "tests/registry557.cjs"
+      ],
+      "original": "tools/qa500/registry.test.cjs",
+      "originalSHA256": "ec38495a61b540a9bdfd2485fbb8ada68812486ca339d263814c0f6e442582de",
+      "originalLFSHA256": "56c53cef204bda241c77d91fda86d0f657fb68c99413a1ce96a8e60a8c73aa43",
+      "current": "tests/registry557.cjs",
+      "currentLFSHA256": "fe62f0c5a8e72c6ca1127185ba327c5f95a20087356bbb6fbae0e45b8f8d5268",
+      "failedLog": "reports242/runs/20261128T115458892Z-09f54592/logs/qa500-registry.log",
+      "failedLogSHA256": "5f59c1c57f4e034f07a98cb7c18716cf42ae00aba4f55b6e2cdc0343e91392cf",
+      "reason": "Versioned current-source render/delivery/registry contract; all original assertions retained except explicit current evidence paths/counts and recorded prior550/516 mappings. No old receipt rewritten."
+    }
+  ],
+  "gameCertified": false,
+  "ownerEvidence": "pending"
+}

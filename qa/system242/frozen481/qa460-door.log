@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: only the service doorway presentation changes 528,446
+    at C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa460-door.cjs:10:665 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

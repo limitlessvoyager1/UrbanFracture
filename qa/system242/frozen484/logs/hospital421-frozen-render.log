@@ -1,0 +1,14 @@
+PASS Hospital all 26 Scene Select starts, isolated practice wings, bridge and garage service stairs, native bank arrival and session continuity
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+18 !== 19
+
+    at rendering (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\hospital-rebuild.cjs:81:10)
+    at async C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\hospital-rebuild.cjs:161:46 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 18,
+  expected: 19,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

@@ -1,0 +1,19 @@
+'use strict';const A=require('assert/strict'),fs=require('fs'),{load}=require('../tools/qa242/runtime.cjs');let checks=0;function ok(v,m){checks++;A.ok(v,m);}
+function make(hero='reina'){const{N}=load(434),g=new N.Brawler();g.selectHero(hero);g.homeVisit327={mission:'434'};g.homeOffer327={key:'434'};N.Home338.begin(g);return{N,g,H:N.Home338};}
+function go(g,H,x,y){for(let i=0;i<2400;i++){let dx=x-g.player.x,dy=y-g.player.y;if(Math.hypot(dx,dy)<3)return;H.step(g,1/60,{left:dx< -1,right:dx>1,up:dy< -1,down:dy>1});}throw Error('Unreachable '+x+','+y+' actual '+g.player.x+','+g.player.y+' '+g.homeNav338.blocked);}
+const heroes=['reina','broxton','nova','orion','forest','nightshade','niko'];
+for(const hero of heroes){const{N,g,H}=make(hero),p=g.player,s=g.homeNav338;s.area='interior';const hp=p.hp,energy=p.defense;
+ Object.assign(p,{x:2440,y:915});go(g,H,2440,1015);go(g,H,900,1015);go(g,H,900,925);
+ ok(H.near(g)?.id==='lounge-sofa','physical sofa approach '+hero);H.interact(g);N.HomeObjects339.act(g,'sit');for(let i=0;i<180;i++)H.step(g,1/60,{});ok(s.seat339?.phase==='seated','sofa lowering completes');ok(Math.abs(p.y-905)<.1,'feet placed at sofa floor');
+ const at=[p.x,p.y];for(let i=0;i<60;i++)H.step(g,1/60,{right:true,run:true});ok(p.x===at[0]&&p.y===at[1],'seated run is suppressed');N.HomeObjects339.act(g,'stand');for(let i=0;i<90;i++)H.step(g,1/60,{});N.HomeObjects339.close(g);ok(!s.seat339&&p.y===925,'stand returns to walkable floor');
+ go(g,H,1100,950);for(let i=0;i<120;i++)H.step(g,1/60,{up:true});ok(p.y>900&&s.blocked==='coffee-table','coffee table prevents upper-floor walking');
+ go(g,H,1100,1015);go(g,H,2670,1015);for(let i=0;i<450&&s.floor!==1;i++){H.step(g,1/60,{up:true,left:s.stair!=null&&i%2===0,right:s.stair!=null&&i%2!==0,run:true});if(s.stair!=null){const point=N.Home434.stairPoint(s.stair);ok(Math.abs(p.x-point.x)<1e-8&&Math.abs(p.y-point.y)<1e-8,'foot follows calibrated tread path');ok(!p.running,'stairs do not use level-ground running');}}
+ ok(s.floor===1,'stairs connect to upper floor');go(g,H,2555,460);go(g,H,2555,421);ok(H.interact(g)&&s.area==='balcony','bedroom door enters balcony');
+ go(g,H,720,735);ok(H.near(g)?.id==='balcony-chair','chair reached on floor');ok(H.interact(g),'chair approach starts');for(let i=0;i<120;i++)H.step(g,1/60,{});ok(s.chair434?.phase==='seated'&&s.chair434.progress===1,'lounge reaches reclined state');
+ let elapsed=s.elapsed;for(let i=0;i<60;i++)H.step(g,1/60,{left:true,run:true});ok(s.elapsed>elapsed&&s.chair434.progress===1&&p.x===720,'time remains active while lounging');ok(H.interact(g),'stand begins');for(let i=0;i<120;i++)H.step(g,1/60,{});ok(!s.chair434&&!s.balconySeat433&&!H.collision(g,p.x,p.y),'stand ends on valid floor');
+ go(g,H,470,735);for(let i=0;i<240;i++)H.step(g,1/60,{up:true,run:true});ok(p.y>=633+H.radius(p)*.6,'feet remain below rear deck edge');go(g,H,470,735);go(g,H,116,735);go(g,H,116,716);ok(H.interact(g)&&s.area==='interior','physical return to bedroom');
+ ok(p.hp===hp&&p.defense===energy,'seats/running do not grant or spend resources');
+}
+{const{g,H}=make(),p=g.player,start=p.x;for(let i=0;i<60;i++)H.step(g,1/60,{right:true});const walk=p.x-start;Object.assign(p,{x:start,y:760});for(let i=0;i<60;i++)H.step(g,1/60,{right:true,run:true});ok(Math.abs(walk-185)<.01,'faster home walk is185');ok(Math.abs(p.x-start-300)<.01&&p.running,'run is300 and has its own pose state');H.step(g,1/60,{});ok(!p.running&&!p.walk,'release stops without idle drift');}
+fs.mkdirSync('reports434',{recursive:true});fs.writeFileSync('reports434/navigation-checks.json',JSON.stringify({passed:true,checks,heroes,physicalController:'not tested'},null,2));console.log('PASS434',checks,'physical routes, sofa/lounge transitions, tread registration, floor edges, walk/run and resources');
+module.exports={go,make};

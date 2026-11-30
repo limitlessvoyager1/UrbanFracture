@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+4 !== 10
+
+    at renderRoute (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout/tests/route74-rebuild.cjs:114:10)
+    at async fixture (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\routes444\fixture.cjs:4:124)
+    at async C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\routes444.cjs:8:11 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 4,
+  expected: 10,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

@@ -1,0 +1,21 @@
+const fs=require('fs'),path=require('path'),vm=require('vm');
+const file=path.join(__dirname,'phone323-ui.cjs');
+let code=fs.readFileSync(file,'utf8');
+code=code.replace("const body=doc.body.children.find", "Object.defineProperty(El.prototype,'firstChild',{get(){return this.children[0];}});\nconst body=doc.body.children.find");
+code=code.replace('class CombatAudio','Object.assign(sb,{setTimeout});class CombatAudio');
+code+=`\nF.close();run('started=false;paused=false;game.playing=false;');titlePhone.click();
+sb.Environment217.update({timeFormat:'12'});
+const beforeForecast=JSON.stringify(g.environment156.reproduction());
+ok(F.render('weather'),'Weather app opens at title');
+eq(F.screen,'weather','Weather screen selected');
+eq(JSON.stringify(g.environment156.reproduction()),beforeForecast,'phone forecast leaves world untouched');
+ok(body.querySelector('[data-content]').children.some(e=>e.textContent?.includes('Preparing')),'calculation returns control with a loading state');
+let weatherTable;const deadline556=Date.now()+30000;while(!(weatherTable=body.querySelector('[data-content]').children.find(e=>e.tag==='table'))){if(Date.now()>deadline556)throw Error('Forecast timed out');await new Promise(done=>setTimeout(done,1));}
+F.key({key:'ArrowDown',preventDefault(){}});eq(body.querySelector('[data-content]').scrollTop,180,'D-pad/down scrolls hourly forecast');
+ok(weatherTable,'hourly forecast is a semantic table');
+eq(weatherTable.children[1].children.length,24,'all 24 in-game hourly rows visible');
+ok(/ AM| PM/.test(weatherTable.children[1].children[0].firstChild.textContent),'forecast uses the shared clock format');
+ok(body.querySelectorAll('button').some(e=>e.textContent==='Refresh forecast'),'refresh control');
+F.back();eq(F.screen,'home','Weather returns to app grid');F.close();
+console.log('PASS555 Weather app forecast UI, 24 rows, immutable clock and navigation');\n`;
+const mod={exports:{}},AsyncFunction=Object.getPrototypeOf(async function(){}).constructor;new AsyncFunction('require','module','exports','__dirname','__filename','setTimeout',code)(require,mod,mod.exports,__dirname,file,setTimeout).catch(e=>{console.error(e);process.exitCode=1;});

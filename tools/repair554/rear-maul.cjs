@@ -1,0 +1,3 @@
+const fs=require('fs'),A=require('assert/strict');exports.run=async function(r){
+const report=await require('../repair552/maul-installed.cjs').run(r,{production:true,registryPath:'source-art/repair554/registry554.json',outDir:'reports554/reviewed/rear-maul',types:['thug'],modes:['maulRear'],rates:[30,60,120],captureFPS:12});
+A.equal(report.skipped.length,0);A.equal(report.tasks.length,6);A(report.rows.every(q=>q.nativePreserved&&q.rngPreserved&&!q.controlledDogPlacement));const sources=new Set(report.rows.map(q=>q.frame).filter(Boolean));for(let i=0;i<4;i++)A(sources.has('assets/gunner505/marcus-rear-ground-'+i+'.webp'),'actual new rear frame '+i);console.log('PASS554 six Native rear-grounded Marcus mauls, all four sources, both facings');};

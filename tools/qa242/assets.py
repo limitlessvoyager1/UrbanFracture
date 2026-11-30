@@ -10,7 +10,7 @@ def inventory():
     for p in sorted((ROOT/'dist/assets').rglob('*')):
         if p.suffix.lower() not in ['.png','.webp','.jpg','.jpeg']: continue
         with Image.open(p) as im:
-            rows.append(dict(path=str(p.relative_to(ROOT)),sha256=sha(p),width=im.width,height=im.height,status='retained-unreviewed'))
+            rows.append(dict(path=p.relative_to(ROOT).as_posix(),sha256=sha(p),width=im.width,height=im.height,status='retained-unreviewed'))
     return rows
 
 def run():

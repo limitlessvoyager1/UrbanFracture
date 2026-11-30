@@ -1,0 +1,31 @@
+PASS460 all gameplay/art bytes preserved; only bounded doorway drawing changed; negative edits rejected
+HISTORICAL484 doorway-only commit checked against its authentic immediate parent 9e56a294ced6620fe63ed3a3c8874837b89dc2f7; original older-base failure retained separately. Current source is independently pinned.
+node:assert:150
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: QA-only production/art changed: dist/animation169.html
++ actual - expected
+
++ '39b7e7541121c71b156db7f5c36c1004ab67cfa5282b42803abcae9ac447e12e'
+- 'ccf4a448209a58d915145e7348e6f086c6cb844100223c77c38582aa7f5e332f'
+
+    at Object.verify (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa484\preserved.cjs:1:759)
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa484\door-history.cjs:14:28)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '39b7e7541121c71b156db7f5c36c1004ab67cfa5282b42803abcae9ac447e12e',
+  expected: 'ccf4a448209a58d915145e7348e6f086c6cb844100223c77c38582aa7f5e332f',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.21.0

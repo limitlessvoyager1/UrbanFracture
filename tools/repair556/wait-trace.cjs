@@ -1,0 +1,8 @@
+const fs=require('fs'),{load}=require('../publish516/published-runtime.cjs');const out=[];
+for(const hz of[30,60,120]){const {N}=load(556),g=new N.Brawler();g.selectHero('niko');Object.assign(g,{playing:true,downtown345:true,pending:[],props:[],enemies:[]});Object.assign(g.player,{x:400,y:470,inv:9999});
+for(const [i,type]of ['thug','knifeThug','enforcer','biker'].entries()){const e=N.actor(type,490+i*30,470+(i%2)*13);Object.assign(e,{activeAt:0,cd:0,inv:0,wakeInv:0});g.enemies.push(e);}
+g.knockDown(g.player,1,2,false);const events={};let idleFoot=0,moving=0,wait=0,small=0,maxBudget=0,maxCommitments=0;const moves=new Set();
+for(let i=0;i<hz*5;i++){const before=new Map(g.enemies.map(e=>[e,{x:e.x,y:e.y,phase:e.walkPhase||0}]));g.tick(1/hz,{});const locked=!!g.player.down||N.Defense496.wakePending(g);const pressure=N.Director148.pressure(g);maxBudget=Math.max(maxBudget,pressure.reserved);maxCommitments=Math.max(maxCommitments,pressure.rows.length);
+for(const e of g.enemies){if(e.type==='thug'&&e.act)moves.add(e.act.name);const b=before.get(e),d=Math.hypot(e.x-b.x,e.y-b.y);if(locked&&!e.act&&!e.down&&!e.flight&&!e.stun&&!e.heldBy){wait++;if(e.walk){moving++;if(d<1e-5)idleFoot++;if(d<.5)small++;}events[e.type]??={moving:0,idleFoot:0};if(e.walk)events[e.type].moving++;if(e.walk&&d<1e-5)events[e.type].idleFoot++;}}
+}out.push({hz,wait,moving,idleFoot,small,events,maxBudget,maxCommitments,marcusMoves:[...moves]});}
+fs.mkdirSync('reports556',{recursive:true});fs.writeFileSync('reports556/'+(process.argv[2]||'wait-before')+'.json',JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify(out));

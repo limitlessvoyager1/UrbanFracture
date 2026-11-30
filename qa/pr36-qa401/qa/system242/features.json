@@ -1,0 +1,1248 @@
+{
+  "schema": 1,
+  "coverage": "pilot",
+  "mandatorySmoke": [
+    "source-integrity",
+    "current-runtime-certification",
+    "validator-self-tests",
+    "qa242-integrity",
+    "qa242-release-integrity",
+    "qa242-policy",
+    "direct-start-director-admission",
+    "hitstun-eligibility",
+    "knockdown-admission",
+    "post-hit-reassessment",
+    "gamepad-current",
+    "controller157-current",
+    "qa242-pilot"
+  ],
+  "features": [
+    {
+      "id": "qa242",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "AGENTS.md",
+        "QA242-POLICY.md",
+        "QA242-ARCHITECTURE.md",
+        "QA242-RUNBOOK.md",
+        "QA242-STYLE-BIBLE.md",
+        ".github/**",
+        "qa/**",
+        "tools/qa242/**",
+        "tests/**"
+      ],
+      "entities": {
+        "characters": [],
+        "moves": [],
+        "systems": [
+          "qa242"
+        ],
+        "levels": []
+      },
+      "dependsOn": [],
+      "suites": [
+        "qa242-policy",
+        "qa242-integrity",
+        "qa242-release-integrity",
+        "validator-self-tests",
+        "qa242-pilot",
+        "qa242-recovered-history",
+        "qa242-preservation401"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": false,
+      "specs": [
+        "QA242-POLICY.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "shared-combat-admission",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/attack297.js",
+        "dist/balance48.js",
+        "dist/balance49.js",
+        "dist/charge130.js",
+        "dist/combat-audio.js",
+        "dist/combat-quality169.js",
+        "dist/combat134.js",
+        "dist/combat200.js",
+        "dist/combat269.js",
+        "dist/combat274.js",
+        "dist/combo-confirm129.js",
+        "dist/contact302.js",
+        "dist/continuity296.js",
+        "dist/core.js",
+        "dist/counters.js",
+        "dist/counters248.js",
+        "dist/crowd303.js",
+        "dist/director148.js",
+        "dist/encounter-config222.js",
+        "dist/encounter222.js",
+        "dist/encounters.js",
+        "dist/grab198.js",
+        "dist/grab223.js",
+        "dist/grapple-recovery119.js",
+        "dist/grapples301.js",
+        "dist/grip124.js",
+        "dist/hook-ground275.js",
+        "dist/input226.js",
+        "dist/knockdowns299.js",
+        "dist/locomotion127.js",
+        "dist/open-cue62.js",
+        "dist/paired-motion.js",
+        "dist/plane304.js",
+        "dist/powerbomb136.js",
+        "dist/pressure101.js",
+        "dist/quality167.js",
+        "dist/reactions298.js",
+        "dist/repair259.js",
+        "dist/repair262-data.js",
+        "dist/repair277-data.js",
+        "dist/repairs330.js",
+        "dist/repairs337.js",
+        "dist/stabilization241.js",
+        "dist/stabilize143.js",
+        "dist/support370.js"
+      ],
+      "entities": {
+        "characters": [
+          "all-fighters"
+        ],
+        "moves": [
+          "all-native-actions"
+        ],
+        "systems": [
+          "action-admission",
+          "hit-reactions",
+          "director"
+        ],
+        "levels": [
+          "all-combat-scenes"
+        ]
+      },
+      "dependsOn": [
+        "qa242",
+        "weapons-resources",
+        "npc-combat"
+      ],
+      "suites": [
+        "direct-start-director-admission",
+        "hitstun-eligibility",
+        "knockdown-admission",
+        "post-hit-reassessment",
+        "support370-current"
+      ],
+      "visualScenarios": [
+        "combat-start-active-recovery"
+      ],
+      "performanceRisk": true,
+      "specs": [
+        "AGENTS.md",
+        "COMBAT_REPAIR_LOG.md",
+        "qa/system242/PRODUCTION-COVERAGE.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "shared-fighter-rendering",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/sprite-data.js",
+        "dist/frankie-data.js",
+        "dist/walk-data.js",
+        "dist/recovery-data.js",
+        "dist/reina-tech-data.js",
+        "dist/throw-tech-data.js",
+        "dist/spin-combat-data.js",
+        "dist/mobility-data.js",
+        "dist/refined-data.js",
+        "dist/run-data.js",
+        "dist/anti-air-data.js",
+        "dist/new-combat-data.js",
+        "dist/kevin-brick-data.js",
+        "dist/recovery-taser-data.js",
+        "dist/build22-data.js",
+        "dist/grab-air-data.js",
+        "dist/bruno-held-data.js",
+        "dist/financial-data.js",
+        "dist/financial-tech-data.js",
+        "dist/opening-data.js",
+        "dist/bank-furniture-data.js",
+        "dist/bruno-counter31-data.js",
+        "dist/animation31-data.js",
+        "dist/civilian-run31-data.js",
+        "dist/broxton-data.js",
+        "dist/broxton-refined-data.js",
+        "dist/enemies43-data.js",
+        "dist/neutral44-data.js",
+        "dist/combat45-data.js",
+        "dist/motion46-data.js",
+        "dist/combat47-data.js",
+        "dist/block48-data.js",
+        "dist/grapples49-data.js",
+        "dist/counters51-data.js",
+        "dist/walk52-data.js",
+        "dist/forest125-data.js",
+        "dist/forest-counters127-data.js",
+        "dist/locomotion127-data.js",
+        "dist/forest-run240-data.js",
+        "dist/nova128-data.js",
+        "dist/tornado130-data.js",
+        "dist/reactions130-data.js",
+        "dist/repair134-data.js",
+        "dist/charge-walk149-data.js",
+        "dist/river-traffic151-data.js",
+        "dist/sterling152-data.js",
+        "dist/dorian153-data.js",
+        "dist/lab-fighters166-data.js",
+        "dist/animation189-data.js",
+        "dist/government190-data.js",
+        "dist/niko-air191-data.js",
+        "dist/casino192-data.js",
+        "dist/pool-boss193-data.js",
+        "dist/yacht195-data.js",
+        "dist/estates196-data.js",
+        "dist/route74197-data.js",
+        "dist/rooftop201-data.js",
+        "dist/slums204-data.js",
+        "dist/orion205-data.js",
+        "dist/worker-regular233-data.js",
+        "dist/worker-heavy233-data.js",
+        "dist/highway-vehicles234-data.js",
+        "dist/baylor-data237.js",
+        "dist/fans-data237.js",
+        "dist/stadium313-data.js",
+        "dist/fans332-data.js",
+        "dist/frankie-held245-data.js",
+        "dist/scientist-held245-data.js",
+        "dist/financial-held245-data.js",
+        "dist/weapon-art248.js",
+        "dist/reina-idle-walk275-data.js",
+        "dist/reina-walk280-data.js",
+        "dist/nightshade-art252.js",
+        "dist/reina-hook272-data.js",
+        "dist/carmen-recoil274-data.js",
+        "dist/reina-grab279-data.js",
+        "dist/enemy281-data.js",
+        "dist/reina282-data.js",
+        "dist/niko284-data.js",
+        "dist/reverse-art285.js",
+        "dist/review287-falls.js",
+        "dist/marcus289-data.js",
+        "dist/bruno296-data.js",
+        "dist/attack297-data.js",
+        "dist/grapple301-data.js",
+        "dist/recoil306-data.js",
+        "dist/style310-data.js",
+        "dist/airport332-data.js",
+        "dist/reina312-data.js",
+        "dist/reina-dive313-data.js",
+        "dist/unique311-data.js",
+        "dist/enemies312-data.js",
+        "dist/enemy313-data.js",
+        "dist/hospital314-data.js",
+        "dist/hospital315-witness-data.js",
+        "dist/energy316-data.js",
+        "dist/feds316-data.js",
+        "dist/industrial317-data.js",
+        "dist/item319-data.js",
+        "dist/guard331-data.js",
+        "dist/home339-data.js",
+        "dist/reina354-data.js",
+        "dist/reina-bindings354.js",
+        "dist/katana355-data.js",
+        "dist/broxton359-data.js",
+        "dist/broxton-bindings356.js",
+        "dist/nightshade360-data.js",
+        "dist/flint-walk362-data.js",
+        "dist/backup371-data.js",
+        "dist/backup377-data.js",
+        "dist/reina381-data.js",
+        "dist/reina382-data.js",
+        "dist/reina383-data.js",
+        "dist/hospital314-materials.js",
+        "dist/sprites.js",
+        "dist/forest-view125.js",
+        "dist/nova-view128.js",
+        "dist/charge-view130.js",
+        "dist/reactions-view130.js",
+        "dist/repair-view134.js",
+        "dist/audit-view135.js",
+        "dist/spear137-view.js",
+        "dist/review-view144.js",
+        "dist/charge-walk149.js",
+        "dist/dorian-view153.js",
+        "dist/lab-fighters-view166.js",
+        "dist/kip-view169.js",
+        "dist/maul-view175.js",
+        "dist/forest-view177.js",
+        "dist/broxton-view179.js",
+        "dist/shield-view181.js",
+        "dist/government-view182.js",
+        "dist/niko-view185.js",
+        "dist/niko-counter-view186.js",
+        "dist/rising-blade-view187.js",
+        "dist/animation-view189.js",
+        "dist/government-view190.js",
+        "dist/niko-air-view191.js",
+        "dist/casino-view192.js",
+        "dist/pool-boss-view193.js",
+        "dist/yacht-view195.js",
+        "dist/route74-view197.js",
+        "dist/grab-view198.js",
+        "dist/slums-view204.js",
+        "dist/orion-view205.js",
+        "dist/chemical-view214.js",
+        "dist/aidan-view221.js",
+        "dist/gus-view219.js",
+        "dist/docks-view231.js",
+        "dist/prison-view224.js",
+        "dist/workers-view233.js",
+        "dist/baylor-view237.js",
+        "dist/broxton-lariat244-view.js",
+        "dist/grab-view245.js",
+        "dist/presentation-view275.js",
+        "dist/combat-view248.js",
+        "dist/nightshade-view251.js",
+        "dist/reina-hook-view272.js",
+        "dist/combat-view274.js",
+        "dist/reina-grab-view279.js",
+        "dist/enemy-view281.js",
+        "dist/reina-view282.js",
+        "dist/niko-view283.js",
+        "dist/niko-view284.js",
+        "dist/reverse-ddt-view285.js",
+        "dist/legthrow-view286.js",
+        "dist/review287-view.js",
+        "dist/reaction-templates289.js",
+        "dist/marcus289-view.js",
+        "dist/enemy-reactions290.js",
+        "dist/continuity-view296.js",
+        "dist/attack-view297.js",
+        "dist/reactions-view298.js",
+        "dist/reina291.js",
+        "dist/review-view294.js",
+        "dist/knockdowns-view299.js",
+        "dist/grapple-view301.js",
+        "dist/contact-view302.js",
+        "dist/plane-view304.js",
+        "dist/review-view306.js",
+        "dist/style310.js",
+        "dist/reina-view312.js",
+        "dist/reina-view313.js",
+        "dist/unique-view311.js",
+        "dist/enemy-view312.js",
+        "dist/enemy-view313.js",
+        "dist/hospital-view314.js",
+        "dist/pcbi-view316.js",
+        "dist/charge-view318.js",
+        "dist/guard-view331.js",
+        "dist/nova-view333.js",
+        "dist/slums-view337.js",
+        "dist/reina-view354.js",
+        "dist/katana-view355.js",
+        "dist/broxton-body359.js",
+        "dist/broxton-gait359.js",
+        "dist/nightshade-skin360.js",
+        "dist/nightshade-gait360.js",
+        "dist/visual362.js",
+        "dist/knife363.js",
+        "dist/backup-view365.js",
+        "dist/backup-view371.js",
+        "dist/backup-view377.js",
+        "dist/reina-view381.js",
+        "dist/reina-view382.js",
+        "dist/reina-view383.js",
+        "dist/game.js",
+        "dist/index.html",
+        "dist/style.css",
+        "dist/assets/**",
+        "tools/fighter-render/**",
+        "tools/grounded-cache/**",
+        "tools/grounded-surfaces/**",
+        "dist/orion-view384.js",
+        "dist/game360.js",
+        "dist/downtown-view351.js",
+        "dist/flint351.js",
+        "dist/reina-costume.js",
+        "dist/reina-uniform-data.js",
+        "dist/recording-view400.js",
+        "tools/reina383/audit.cjs"
+      ],
+      "entities": {
+        "characters": [
+          "all-fighters"
+        ],
+        "moves": [
+          "all-rendered-actions"
+        ],
+        "systems": [
+          "fighter-rendering",
+          "asset-loading"
+        ],
+        "levels": [
+          "all-rendered-scenes"
+        ]
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission",
+        "hero-reina",
+        "hero-broxton",
+        "hero-nova",
+        "hero-forest-gunner",
+        "hero-niko",
+        "hero-orion",
+        "hero-nightshade",
+        "npc-combat",
+        "campaign-world",
+        "weapons-resources",
+        "runtime-ui-diagnostics"
+      ],
+      "suites": [
+        "fighter-render-prerequisites",
+        "fighter-render-bootstrap",
+        "reina383-render-audit",
+        "broxton369-gait-order",
+        "orion388-weapon-aim",
+        "reina389-input",
+        "reina389-preservation",
+        "reina389-view",
+        "reina389-art",
+        "reina389-native-render",
+        "reina390-input",
+        "reina390-native",
+        "reina390-view",
+        "reina390-art",
+        "reina390-render",
+        "reina392-render",
+        "reina393-published-render",
+        "reina394-published-native",
+        "reina395-art-contract",
+        "reina396-hair-contract",
+        "reina396-native-preservation",
+        "reina396-native-hair-render",
+        "reina399-art-contract",
+        "reina399-native-source",
+        "reina399-recording-render",
+        "reina399-costume-native",
+        "orion400-render",
+        "orion400-view"
+      ],
+      "visualScenarios": [
+        "reina383-native-frame-audit",
+        "broxton369-native-gait-order",
+        "reina395-contact-recovery",
+        "reina396-dive-kip-mirrored",
+        "reina399-recording-mirrored"
+      ],
+      "performanceRisk": true,
+      "specs": [
+        "QA242-STYLE-BIBLE.md",
+        "tools/fighter-render/README.txt",
+        "qa/system242/reina395-contract.json",
+        "qa/system242/reina396-hair-contract.json",
+        "qa/system242/reina399-contract.json",
+        "qa/system242/repairs/ORION400-RECORDINGS.md"
+      ],
+      "contentIds": [
+        "reina395-contact-recovery",
+        "reina396-air-and-kip-hair",
+        "reina399-recording-repair"
+      ],
+      "certification": "partial"
+    },
+    {
+      "id": "controller-input",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/gamepad.js"
+      ],
+      "entities": {
+        "characters": [
+          "all-playable-heroes"
+        ],
+        "moves": [
+          "all-controller-actions"
+        ],
+        "systems": [
+          "input",
+          "controller-mapping"
+        ],
+        "levels": [
+          "all-playable-scenes"
+        ]
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "gamepad-current",
+        "controller157-current",
+        "controller240",
+        "reina390-input"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": false,
+      "specs": [
+        "AGENTS.md",
+        "CONTROLLER157.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "hero-reina",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/reina-grip155.js",
+        "dist/reina-hook272.js",
+        "dist/reina-repair147.js",
+        "dist/reina-stance378.js",
+        "dist/reina118.js",
+        "dist/reina119.js",
+        "dist/reina120.js",
+        "dist/reina123.js",
+        "dist/reina279.js",
+        "dist/reina280.js",
+        "dist/reina282.js",
+        "dist/reina381.js",
+        "dist/reina382.js",
+        "dist/reina383.js",
+        "dist/rising-blade187.js",
+        "dist/tornado130.js"
+      ],
+      "entities": {
+        "characters": [
+          "reina"
+        ],
+        "moves": [
+          "reina/sword/rise",
+          "reina/sword/sweep",
+          "reina/sword/cleaver",
+          "reina/stance/definition",
+          "reina/charged-ability/charged",
+          "reina/throw/german",
+          "reina/counter/dragon-tail"
+        ],
+        "systems": [
+          "hero-reina"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "reina378-input-current",
+        "reina378-current",
+        "reina381-current",
+        "reina382-current",
+        "reina383-current",
+        "reina383-render-audit",
+        "counter-weapon248",
+        "reina389-input",
+        "reina389-preservation",
+        "reina389-view",
+        "reina389-art",
+        "reina389-native-render",
+        "reina390-input",
+        "reina390-native",
+        "reina390-view",
+        "reina390-art",
+        "reina390-render",
+        "reina392-render",
+        "reina393-published-render",
+        "reina394-published-native"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "hero-broxton",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/backup-voice375.js",
+        "dist/backup365.js",
+        "dist/backup371.js",
+        "dist/backup377.js",
+        "dist/broxton-audit142.js",
+        "dist/broxton-counters51.js",
+        "dist/broxton-lariat244-data.js",
+        "dist/broxton-repair189.js",
+        "dist/broxton-shuffle52.js",
+        "dist/broxton-throw245-data.js",
+        "dist/broxton.js",
+        "dist/broxton179.js",
+        "dist/shield181.js"
+      ],
+      "entities": {
+        "characters": [
+          "broxton"
+        ],
+        "moves": [
+          "broxton/grapple/forward",
+          "broxton/grapple/back",
+          "broxton/grapple/choke",
+          "broxton/blitz/definition",
+          "broxton/combo/stage-1",
+          "broxton/combo/stage-2",
+          "broxton/combo/stage-3",
+          "broxton/combo/stage-4",
+          "broxton/support-call/definition",
+          "broxton/charged-ability/charged"
+        ],
+        "systems": [
+          "hero-broxton"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "broxton244",
+        "broxton244-controller",
+        "broxton244-view",
+        "broxton366-current",
+        "broxton369-gait-order",
+        "fighter-grapples-broxton"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "hero-nova",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/nova-audio128.js",
+        "dist/nova-shock130.js",
+        "dist/nova105.js",
+        "dist/nova107.js",
+        "dist/nova108.js",
+        "dist/nova116.js",
+        "dist/nova128.js",
+        "dist/nova333.js",
+        "dist/nova77.js"
+      ],
+      "entities": {
+        "characters": [
+          "nova"
+        ],
+        "moves": [
+          "nova/throw/novaFranken",
+          "nova/throw/novaBelly",
+          "nova/throw/novaFace",
+          "nova/throw/novaDDT",
+          "nova/charged-ability/charged",
+          "nova/air/dropkick",
+          "nova/special/rush"
+        ],
+        "systems": [
+          "hero-nova"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "current-runtime-certification",
+        "nova333-current"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "hero-forest-gunner",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/companion126.js",
+        "dist/forest-ai177.js",
+        "dist/forest-counters127.js",
+        "dist/forest-grapples177.js",
+        "dist/forest-grip146.js",
+        "dist/forest-qa239.js",
+        "dist/forest125.js",
+        "dist/gunner-tactics173.js",
+        "dist/gunner-ui173.js",
+        "dist/maul175.js",
+        "dist/spear137.js",
+        "dist/woods-traversal148.js",
+        "dist/woods139.js"
+      ],
+      "entities": {
+        "characters": [
+          "forest",
+          "gunner"
+        ],
+        "moves": [
+          "forest/grapple/combo",
+          "forest/grapple/poison",
+          "forest/grapple/spine",
+          "forest/grapple/legs",
+          "forest/grapple/overhead",
+          "forest/grapple/special",
+          "forest/combo/stage-1",
+          "forest/combo/stage-2",
+          "forest/combo/stage-3",
+          "forest/combo/stage-4",
+          "forest/combo/stage-5",
+          "forest/combo/stage-6",
+          "forest/charged-ability/charged"
+        ],
+        "systems": [
+          "hero-forest-gunner"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "forest-grapples177",
+        "forest-protection177",
+        "forest-balance177",
+        "forest-fixture177",
+        "fighter-grapples-forest"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "hero-niko",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/legthrow-art286.js",
+        "dist/legthrow-ui286.js",
+        "dist/legthrow286.js",
+        "dist/niko-counters186.js",
+        "dist/niko185.js",
+        "dist/niko283-data.js",
+        "dist/niko283.js",
+        "dist/niko284.js",
+        "dist/reverse-ddt-ui285.js",
+        "dist/reverse-ddt285.js"
+      ],
+      "entities": {
+        "characters": [
+          "niko"
+        ],
+        "moves": [
+          "niko/coordinated/throat",
+          "niko/coordinated/armbar",
+          "niko/coordinated/rearLeg",
+          "niko/coordinated/reverse",
+          "niko/coordinated/ground",
+          "niko/coordinated/special",
+          "niko/coordinated/mount",
+          "niko/combo/stage-1",
+          "niko/combo/stage-2",
+          "niko/combo/stage-3",
+          "niko/combo/stage-4",
+          "niko/charged-ability/charged"
+        ],
+        "systems": [
+          "hero-niko"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "niko283-runtime",
+        "niko284-regression",
+        "fighter-grapples-niko"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "hero-orion",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/orion-combat205.js",
+        "dist/orion-integration205.js",
+        "dist/orion-special205.js",
+        "dist/orion205.js",
+        "dist/orion400.js"
+      ],
+      "entities": {
+        "characters": [
+          "orion"
+        ],
+        "moves": [
+          "orion/combat/grab",
+          "orion/combat/blast",
+          "orion/combat/robo",
+          "orion/combat/piston",
+          "orion/combat/inverted",
+          "orion/combat/counter",
+          "orion/combat/ascension",
+          "orion/air/airNeutral",
+          "orion/air/airKnee",
+          "orion/air/airDown",
+          "orion/combo/stage-1",
+          "orion/combo/stage-2",
+          "orion/combo/stage-3",
+          "orion/combo/stage-4",
+          "orion/dodge/definition",
+          "orion/repairMove/definition",
+          "orion/meteorMove/definition",
+          "orion/currentMove/definition",
+          "orion/laserMove/definition",
+          "orion/charged-ability/charged",
+          "orion/current-counter/punch",
+          "orion/current-counter/kick",
+          "orion/current-counter/short",
+          "orion/current-counter/long"
+        ],
+        "systems": [
+          "hero-orion"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "orion271-assets",
+        "orion271-view",
+        "security216-legacy",
+        "orion-current-coverage",
+        "orion387-hit-registration",
+        "orion228-foundation",
+        "orion228-physical",
+        "orion228-repair",
+        "orion228-grabs",
+        "orion228-specials",
+        "orion228-integration",
+        "orion388-weapon-aim",
+        "orion400-recording"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md",
+        "qa/system242/ORION-COVERAGE.md",
+        "qa/system242/repairs/ORION400-RECORDINGS.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "hero-nightshade",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/nightshade-ammo-profiles256.js",
+        "dist/nightshade-ammo-view256.js",
+        "dist/nightshade-ammo256.js",
+        "dist/nightshade-blitz276-data.js",
+        "dist/nightshade-counter-art264.js",
+        "dist/nightshade-counter264.js",
+        "dist/nightshade-grab-art258.js",
+        "dist/nightshade-grabs258.js",
+        "dist/nightshade-gun-art255.js",
+        "dist/nightshade-gun255.js",
+        "dist/nightshade-melee-art257.js",
+        "dist/nightshade-melee257.js",
+        "dist/nightshade-special-art263.js",
+        "dist/nightshade-special263.js",
+        "dist/nightshade-weapon276-data.js",
+        "dist/nightshade251.js",
+        "dist/nightshade267.js",
+        "dist/nightshade276.js"
+      ],
+      "entities": {
+        "characters": [
+          "nightshade"
+        ],
+        "moves": [
+          "nightshade/combo/stage-1",
+          "nightshade/combo/stage-2",
+          "nightshade/combo/stage-3",
+          "nightshade/combo/stage-4",
+          "nightshade/melee/dart",
+          "nightshade/melee/grab",
+          "nightshade/melee/airNeutral",
+          "nightshade/melee/airForward",
+          "nightshade/melee/airDown",
+          "nightshade/directional/sweep",
+          "nightshade/directional/ura",
+          "nightshade/directional/leap",
+          "nightshade/directional/roll",
+          "nightshade/special/arc",
+          "nightshade/special/tasers",
+          "nightshade/special/barrage",
+          "nightshade/special/explosive",
+          "nightshade/special/roll",
+          "nightshade/counter/punch",
+          "nightshade/counter/kick",
+          "nightshade/counter/short",
+          "nightshade/counter/special",
+          "nightshade/gun/definition",
+          "nightshade/charged-ability/charged"
+        ],
+        "systems": [
+          "hero-nightshade"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "nightshade-gate4-melee257",
+        "nightshade-directional258",
+        "nightshade-gate6-263",
+        "nightshade-gate7-264",
+        "nightshade276-runtime",
+        "nightshade349",
+        "nightshade350-combat",
+        "nightshade351-combat",
+        "nightshade352-combat",
+        "nightshade353-combat"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "npc-combat",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/aidan221.js",
+        "dist/astro326.js",
+        "dist/baylor237.js",
+        "dist/bruno130.js",
+        "dist/chemical214.js",
+        "dist/dorian153.js",
+        "dist/dragon121.js",
+        "dist/enemies210.js",
+        "dist/enemy-identity233.js",
+        "dist/enemy-motion281.js",
+        "dist/flint208.js",
+        "dist/flint211.js",
+        "dist/gus219.js",
+        "dist/heavy-workers233.js",
+        "dist/jackal100.js",
+        "dist/jesse213.js",
+        "dist/leroy102.js",
+        "dist/martial212.js",
+        "dist/pool-boss193.js",
+        "dist/security216.js",
+        "dist/unique311.js",
+        "dist/worker-encounters233.js",
+        "dist/workers233.js",
+        "dist/flint351.js",
+        "dist/orion400.js"
+      ],
+      "entities": {
+        "characters": [],
+        "moves": [],
+        "systems": [
+          "npc-combat"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242"
+      ],
+      "suites": [
+        "current-runtime-certification",
+        "security216-legacy",
+        "current216-legacy",
+        "post-hit-reassessment",
+        "hitstun-eligibility",
+        "knockdown-admission",
+        "reina394-published-native",
+        "orion400-recording"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md",
+        "qa/system242/repairs/ORION400-RECORDINGS.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "campaign-world",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/airport-view309.js",
+        "dist/airport-view312.js",
+        "dist/airport-weather312.js",
+        "dist/airport309.js",
+        "dist/cache-rooms-view336.js",
+        "dist/cache-rooms336.js",
+        "dist/casino192.js",
+        "dist/chinatown-view235.js",
+        "dist/chinatown235.js",
+        "dist/city334.js",
+        "dist/civilians305.js",
+        "dist/club76.js",
+        "dist/destination-ui183.js",
+        "dist/destination183.js",
+        "dist/docks231.js",
+        "dist/environment-controller162.js",
+        "dist/environment-game156.js",
+        "dist/environment-ui156.js",
+        "dist/environment-view156.js",
+        "dist/environment156.js",
+        "dist/environment217.js",
+        "dist/environment218.js",
+        "dist/estates-view196.js",
+        "dist/estates196.js",
+        "dist/feds-view316.js",
+        "dist/feds316.js",
+        "dist/financial.js",
+        "dist/government-polish190.js",
+        "dist/government182.js",
+        "dist/highway-view234.js",
+        "dist/highway234.js",
+        "dist/home-interactions339.js",
+        "dist/home-room-ui339.js",
+        "dist/home-ui327.js",
+        "dist/home-view338.js",
+        "dist/home-view339.js",
+        "dist/home327.js",
+        "dist/home338.js",
+        "dist/hospital-mission-view315.js",
+        "dist/hospital-mission315.js",
+        "dist/hospital314.js",
+        "dist/hydro-view243.js",
+        "dist/hydro243.js",
+        "dist/industrial-view317.js",
+        "dist/industrial317.js",
+        "dist/lab-view149.js",
+        "dist/lab-workers166.js",
+        "dist/lab149.js",
+        "dist/mall-view236.js",
+        "dist/mall236.js",
+        "dist/messages-ui335.js",
+        "dist/messages335.js",
+        "dist/notifications-ui336.js",
+        "dist/notifications336.js",
+        "dist/outdoor-template-view162.js",
+        "dist/park-visitors-view161.js",
+        "dist/phone323.js",
+        "dist/prison224.js",
+        "dist/riverfront-view151.js",
+        "dist/riverfront151.js",
+        "dist/rooftop-ui201.js",
+        "dist/rooftop-view201.js",
+        "dist/rooftop201.js",
+        "dist/route-view167.js",
+        "dist/route74197.js",
+        "dist/scenery230.js",
+        "dist/scenes71.js",
+        "dist/slums-view202.js",
+        "dist/slums-view203.js",
+        "dist/slums202.js",
+        "dist/slums203.js",
+        "dist/slums204.js",
+        "dist/stadium-view237.js",
+        "dist/stadium237.js",
+        "dist/stadium313.js",
+        "dist/sterling-view152.js",
+        "dist/sterling152.js",
+        "dist/street155.js",
+        "dist/street209.js",
+        "dist/subway-audio238.js",
+        "dist/subway-ui238.js",
+        "dist/subway-view238.js",
+        "dist/subway238.js",
+        "dist/traffic333-data.js",
+        "dist/uptown-view113.js",
+        "dist/uptown113.js",
+        "dist/weather67.js",
+        "dist/yacht195.js",
+        "dist/downtown-view351.js"
+      ],
+      "entities": {
+        "characters": [],
+        "moves": [],
+        "systems": [
+          "campaign-world"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "campaign224",
+        "casino293",
+        "airport310-progression",
+        "hospital314-runtime",
+        "hospital315-runtime",
+        "subway238",
+        "stadium237",
+        "hydro243-progression",
+        "downtown394-facade-contract",
+        "reina394-published-native"
+      ],
+      "visualScenarios": [
+        "downtown394-camera-pan"
+      ],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md",
+        "qa/system242/facade394-contract.json"
+      ],
+      "contentIds": [
+        "downtown-riverbloom-spin394"
+      ],
+      "certification": "partial"
+    },
+    {
+      "id": "weapons-resources",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/energy-settings316.js",
+        "dist/energy-ui316.js",
+        "dist/energy-view316.js",
+        "dist/energy316.js",
+        "dist/item-view319.js",
+        "dist/items319.js",
+        "dist/pcbi-combat316.js",
+        "dist/pcbi-ui316.js",
+        "dist/pcbi316-data.js",
+        "dist/pcbi316.js",
+        "dist/player-resources-ui340.js",
+        "dist/player-resources340.js",
+        "dist/taser206.js",
+        "dist/weapon-counters122.js",
+        "dist/weapon-motion249.js",
+        "dist/weapons248.js"
+      ],
+      "entities": {
+        "characters": [],
+        "moves": [],
+        "systems": [
+          "weapons-resources"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242"
+      ],
+      "suites": [
+        "counter-weapon248",
+        "weapon-proficiency249",
+        "energy316-runtime",
+        "energy316-baseline-comparison",
+        "energy316-ui"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    },
+    {
+      "id": "runtime-ui-diagnostics",
+      "owner": "limitlessvoyager1",
+      "sources": [
+        "dist/ai-inspector288.js",
+        "dist/ai-observer288.js",
+        "dist/audit135.js",
+        "dist/diagnostics-ui307.js",
+        "dist/diagnostics307.js",
+        "dist/experiments307.js",
+        "dist/panel-options288.js",
+        "dist/playback-ui265.js",
+        "dist/playback265.js",
+        "dist/practice278.js",
+        "dist/practice282.js",
+        "dist/reaction-settings274.js",
+        "dist/reaction-ui274.js",
+        "dist/recording287-art.js",
+        "dist/recording287.js",
+        "dist/recording306.js",
+        "dist/recording312-enemies.js",
+        "dist/recording313-enemies.js",
+        "dist/recording313.js",
+        "dist/review144.js",
+        "dist/review287-ui.js",
+        "dist/stats-ui266.js",
+        "dist/stats266.js",
+        "dist/video207.js",
+        "dist/reina-costume-ui399.js"
+      ],
+      "entities": {
+        "characters": [],
+        "moves": [],
+        "systems": [
+          "runtime-ui-diagnostics"
+        ],
+        "levels": []
+      },
+      "dependsOn": [
+        "qa242",
+        "shared-combat-admission"
+      ],
+      "suites": [
+        "diagnostics307-runtime",
+        "diagnostics307-input",
+        "diagnostics307-ui",
+        "actionability-diagnostics",
+        "playback-flight-diagnostics"
+      ],
+      "visualScenarios": [],
+      "performanceRisk": true,
+      "specs": [
+        "qa/system242/PRODUCTION-COVERAGE.md"
+      ],
+      "contentIds": [],
+      "certification": "partial"
+    }
+  ]
+}

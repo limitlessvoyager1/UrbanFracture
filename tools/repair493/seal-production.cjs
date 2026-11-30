@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),A=require('node:assert/strict');
+const root=path.resolve(__dirname,'../..'),hash=b=>crypto.createHash('sha256').update(b).digest('hex'),oldPath=path.join(root,'tools/qa484/published491.json'),prior=JSON.parse(fs.readFileSync(oldPath));
+const runtime=new Set(`bruno-dodge-awareness.js combat-view248.js carmen-taser-view.js downtown-view351.js downtown360.html enemies210.js flint-grip.js frankie-ai.js game.js game360.js grab223.js index.html nightshade-combat349.js nightshade-costume.js nightshade-drone351.js nightshade-gait360.js nightshade-repair353.js nightshade-skin360.js nightshade-view352.js nightshade-world350.js nightshade360-data.js wrestling-arena-view.js wrestling-arena.js nightshade-video493-combat.js`.split(' ').map(p=>'dist/'+p));
+function approved(p){return runtime.has(p)||/^dist\/assets\/(?:agent363\/(?:walk|run)\.webp|nightshade360\/poses-(?:[0-9]|1[0-2])\.webp|downtown351\/kitchen\.webp|flint493\/getup\.webp|nightshade493\/idle-hd\.webp)$/.test(p)||/^source-art\/(?:flint493|kitchen493|nightshade487)\//.test(p);}
+function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.relative(root,path.join(dir,e.name)).replaceAll('\\','/')]);}
+const files={},authorizedDelta=[];
+for(const p of ['dist','source-art',...fs.readdirSync(root).filter(n=>n.startsWith('art-source'))].filter(n=>fs.existsSync(path.join(root,n))).flatMap(n=>walk(path.join(root,n))).sort()){
+ const raw=fs.readFileSync(path.join(root,p)),old=prior.files[p];files[p]=hash(raw);const canonical=raw;
+ if(!old||hash(canonical)!==old.sha256){A(approved(p),'unexpected production/art change '+p);authorizedDelta.push({path:p,beforeSHA256:old?.sha256??null,afterSHA256:files[p],reason:p.startsWith('source-art/')?'Preserved references, generated masters and packing evidence for the user-requested repairs':'User-requested Nightshade video, combat, grip, scene and uniform visual-scale repairs'});}
+}
+for(const p of Object.keys(prior.files))A(p in files,'No historical runtime/art deletion allowed: '+p);
+const m={schema:1,baseCommit:'639ad56a2a3dc2b3c851271619b6ef3c5d0d94f3',qaPrerequisite:'a5e7a1cf7499e70eb8a04dd437a21920556fd3a9',frozen491SHA256:hash(fs.readFileSync(oldPath)),scope:'Explicit user-authorized repair delta; historical QA491 receipt remains frozen. Not game certification.',authorizedDelta,files};fs.writeFileSync(path.join(__dirname,'production.json'),JSON.stringify(m,null,2)+'\n');console.log(JSON.stringify({files:Object.keys(files).length,authorizedDelta:authorizedDelta.length}));

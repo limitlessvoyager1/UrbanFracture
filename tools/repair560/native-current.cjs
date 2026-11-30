@@ -1,0 +1,1 @@
+const fs=require('fs'),write=fs.writeFileSync;fs.writeFileSync=function(p,...args){return write.call(this,typeof p==='string'?p.replace('reports560/audit/','reports560/candidate/'):p,...args);};require('./native-crossbow.cjs');

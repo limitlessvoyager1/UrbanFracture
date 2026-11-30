@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: opaque frame/lamp/hook excluded: command
+    at C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\levels449-glass.cjs:4:359 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

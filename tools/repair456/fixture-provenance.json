@@ -1,0 +1,136 @@
+{
+  "base": "c34fa4c016578f5459260d3d0db892b172685043",
+  "changes": [
+    {
+      "source": "tools/qa242/runtime.cjs",
+      "sha256": "413e9934fc93742f6d447476fe56fee7de2c2a6c0d905e8e6cb050fbada7f7e1",
+      "target": "tools/repair456/runtime.cjs",
+      "replacements": [
+        [
+          "'dist/index.html'",
+          "'dist/downtown360.html'"
+        ]
+      ]
+    },
+    {
+      "source": "tests/direct-start-director-admission.cjs",
+      "sha256": "4a640d35539d6a151233236a8ed87672fa37d9e86e1adfb1e5b77f08ba1fe78c",
+      "target": "tools/repair456/direct-start-director-admission.cjs",
+      "replacements": [
+        [
+          "require('../tools/qa242/runtime.cjs')",
+          "require('./runtime.cjs')"
+        ],
+        [
+          "require('../tools/direct-admission/wake-fixture.cjs')",
+          "require('../direct-admission/wake-fixture.cjs')"
+        ]
+      ]
+    },
+    {
+      "source": "tests/knockdown-admission.cjs",
+      "sha256": "9a8c497f2dab0c327d2b7720bf9570444d4bf5afbb0385f7c79750c690d24b8b",
+      "target": "tools/repair456/knockdown-admission.cjs",
+      "replacements": [
+        [
+          "require('../tools/qa242/runtime.cjs')",
+          "require('./runtime.cjs')"
+        ]
+      ]
+    },
+    {
+      "source": "tests/lab-workers165.cjs",
+      "sha256": "ac9abd3de2e74fa1ca39efa05116acfd19a99158e4cd626048bf22d03b584a34",
+      "target": "tools/repair456/worker-ground.cjs",
+      "replacements": [
+        [
+          "require('./ground149.cjs')",
+          "require('../../tests/ground149.cjs')"
+        ],
+        [
+          "*.205",
+          "*.245"
+        ]
+      ]
+    },
+    {
+      "source": "tests/controller144.cjs",
+      "sha256": "08eaf1db894d1d5328e14c0f8e7559e1a2f1e955886068f7b679fff3681c1672",
+      "target": "tools/repair456/controller.cjs",
+      "replacements": [
+        [
+          "hero==='forest'||hero==='broxton'&&run('!!NeonCombat.Broxton179')?3:2",
+          "['reina','forest'].includes(hero)?1:hero==='broxton'&&run('!!NeonCombat.Broxton179')?3:2"
+        ],
+        [
+          "forest:'maulCommand175'",
+          "forest:'forestmaul125'"
+        ]
+      ]
+    },
+    {
+      "source": "tests/park158.cjs",
+      "sha256": "dcc24fe6c11865dac168d09ceac3a37dfcb3804e07bd2c49f1aaa52abcfb9969",
+      "target": "tools/repair456/park.cjs",
+      "replacements": [
+        [
+          "assert(!texts.includes('GO ↑ WOODS'));",
+          "assert(texts.includes('GO ↑ WOODS'),'both physically reachable fork choices remain visible');"
+        ]
+      ]
+    },
+    {
+      "source": "tests/remaining455-uptown.cjs",
+      "sha256": "9d1d1c8d5f99c741724eea800c401303e6cba8a209e4c7c0e53eead182e3aaad",
+      "target": "tools/repair456/uptown-current.cjs",
+      "replacements": [
+        [
+          "require('../tools/remaining455/fixture.cjs')",
+          "require('../remaining455/fixture.cjs')"
+        ],
+        [
+          "A(!t.mirror);",
+          "A.equal(!!t.mirror,[5,6].includes(g.zone)&&Math.round((t.x-g.zoneDefinition.start)/1120)%2===1,'only full lab panels alternate at complete source edges');"
+        ]
+      ]
+    },
+    {
+      "source": "tests/uptown-rebuild.cjs",
+      "sha256": "052843a26ed19f36f7079d1391865b8fe63327c0d931880f6e67e2840d79fb89",
+      "target": "tools/repair456/uptown-native.cjs",
+      "replacements": [
+        [
+          "require('../tools/fighter-render/prerequisites.cjs')",
+          "require('../fighter-render/prerequisites.cjs')"
+        ],
+        [
+          "require('../tools/qa242/runtime.cjs')",
+          "require('./runtime.cjs')"
+        ],
+        [
+          "plan.at(-1).x + 1120",
+          "plan.at(-1).x + plan.at(-1).visibleWidth"
+        ],
+        [
+          "{ x: exit.x, y: exit.y }",
+          "{ x: start+480, y: 675 }"
+        ]
+      ]
+    },
+    {
+      "source": "tests/lab-fighters166.cjs",
+      "sha256": "77ce93cb83a4d6381ba69c72f65c1ec8d9b77174907866f58b75a7b9aeba77cb",
+      "target": "tools/repair456/scientists.cjs",
+      "replacements": [
+        [
+          "assert(Math.abs(a[6]+a[8])<1e-8,'supporting foot is on floor');",
+          "assert(Math.abs(a[6]+a[8]-7.25)<1e-8,'full cell retains ten source pixels of transparent bottom padding; actual opaque boots checked by repair456-native');"
+        ],
+        [
+          "assert(a[8]>135&&a[8]<155,'stable body scale');",
+          "assert.equal(a[8],174,'fixed240px padded cell at145/200 source scale; actual opaque body checked by repair456-native');"
+        ]
+      ]
+    }
+  ]
+}

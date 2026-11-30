@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "productionSourceCommit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+  "qaHead": "84555fd406a2a5be31cb7853903d7e0e25246294",
+  "scope": "Original bounded working-source compatibility probe failure, not a formal committed-source suite run",
+  "uncommittedQaInputsPresent": true,
+  "suite": "current216-legacy",
+  "status": "failed",
+  "originalTest": "tests/martial212.cjs",
+  "originalTestSha256": "1666572e8b1827eb61c8101c6c538c862690d298bff4fa33a8643ca9e94ba825",
+  "adapterBeforeSha256": "3d84f14c749b415b4265153bec05c10b44d274dd90b2b60b80c67900fa120fe8",
+  "files": {
+    "current216-legacy.log": "e86de756a444b0d7481c4ec99d1abd77015ed9af0ef1ac92750961d0896b355d"
+  },
+  "finding": "Old zero postattack cooldown assertion rejects the separately authored published491 Normal120ms recovery; originaltest and failedreceipt stay unchanged."
+}

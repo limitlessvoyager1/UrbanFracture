@@ -13,7 +13,16 @@ function sample(q,t){const custom=root.NeonPairMotion?.definitions?.get(q.defini
  case 'broxClothesline':{const step=clamp((t-.10)/(q.releaseAt-.10),0,1);hx=x+d*58*step;vx=from+58*step;const fall=clamp((u-.70)/.30,0,1);vy=lerp(-q.pivot,-12,fall);angle=d*Math.PI*.5*fall;break;}
  case 'broxGerman':vx=lerp(from,-88,u);vy=cy-89*s;angle=-d*Math.PI*.5*u;break;
  case 'broxNelson':vx=lerp(from,44,u)-16*s;vy=cy-92*s;break;
- case 'broxPowerSlam':vx=lerp(from,42,u)-68*s;vy=cy-148*s;hz=55*s;break;
+ case 'broxPowerSlam':{
+  const lift=clamp((u-.08)/.29,0,1),fall=clamp((u-.63)/.37,0,1);
+  const ease=(x)=>x*x*(3-2*x);
+  const air=ease(lift)*(1-ease(fall));
+  vx=lerp(from,42,u)-68*air;
+  vy=cy-148*air;
+  hz=55*air;
+  angle=d*Math.PI*.5*ease(fall);
+  break;
+ }
  case 'broxCounterSlam':vx=lerp(from,42,u);vy=cy-44*s;break;
  case 'broxCounterTackle':{const ease=u*u*(3-2*u);hx=x+d*100*ease;vx=lerp(from,145,ease);vy=lerp(-q.pivot,-12,ease);angle=d*Math.PI*.5*ease;break;}
  case 'broxCounterBackSlam':{const ease=u*u*(3-2*u);vx=lerp(from,-65,ease);vy=lerp(-q.pivot,-12,ease)-94*s;angle=-d*Math.PI*.5*ease;break;}
@@ -40,7 +49,21 @@ P.launch=function(e,dir,damage,collateral=8,style='throw'){const pv=e.pairVisual
  const f=e.flight,distance=Math.abs(f.to-f.from);e.x=clamp(release.cx,this.bounds.min,this.bounds.max);e.prevX=e.x;e.dir=pv.sourceDir||e.dir;f.from=e.x;f.to=clamp(e.x+dir*distance,this.bounds.min,this.bounds.max);f.pairVisual=pv;f.pairRelease=release;f.startAngle=0;f.startZ=Math.max(0,q.groundY-release.cy-q.pivot);f.descending=true;
  pv.released=true;pv.throwDir=dir;e.pairVisual=pv;
  return okay;};
-P.broxtonLaunch=function(e,dir,damage,style,z=0,distance=150){const pv=e.pairVisual,okay=old.broxtonLaunch.call(this,e,dir,damage,style,z,distance);if(okay&&e.flight&&pv){e.pairVisual=pv;e.flight.pairVisual=pv;if(style==='broxGerman'){e.flight.from=e.x;e.flight.to=e.x;e.flight.total=.001;e.flight.startZ=0;e.flight.startAngle=0;e.flight.pairRelease={cx:e.x,cy:e.y-12,angle:-this.player.dir*Math.PI/2};this.broxtonArea(e.x,e.y,10,88,e);}}return okay;};
+P.broxtonLaunch=function(e,dir,damage,style,z=0,distance=150){
+ const pv=e.pairVisual,q=pv?.action?.pair;
+ const release=style==='broxSpinThrow'&&q?{cx:pv.cx,cy:pv.cy,angle:pv.angle}:null;
+ const okay=old.broxtonLaunch.call(this,e,dir,damage,style,z,distance);
+ if(okay&&e.flight&&pv){
+  e.pairVisual=pv;e.flight.pairVisual=pv;
+  if(release){
+   const x=clamp(release.cx,this.bounds.min,this.bounds.max);
+   pv.cx=x;pv.cy=release.cy;pv.angle=release.angle;pv.released=true;pv.throwDir=dir;
+   e.x=e.prevX=x;e.dir=pv.sourceDir||e.dir;
+   e.flight.from=x;e.flight.to=clamp(x+dir*distance,this.bounds.min,this.bounds.max);
+   e.flight.pairRelease={cx:x,cy:pv.cy,angle:pv.angle,sourceDir:pv.sourceDir};
+   e.flight.startZ=Math.max(0,q.groundY-pv.cy-q.pivot);
+  }
+  if(style==='broxGerman'){e.flight.from=e.x;e.flight.to=e.x;e.flight.total=.001;e.flight.startZ=0;e.flight.startAngle=0;e.flight.pairRelease={cx:e.x,cy:e.y-12,angle:-this.player.dir*Math.PI/2};this.broxtonArea(e.x,e.y,10,88,e);}}return okay;};
 P.release=function(a){const v=a.hold?.victim,pv=v?.pairVisual,q=pv?.action?.pair,planned=!!q&&pv.action.t>=q.releaseAt-.025;old.release.call(this,a);if(v&&pv){if(planned)v.pairVisual=pv;else v.pairVisual=null;}a.grappleZ=0;};
 function settle(q,goal){const e=q?.victim,pv=e?.pairVisual;if(!q?.drop||!pv||!e.down)return;e.x=clamp(goal?.cx??pv.cx,q.min??0,q.max??N.WORLD_END);e.y=q.groundY;e.fallFrom=e.x;e.fallTo=e.x;e.downAge=Math.max(.32,e.downAge);e.noBounce=true;}
 P.hitPlayerAttack=function(a){const q=a.pair,goal=q?.drop?sample(q,q.releaseAt):null;const r=old.hitPlayerAttack.call(this,a);settle(q,goal);return r;};
@@ -49,7 +72,7 @@ P.knockDown=function(a,dir,duration=1.45,landed=false){const pv=a.pairVisual,q=p
 P.land=function(a){const wasLanded=a.landed;old.land.call(this,a);if(a.pairVisual?.action?.name==='broxSpinThrow'){a.y=a.pairVisual.groundY;a.pairVisual=null;a.grappleZ=0;a.grappleAngle=0;a.grapplePivot=0;a.noBounce=true;a.downAge=Math.max(.32,a.downAge||0);a.fallFrom=a.x;a.fallTo=a.x;}if(a.pairVisual&&!wasLanded){const pv=a.pairVisual;pv.landTime??=this.time;pv.cx=a.x;pv.cy=a.y-(pv.action?.pair?.name==='powerBomb'?42:12);pv.angle=(pv.throwDir||pv.action?.pair?.landDir||1)*Math.PI/2;pv.landed=true;}};
 P.tick=function(dt,input={}){old.tick.call(this,dt,input);for(const a of [this.player,...this.enemies]){const pv=a.pairVisual;if(!pv)continue;if(pv.action?.grab258&&pv.action.move258==='roll'&&pv.owner?.act===pv.action)continue;
  if(N.Niko283?.ownsVisual(a))continue;
- if(a.flight){const f=a.flight,r=f.pairRelease||{cx:pv.cx,cy:pv.cy,angle:pv.angle},u=clamp(f.t/f.total,0,1);pv.cx=a.x;pv.cy=lerp(r.cy,pv.groundY-12,u);pv.angle=lerp(r.angle,(pv.throwDir||1)*Math.PI/2,u);pv.landMix=0;}
+ if(a.flight){const f=a.flight,r=f.pairRelease||{cx:pv.cx,cy:pv.cy,angle:pv.angle},u=clamp(f.t/f.total,0,1);pv.cx=a.x;pv.cy=lerp(r.cy,pv.groundY-12,u)-(f.arc179||0)*Math.sin(Math.PI*u);pv.angle=lerp(r.angle,(pv.throwDir||1)*Math.PI/2,u);pv.landMix=0;}
  else if(a.down||a.hp<=0){pv.landTime??=this.time;pv.cx=a.x;pv.cy=a.y-(pv.action?.pair?.name==='powerBomb'?42:12);pv.angle=(pv.throwDir||pv.action?.pair?.landDir||1)*Math.PI/2;pv.landMix=clamp((this.time-pv.landTime)/.12,0,1);if(pv.landMix>=1)a.pairVisual=null;}
  else if(!a.heldBy)a.pairVisual=null;
  }};

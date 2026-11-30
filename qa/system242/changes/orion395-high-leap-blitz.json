@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "orion395-high-leap-blitz",
+  "description": "Owner video ground punch, superseding short hop with180-unit high arc and260-unit travel. One bilateral electrical impulse at actual fist contact.",
+  "acceptanceScope": "game-change",
+  "files": [
+    "dist/orion395.js",
+    "dist/orion395-data.js",
+    "dist/orion-view395.js",
+    "dist/assets/orion395/blitz.webp",
+    "dist/index.html",
+    "dist/downtown360.html",
+    "tests/orion395.cjs",
+    "tests/orion395-import.py",
+    "tools/orion395/pack.py",
+    "tools/orion395/render.cjs",
+    "tools/fighter-render/manifest.json",
+    "qa/system242/features.json",
+    "qa/system242/suites.json",
+    "reports395/REPORT.md"
+  ],
+  "features": [
+    "qa242",
+    "hero-orion",
+    "shared-fighter-rendering"
+  ],
+  "entities": {
+    "characters": [
+      "orion"
+    ],
+    "moves": [
+      "orion/meteorMove/definition"
+    ],
+    "systems": [
+      "combat",
+      "fighter-rendering"
+    ],
+    "levels": [
+      "all"
+    ]
+  },
+  "risks": {
+    "performance": true,
+    "visual": true,
+    "physicalController": true,
+    "majorIntegration": false
+  },
+  "newContent": [
+    {
+      "id": "orion395-high-leap-blitz",
+      "type": "mechanic",
+      "spec": "reports395/REPORT.md",
+      "suites": [
+        "orion395-native",
+        "orion395-render",
+        "orion395-import"
+      ],
+      "visualScenarios": [
+        "orion395-right-high-leap-and-impact",
+        "orion395-left-high-leap-and-impact"
+      ]
+    }
+  ],
+  "issues": []
+}

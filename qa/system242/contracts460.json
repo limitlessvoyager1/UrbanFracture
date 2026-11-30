@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "base": "54f15a3519f116576bf5185da0d092c762493166",
+  "scope": "QA contract modernization, not game or owner certification",
+  "contracts": [
+    {
+      "id": "lab-scientists166",
+      "original": "tests/lab-fighters166.cjs",
+      "originalSha256": "77ce93cb83a4d6381ba69c72f65c1ec8d9b77174907866f58b75a7b9aeba77cb",
+      "current": "tools/repair456/scientists.cjs",
+      "command": [
+        "node",
+        "tools/repair456/scientists.cjs"
+      ],
+      "currentSha256": "6ebe986fc70032e660d74d6ea7c662160b91bd16828398c66e486f116bb336b9",
+      "companions": [
+        "repair456-native"
+      ],
+      "reason": "Padded cells are not opaque body bounds; retain combat assertions and measure real opaque soles.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "7f08cf8e0c8b31e9acab088875c75b0978666662",
+        "log": "qa/system242/frozen460/lab-scientists166.log",
+        "sha256": "df77a70d5339961ee2d29e35d2f3b99e20fc171c1f5bfc1faac33181f6c0a2de"
+      }
+    },
+    {
+      "id": "home339-replay",
+      "original": "tests/home339-replay.cjs",
+      "originalSha256": "c77e4cda47801b85e897e8e8cb514b7a00e87f1b169e87226e1f63df018d1bb8",
+      "current": "tools/repair456/home-replay.cjs",
+      "command": [
+        "node",
+        "tools/repair456/home-replay.cjs"
+      ],
+      "currentSha256": "f65785dd586e53c35622ce5fdb93e526ded82d3e72f76a29fca1857a9e289d95",
+      "companions": [
+        "home339-interactions",
+        "home339-integration",
+        "home455-native",
+        "home455-ui",
+        "home455-balcony"
+      ],
+      "reason": "Current Home434 geometry requires the explicit2358-state current replay;339history remains unavailable.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "7f08cf8e0c8b31e9acab088875c75b0978666662",
+        "log": "qa/system242/frozen460/home339-replay.log",
+        "sha256": "24bbff8b204e7d7e6d6af4a22aa9e37336c1d7e6d993ccd93a5cfd3224e2b555"
+      }
+    },
+    {
+      "id": "remaining455-uptown",
+      "original": "tests/remaining455-uptown.cjs",
+      "originalSha256": "9d1d1c8d5f99c741724eea800c401303e6cba8a209e4c7c0e53eead182e3aaad",
+      "current": "tools/repair456/uptown-current.cjs",
+      "command": [
+        "node",
+        "tools/repair456/uptown-current.cjs"
+      ],
+      "currentSha256": "fc358c416c8b9cae2e4f7b1cd7bb1192bc21dddacbe91f68f31ac0750adccece",
+      "companions": [
+        "repair456-native"
+      ],
+      "reason": "Whole mirrored lab source panels replace mid-room cuts; other districts remain unmirrored.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "7f08cf8e0c8b31e9acab088875c75b0978666662",
+        "log": "qa/system242/frozen460/remaining455-uptown.log",
+        "sha256": "f5c5b1ff1669486674d2f46ebcd09befb8cff172ef7db482b327c08336b9e7c9"
+      }
+    },
+    {
+      "id": "uptown455-native",
+      "original": "tests/uptown-rebuild.cjs",
+      "originalSha256": "052843a26ed19f36f7079d1391865b8fe63327c0d931880f6e67e2840d79fb89",
+      "current": "tools/repair456/uptown-native.cjs",
+      "command": [
+        "node",
+        "tools/repair456/uptown-native.cjs"
+      ],
+      "currentSha256": "8a3e9062cd47be43d922234be5e1fb61af11583eb4ab1fdbf410c60f7c19f252",
+      "companions": [
+        "repair456-native"
+      ],
+      "reason": "User-approved bottom escape and clipped final source panel; retain campaign handoff and coverage assertions.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "7f08cf8e0c8b31e9acab088875c75b0978666662",
+        "log": "qa/system242/frozen460/uptown455-native.log",
+        "sha256": "47012a40814b7f502b450327996e944599402e3f01a0f1fe10251b15d714fb40"
+      }
+    },
+    {
+      "id": "lab455-workers",
+      "original": "tests/lab-workers165.cjs",
+      "originalSha256": "ac9abd3de2e74fa1ca39efa05116acfd19a99158e4cd626048bf22d03b584a34",
+      "current": "tools/repair456/worker-ground.cjs",
+      "command": [
+        "node",
+        "tools/repair456/worker-ground.cjs"
+      ],
+      "currentSha256": "5f23c7f845ca0f588bb91942ef6b9ce84f721b99ab4f6f46b14ec115adb8e06d",
+      "companions": [
+        "repair456-native"
+      ],
+      "reason": "Native245 scale replaces obsolete205 fixture value; actual opaque grounding and identity retained.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "7f08cf8e0c8b31e9acab088875c75b0978666662",
+        "log": "qa/system242/frozen460/lab455-workers.log",
+        "sha256": "f53ce0acb8c6c5530b21367f212cba137a577d051afb0a3750c941fc1e6a35ab"
+      }
+    },
+    {
+      "id": "park455-frozen",
+      "original": "tests/park158.cjs",
+      "originalSha256": "dcc24fe6c11865dac168d09ceac3a37dfcb3804e07bd2c49f1aaa52abcfb9969",
+      "current": "tools/repair456/park.cjs",
+      "command": [
+        "node",
+        "tools/repair456/park.cjs"
+      ],
+      "currentSha256": "4fe79ba8cc902dc08b1d5ed827dabf335fc9210becd77b860d826e09c97d27cb",
+      "companions": [
+        "repair456-native"
+      ],
+      "reason": "Both physically distinct fork labels remain visible; actual route admission is tested separately.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "7f08cf8e0c8b31e9acab088875c75b0978666662",
+        "log": "qa/system242/frozen460/park455-frozen.log",
+        "sha256": "ec1c29a506d2f24ff6b26a3049d79b1ccdd3918334dc3bd8c36e3cf18371ddcb"
+      }
+    },
+    {
+      "id": "controller455-frozen",
+      "original": "tests/controller144.cjs",
+      "originalSha256": "08eaf1db894d1d5328e14c0f8e7559e1a2f1e955886068f7b679fff3681c1672",
+      "current": "tools/repair456/controller.cjs",
+      "command": [
+        "node",
+        "tools/repair456/controller.cjs"
+      ],
+      "currentSha256": "7b4aac458e1dec0af34712f66b6fc36af26c1e510d7cbf7d9ecca6069fafcbe0",
+      "companions": [
+        "gamepad-current",
+        "controller157-current"
+      ],
+      "reason": "Current one-second Reina/Forest threshold; full current controls run in addition to the legacy harness.",
+      "historical": {
+        "status": "failed",
+        "testedCommit": "7f08cf8e0c8b31e9acab088875c75b0978666662",
+        "log": "qa/system242/frozen460/controller455-frozen.log",
+        "sha256": "6280aac088283338a7c2d6caa2cf579897ffbc88f09959ddb578457f2713f0bc"
+      }
+    }
+  ],
+  "policy": {
+    "original": "tests/qa242-policy.cjs",
+    "sha256": "6fb27b435a87085f29ace154223f1d958f2120451857457aa11fd1b6a514e505",
+    "portable": "tools/qa460/policy.cjs",
+    "integration": "tools/qa460/filesystem-containment.cjs",
+    "integrationRequired": true,
+    "integrationSha256": "4e1ce7fa8486d5ff49e158f73634f9f42c4db4e75ded2af8c58b041ed222789d",
+    "portableSha256": "4fd2a5b9a7733209090562328cdd10b3030456d95ecf93e70bf3d28be0c398de"
+  },
+  "approval": {
+    "gameCertified": false,
+    "ownerEvidence": "pending"
+  }
+}

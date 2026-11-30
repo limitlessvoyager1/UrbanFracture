@@ -19,7 +19,28 @@ function react(g,e,tier,dir,arm){const hard=tier==='direct',heavy=strong(e),resi
 function impact(g,a){if(a.impacted136||g.player.hold?.victim!==a.victim)return;apply(g,a);const p=g.player,v=a.victim,q=a.pair,s=sample(q,C.impact),body=landing(g,a);a.impacted136=true;a.results136=[];a.contacts136.add(v.id);g.release(p);v.inv=0;v.pairVisual=null;v.x=s.cx;v.y=q.groundY;const hp=v.hp;g.damage(v,a.damage136.primary,q.dir,true,{force:true,grab:true,attacker:p,powerbombTier136:'primary'});v.grappleZ=v.grappleAngle=v.grapplePivot=0;v.noBounce=true;v.fallFrom=v.fallTo=v.x;v.downAge=Math.max(.32,v.downAge);v.landed=true;v.reapGround119=true;g.land(v);a.results136.push({id:v.id,tier:'primary',damage:hp-v.hp});
 let direct=0,shock=0;for(const e of g.enemies){if(!eligible(g,e,v)||a.contacts136.has(e.id))continue;const b=targetBox(g,e),tier=overlap(body,b)?'direct':Math.hypot(e.x-body.x,e.y-body.y)<=a.shockRadius136?'shock':null;if(!tier)continue;a.contacts136.add(e.id);const arm=N.DragonTail121.armor(e,g.time),before=e.hp,dir=Math.sign(e.x-body.x)||q.dir,knock=tier==='direct'&&!strong(e)&&!boss(e);const hit=g.damage(e,a.damage136[tier],dir,knock,{attacker:p,powerbombTier136:tier});a.results136.push({id:e.id,tier,damage:before-e.hp,connected:hit,armor:arm,hurtbox:b});if(hit){react(g,e,tier,dir,arm);if(tier==='direct')direct++;else shock++;}}
 p.grappleZ=0;p.powerbomb136={phase:'IMPACT',frame:C.impact*60};g.chargeHitstop130=Math.max(g.chargeHitstop130||0,C.hitStop);g.shake=Math.max(g.shake,5);g.effects.push({kind:'powerbomb136',x:body.x,y:body.y,radius:a.shockRadius136,life:.32,total:.32,direct});g.event('powerbombImpact136',{direct,shock});if(shock)g.event('powerbombShock136',{count:shock});g.event('powerSlam');}
-P.holdAction=function(key,input={}){const p=this.player,h=p.hold;if(p.type!=='broxton'||key!=='special'||!h)return old.holdAction.call(this,key,input);if(p.act||p.cd>0||p.specialCd>0)return true;if(p.hp<=C.cost){this.fx(p.x,p.y-125,'NEED '+(C.cost+1)+' HP','#ffb28b');return true;}p.hp-=C.cost;p.specialCd=C.cooldown;this.start(p,'broxPowerSlam',C.total,C.impact,{victim:h.victim,powerbomb136:true});p.inv=Math.max(p.inv,C.total+.025);h.idle=0;p.holdBuffer=null;this.event('powerGrab');return true;};
+function beginSpecial(g) {
+  const p=g.player,h=p.hold;
+  if(p.type!=='broxton'||!h||p.act||p.cd>0||p.specialCd>0)return false;
+  const waived=N.FeastFleet397?.waiveHP(g);
+  if(p.hp<=C.cost&&!waived){g.fx(p.x,p.y-125,'NEED '+(C.cost+1)+' HP','#ffb28b');return false;}
+  g.start(p,'broxPowerSlam',C.total,C.impact,{victim:h.victim,powerbomb136:true});
+  if(!p.act?.powerbomb136)return false;
+  if(waived) N.FeastFleet397.waiveHP(g,true);
+  else p.hp-=C.cost;
+  p.specialCd=C.cooldown;
+  p.inv=Math.max(p.inv,C.total+.025);
+  h.idle=0;
+  p.holdBuffer=null;
+  g.event('powerGrab');
+  return true;
+}
+P.holdAction=function(key,input={}){
+  if(this.player.type!=='broxton'||key!=='special'||!this.player.hold)
+    return old.holdAction.call(this,key,input);
+  beginSpecial(this);
+  return true;
+};
 P.start=function(p,name,total,hitAt,o={}){const r=old.start.call(this,p,name,total,hitAt,o),a=p.act;if(p===this.player&&p.type==='broxton'&&a?.powerbomb136){const q=a.pair,v=a.victim;if(!q||!v)return r;q.definition='powerbomb136';q.heroScale136=scale(this,p);q.body136=shape(this,v);q.startVictimX136=v.x;q.startVictimY136=v.y-q.pivot*q.body136.scale;q.landingX136=N.clamp(p.x+p.dir*54,this.bounds.min+30,this.bounds.max-30);q.jumpHeight136=C.characterHeight*q.heroScale136*C.heightRatio;const pts=rotated(q,q.dir*Math.PI/2);q.landingY136=q.groundY-Math.max(...pts.map(p=>p.y));a.damage136=values(comboDamage(this));a.contacts136=new Set();a.shockRadius136=C.characterWidth*q.heroScale136*C.shockWidths;a.results136=[];a.damage=a.damage136.primary;p.powerbombAction136=a;apply(this,a);}return r;};
 P.advanceHeroAction=function(p,a,dt){if(p===this.player&&a.powerbomb136){apply(this,a);if(a.t+1e-8>=C.impact)impact(this,a);return;}return old.advanceHeroAction.call(this,p,a,dt);};
 P.hitPlayerAttack=function(a){if(a.powerbomb136){if(a.t+1e-8>=C.impact)impact(this,a);return;}return old.hitPlayerAttack.call(this,a);};
@@ -27,5 +48,5 @@ function clean(p,a){if(!a?.powerbomb136)return;p.grappleZ=0;p.powerbomb136=null;
 P.finishHeroAction=function(p,a){const r=old.finishHeroAction?.call(this,p,a);clean(p,a);return r;};
 P.tick=function(dt,input={}){const a=this.player.powerbombAction136||this.player.act,r=old.tick.call(this,dt,input);if(a?.powerbomb136&&this.player.act!==a)clean(this.player,a);return r;};
 P.reset=function(...args){if(this.player)clean(this.player,this.player.act);return old.reset.apply(this,args);};
-N.Powerbomb136={config:C,comboDamage,values,shape,rotated,jump,sample,landing,targetBox,overlap,apply,impact,eligible};
+N.Powerbomb136={beginSpecial,config:C,comboDamage,values,shape,rotated,jump,sample,landing,targetBox,overlap,apply,impact,eligible};
 })(typeof window!=='undefined'?window:globalThis);

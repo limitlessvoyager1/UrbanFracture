@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),A=require('assert/strict'),Module=require('module');
+const root=path.resolve(__dirname,'../..');process.chdir(root);require('./preserved.cjs').verify();
+const file=path.join(root,'tests/weapons249.cjs'),source=fs.readFileSync(file,'utf8');A.equal(crypto.createHash('sha256').update(source).digest('hex'),'727dbfdcac35baafc8df8972455e4387fcd32ca507d45acda225c435c0ff3395','Frozen weapons249 fixture changed');
+const anchor=source.split(/\r?\n/).find(s=>s.startsWith('for(const roll of [.0,.499999,.5,.99999])'));
+A(anchor);A.equal(source.split(anchor).length,2);
+const replacement=`for(const [seed,target]of [[4071982377,1],[3597450471,2147483647],[2281717760,2147483648],[1584200935,4294967295]]){const{g,p}=setup('broxton');W.newRun(g,seed);W.equip(g,'pipe');const item=p.heldWeapon248,id=item.id,uses=item.uses,old=sb.Math.random;sb.Math.random=()=>.123456;g.knockDown(p,-1,1);const roll=target/4294967296;assert.equal(p.weaponLossRoll249,roll,'authored xorshift boundary');assert.equal(g.weaponRun248.rolls,1);assert.equal(p.heldWeapon248,null);const record=g.weaponRun248.records[id],ground=W.drops(g);assert.equal(record.location,roll<.5?'destroyed':'ground');assert.equal(ground.length,roll<.5?0:1);if(roll>=.5){assert.equal(ground[0],item);assert.equal(ground[0].uses,uses);assert.equal(ground[0].landedAt248,g.time+.38);assert.equal(ground[0].salvage248,true);}g.knockDown(p,-1,1);assert.equal(g.weaponRun248.rolls,1,'no reroll during existing knockdown');sb.Math.random=old;console.log('CURRENT JOURNAL BOUNDARY',JSON.stringify({seed,target,roll,location:record.location}));}`;
+const m=new Module(file);m.filename=file;m.paths=Module._nodeModulePaths(path.dirname(file));m._compile(source.replace(anchor,replacement),file);
+
+require('./preserved.cjs').verify();console.log('CURRENT484 exact published482 weapon journal boundary; all other original249 assertions retained; original failed receipt remains Failed.');

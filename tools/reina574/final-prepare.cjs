@@ -1,0 +1,3 @@
+const fs=require('fs');fs.mkdirSync('reports574/sample-render',{recursive:true});for(const f of fs.readdirSync('reports574/render'))fs.copyFileSync('reports574/render/'+f,'reports574/sample-render/'+f);
+let s=fs.readFileSync('tools/reina574/matrix.cjs','utf8').replace("onFrame&&m.id==='reap'&&v.down>0||", "onFrame&&m.id==='reap'&&v.down>0&&v.down<.36||");fs.writeFileSync('tools/reina574/matrix.cjs',s);
+s=fs.readFileSync('tools/reina574/render-current.cjs','utf8').replace("await require('./reap-proof.cjs').run(r);return;", "await require('./reap-proof.cjs').run(r);await require('./recovery-proof.cjs').run(r);return;");fs.writeFileSync('tools/reina574/render-current.cjs',s);

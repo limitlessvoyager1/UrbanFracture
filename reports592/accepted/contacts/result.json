@@ -1,0 +1,3575 @@
+{
+  "rows": [
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "front-idle",
+      "state": {
+        "t": 0,
+        "hp": 60,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 468,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -28.535117167004916,
+        "near": [
+          -17.963688595576343,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 10,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 135.3492242516,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 96.28134806676799,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522338
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "front-knee",
+      "state": {
+        "t": 0.2333333333333333,
+        "heroAction": "knee",
+        "actionTime": 0.23333333333333334,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 53,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.23000000000000004,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 23,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 61.16925434369598,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230902
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "rear-idle",
+      "state": {
+        "t": 0,
+        "hp": 60,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 468,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 2,
+        "k": 1.4698448503200001,
+        "dx": -30.236776819192638,
+        "near": [
+          -24.47802195537941,
+          -90.70038910505836,
+          41.75097276264591,
+          20.155642023346303
+        ],
+        "hand": [
+          38.007782101167315,
+          -80.91050583657587
+        ],
+        "far": [
+          67.66536964980544,
+          -90.4124513618677
+        ],
+        "narrow592": false,
+        "victim": 36,
+        "rear": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 148.57782790448,
+          "y": 231.07410965932263,
+          "nearestBodyPixel": 0.4286274837672846
+        },
+        "far": {
+          "x": 104.9857755731997,
+          "y": 217.1077239609513,
+          "nearestBodyPixel": 5.899185945517529
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "rear-knee",
+      "state": {
+        "t": 0.18333333333333332,
+        "heroAction": "knee",
+        "actionTime": 0.18333333333333332,
+        "total": 0.34,
+        "hitAt": 0.15,
+        "hp": 52,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 468,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 3,
+        "k": 1.4698448503200001,
+        "dx": -13.089947098977703,
+        "near": [
+          -21.54708995612056,
+          -90.2095238095238,
+          39.46666666666666,
+          19.73333333333333
+        ],
+        "hand": [
+          20.86095238095238,
+          -80.90666666666667
+        ],
+        "far": [
+          34.39238095238095,
+          -89.08190476190475
+        ],
+        "narrow592": true,
+        "victim": 49,
+        "rear": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 148.57782790448,
+          "y": 231.0797526434432,
+          "nearestBodyPixel": 0.42963910712589165
+        },
+        "far": {
+          "x": 128.6887273012928,
+          "y": 219.0634210290176,
+          "nearestBodyPixel": 0.3176679396510053
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike1/startup",
+      "state": {
+        "t": 0,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 60,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 468,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -28.535117167004916,
+        "near": [
+          -17.963688595576343,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 62,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 135.3492242516,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 96.28134806676799,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522338
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike1/contact",
+      "state": {
+        "t": 0.19999999999999998,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 53,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 62,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 61.16925434369598,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230902
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike1/recovery",
+      "state": {
+        "t": 0.3333333333333333,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 53,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 62,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 60.281348066768004,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522408
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike2/startup",
+      "state": {
+        "t": 0.36666666666666664,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 53,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.09666666666666673,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 62,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 60.281348066768004,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522408
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike2/contact",
+      "state": {
+        "t": 0.5666666666666668,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 46,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 62,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 61.16925434369598,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230902
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike2/recovery",
+      "state": {
+        "t": 0.7000000000000005,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 46,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 62,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 60.281348066768004,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522408
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike3/startup",
+      "state": {
+        "t": 0.7666666666666674,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 46,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.06333333333333341,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 62
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike3/contact",
+      "state": {
+        "t": 0.966666666666668,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 39,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 491.1111111111111,
+        "victimX": 423.1111111111111,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 62
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike3/recovery",
+      "state": {
+        "t": 1.100000000000001,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 39,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 488,
+        "victimX": 420,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 62
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike4/startup",
+      "state": {
+        "t": 1.2166666666666672,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 39,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 488,
+        "victimX": 420,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.013333333333333412,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 62
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike4/contact",
+      "state": {
+        "t": 1.4166666666666665,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 30,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 488,
+        "victimX": 415,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.5333333333333333,
+        "flight": false,
+        "held": false,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 62,
+        "committedRelease": true
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": -1,
+      "label": "strike4/recovery",
+      "state": {
+        "t": 1.5499999999999994,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 30,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 488,
+        "victimX": 359.0329218106999,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.39999999999999997,
+        "flight": false,
+        "held": false,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 62,
+        "committedRelease": true
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 5.794529328963671
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "front-idle",
+      "state": {
+        "t": 0,
+        "hp": 60,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 532,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -28.535117167004916,
+        "near": [
+          -17.963688595576343,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 75,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 184.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 223.71865193323202,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.573622531252227
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "front-knee",
+      "state": {
+        "t": 0.2333333333333333,
+        "heroAction": "knee",
+        "actionTime": 0.23333333333333334,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 53,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.23000000000000004,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 88,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 258.83074565630403,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230858
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "rear-idle",
+      "state": {
+        "t": 0,
+        "hp": 60,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 532,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 2,
+        "k": 1.4698448503200001,
+        "dx": -30.236776819192638,
+        "near": [
+          -24.47802195537941,
+          -90.70038910505836,
+          41.75097276264591,
+          20.155642023346303
+        ],
+        "hand": [
+          38.007782101167315,
+          -80.91050583657587
+        ],
+        "far": [
+          67.66536964980544,
+          -90.4124513618677
+        ],
+        "narrow592": false,
+        "victim": 101,
+        "rear": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 171.42217209552,
+          "y": 231.07410965932263,
+          "nearestBodyPixel": 0.4286274837672846
+        },
+        "far": {
+          "x": 215.0142244268003,
+          "y": 217.1077239609513,
+          "nearestBodyPixel": 6.769700412381049
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "rear-knee",
+      "state": {
+        "t": 0.18333333333333332,
+        "heroAction": "knee",
+        "actionTime": 0.18333333333333332,
+        "total": 0.34,
+        "hitAt": 0.15,
+        "hp": 52,
+        "maxHp": 60,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 532,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 3,
+        "k": 1.4698448503200001,
+        "dx": -13.089947098977703,
+        "near": [
+          -21.54708995612056,
+          -90.2095238095238,
+          39.46666666666666,
+          19.73333333333333
+        ],
+        "hand": [
+          20.86095238095238,
+          -80.90666666666667
+        ],
+        "far": [
+          34.39238095238095,
+          -89.08190476190475
+        ],
+        "narrow592": true,
+        "victim": 114,
+        "rear": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 171.42217209552,
+          "y": 231.0797526434432,
+          "nearestBodyPixel": 0.42963910712589165
+        },
+        "far": {
+          "x": 191.3112726987072,
+          "y": 219.0634210290176,
+          "nearestBodyPixel": 0.3176679396510053
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike1/startup",
+      "state": {
+        "t": 0,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 60,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 532,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -28.535117167004916,
+        "near": [
+          -17.963688595576343,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 127,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 184.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 223.71865193323202,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.573622531252227
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike1/contact",
+      "state": {
+        "t": 0.19999999999999998,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 53,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 127,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 258.83074565630403,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230858
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike1/recovery",
+      "state": {
+        "t": 0.3333333333333333,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 53,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 127,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 259.71865193323197,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522548
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike2/startup",
+      "state": {
+        "t": 0.36666666666666664,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 53,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.09666666666666673,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 127,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 259.71865193323197,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522548
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike2/contact",
+      "state": {
+        "t": 0.5666666666666668,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 46,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 127,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 258.83074565630403,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230858
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike2/recovery",
+      "state": {
+        "t": 0.7000000000000005,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 46,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 127,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 259.71865193323197,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522548
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike3/startup",
+      "state": {
+        "t": 0.7666666666666674,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 46,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.06333333333333341,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 127
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike3/contact",
+      "state": {
+        "t": 0.966666666666668,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 39,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 508.8888888888889,
+        "victimX": 576.8888888888889,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 127
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike3/recovery",
+      "state": {
+        "t": 1.100000000000001,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 39,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 512,
+        "victimX": 580,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 127
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike4/startup",
+      "state": {
+        "t": 1.2166666666666672,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 39,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 512,
+        "victimX": 580,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.013333333333333412,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 127
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike4/contact",
+      "state": {
+        "t": 1.4166666666666665,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 30,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 512,
+        "victimX": 585,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.5333333333333333,
+        "flight": false,
+        "held": false,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 127,
+        "committedRelease": true
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "thug",
+      "dir": 1,
+      "label": "strike4/recovery",
+      "state": {
+        "t": 1.5499999999999994,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 30,
+        "maxHp": 60,
+        "dir": -1,
+        "heroX": 512,
+        "victimX": 640.9670781893001,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.39999999999999997,
+        "flight": false,
+        "held": false,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 127,
+        "committedRelease": true
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 5.64607134572529
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "front-idle",
+      "state": {
+        "t": 0,
+        "hp": 44,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 468,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -28.535117167004916,
+        "near": [
+          -17.963688595576343,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 140,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 135.3492242516,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 96.28134806676799,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522338
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "front-knee",
+      "state": {
+        "t": 0.2333333333333333,
+        "heroAction": "knee",
+        "actionTime": 0.23333333333333334,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 37,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.23000000000000004,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 153,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 61.16925434369598,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230902
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "rear-idle",
+      "state": {
+        "t": 0,
+        "hp": 44,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 468,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 2,
+        "k": 1.4698448503200001,
+        "dx": -30.236776819192638,
+        "near": [
+          -24.47802195537941,
+          -90.70038910505836,
+          41.75097276264591,
+          20.155642023346303
+        ],
+        "hand": [
+          38.007782101167315,
+          -80.91050583657587
+        ],
+        "far": [
+          67.66536964980544,
+          -90.4124513618677
+        ],
+        "narrow592": false,
+        "victim": 166,
+        "rear": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 148.57782790448,
+          "y": 231.07410965932263,
+          "nearestBodyPixel": 0.4286274837672846
+        },
+        "far": {
+          "x": 104.9857755731997,
+          "y": 217.1077239609513,
+          "nearestBodyPixel": 0.9916440553344926
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "rear-knee",
+      "state": {
+        "t": 0.18333333333333332,
+        "heroAction": "knee",
+        "actionTime": 0.18333333333333332,
+        "total": 0.34,
+        "hitAt": 0.15,
+        "hp": 36,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 468,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 3,
+        "k": 1.4698448503200001,
+        "dx": -13.089947098977703,
+        "near": [
+          -21.54708995612056,
+          -90.2095238095238,
+          39.46666666666666,
+          19.73333333333333
+        ],
+        "hand": [
+          20.86095238095238,
+          -80.90666666666667
+        ],
+        "far": [
+          62.58285714285714,
+          -88.8
+        ],
+        "narrow592": false,
+        "victim": 179,
+        "rear": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 148.57782790448,
+          "y": 231.0797526434432,
+          "nearestBodyPixel": 0.42963910712589165
+        },
+        "far": {
+          "x": 87.25310104465281,
+          "y": 219.477777291584,
+          "nearestBodyPixel": 0.5406766863456293
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike1/startup",
+      "state": {
+        "t": 0,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 44,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 468,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -28.535117167004916,
+        "near": [
+          -17.963688595576343,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 192,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 135.3492242516,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 96.28134806676799,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522338
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike1/contact",
+      "state": {
+        "t": 0.19999999999999998,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 37,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 192,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 61.16925434369598,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230902
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike1/recovery",
+      "state": {
+        "t": 0.3333333333333333,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 37,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 192,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 60.281348066768004,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522408
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike2/startup",
+      "state": {
+        "t": 0.36666666666666664,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 37,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.09666666666666673,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 192,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 60.281348066768004,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522408
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike2/contact",
+      "state": {
+        "t": 0.5666666666666668,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 30,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 192,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 61.16925434369598,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230902
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike2/recovery",
+      "state": {
+        "t": 0.7000000000000005,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 30,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 192,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 60.281348066768004,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522408
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike3/startup",
+      "state": {
+        "t": 0.7666666666666674,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 30,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 432,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.06333333333333341,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 192
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike3/contact",
+      "state": {
+        "t": 0.966666666666668,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 23,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 491.1111111111111,
+        "victimX": 423.1111111111111,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 192
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike3/recovery",
+      "state": {
+        "t": 1.100000000000001,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 23,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 488,
+        "victimX": 420,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 192
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike4/startup",
+      "state": {
+        "t": 1.2166666666666672,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 23,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 488,
+        "victimX": 420,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.013333333333333412,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 192
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike4/contact",
+      "state": {
+        "t": 1.4166666666666665,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 14,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 488,
+        "victimX": 415,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.5333333333333333,
+        "flight": false,
+        "held": false,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 192,
+        "committedRelease": true
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": -1,
+      "label": "strike4/recovery",
+      "state": {
+        "t": 1.5499999999999994,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 14,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 488,
+        "victimX": 359.0329218106999,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.39999999999999997,
+        "flight": false,
+        "held": false,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 192,
+        "committedRelease": true
+      },
+      "sockets": {
+        "near": {
+          "x": 99.34922425159999,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 17.544430425711163
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "front-idle",
+      "state": {
+        "t": 0,
+        "hp": 44,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 532,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -28.535117167004916,
+        "near": [
+          -17.963688595576343,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 205,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 184.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 223.71865193323202,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.573821128011394
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "front-knee",
+      "state": {
+        "t": 0.2333333333333333,
+        "heroAction": "knee",
+        "actionTime": 0.23333333333333334,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 37,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.23000000000000004,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 218,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 258.83074565630403,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230858
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "rear-idle",
+      "state": {
+        "t": 0,
+        "hp": 44,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 532,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 2,
+        "k": 1.4698448503200001,
+        "dx": -30.236776819192638,
+        "near": [
+          -24.47802195537941,
+          -90.70038910505836,
+          41.75097276264591,
+          20.155642023346303
+        ],
+        "hand": [
+          38.007782101167315,
+          -80.91050583657587
+        ],
+        "far": [
+          67.66536964980544,
+          -90.4124513618677
+        ],
+        "narrow592": false,
+        "victim": 231,
+        "rear": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 171.42217209552,
+          "y": 231.07410965932263,
+          "nearestBodyPixel": 0.4286274837672846
+        },
+        "far": {
+          "x": 215.0142244268003,
+          "y": 217.1077239609513,
+          "nearestBodyPixel": 0.1086590358913242
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "rear-knee",
+      "state": {
+        "t": 0.18333333333333332,
+        "heroAction": "knee",
+        "actionTime": 0.18333333333333332,
+        "total": 0.34,
+        "hitAt": 0.15,
+        "hp": 36,
+        "maxHp": 220,
+        "dir": 1,
+        "heroX": 500,
+        "victimX": 532,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 3,
+        "k": 1.4698448503200001,
+        "dx": -13.089947098977703,
+        "near": [
+          -21.54708995612056,
+          -90.2095238095238,
+          39.46666666666666,
+          19.73333333333333
+        ],
+        "hand": [
+          20.86095238095238,
+          -80.90666666666667
+        ],
+        "far": [
+          62.58285714285714,
+          -88.8
+        ],
+        "narrow592": false,
+        "victim": 244,
+        "rear": true,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 171.42217209552,
+          "y": 231.0797526434432,
+          "nearestBodyPixel": 0.42963910712589165
+        },
+        "far": {
+          "x": 232.7468989553472,
+          "y": 219.477777291584,
+          "nearestBodyPixel": 0.8866392670371045
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike1/startup",
+      "state": {
+        "t": 0,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 44,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 532,
+        "lane": 0,
+        "down": 0,
+        "stun": 0,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -28.535117167004916,
+        "near": [
+          -17.963688595576343,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 257,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 184.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 223.71865193323202,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.573821128011394
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike1/contact",
+      "state": {
+        "t": 0.19999999999999998,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 37,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 257,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 258.83074565630403,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230858
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike1/recovery",
+      "state": {
+        "t": 0.3333333333333333,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.36666666666666664,
+        "hitAt": 0.2,
+        "stage": 1,
+        "hp": 37,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 257,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 259.71865193323197,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522548
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike2/startup",
+      "state": {
+        "t": 0.36666666666666664,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 37,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.09666666666666673,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 257,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 259.71865193323197,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522548
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike2/contact",
+      "state": {
+        "t": 0.5666666666666668,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 30,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 1,
+        "k": 1.4698448503200001,
+        "dx": -5.854981122742586,
+        "near": [
+          6.8307331629717005,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          47.118367346938776,
+          -90.61224489795919
+        ],
+        "far": [
+          73.09387755102041,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 257,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 258.83074565630403,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5277623580230858
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike2/recovery",
+      "state": {
+        "t": 0.7000000000000005,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.4,
+        "hitAt": 0.2,
+        "stage": 2,
+        "hp": 30,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "n": 0,
+        "k": 1.4698448503200001,
+        "dx": -4.042736224783404,
+        "near": [
+          6.528692346645167,
+          -102.6938775510204,
+          48.3265306122449,
+          24.76734693877551
+        ],
+        "hand": [
+          45.30612244897959,
+          -90.61224489795919
+        ],
+        "far": [
+          71.88571428571429,
+          -102.39183673469388
+        ],
+        "narrow592": false,
+        "victim": 257,
+        "rear": false,
+        "looseHair": true,
+        "bodyHeight": 148,
+        "source": "assets/repair587/reina-grip.png"
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 216.8140584608,
+          "nearestBodyPixel": 0.39564104173561193
+        },
+        "far": {
+          "x": 259.71865193323197,
+          "y": 199.49988606070397,
+          "nearestBodyPixel": 0.5736225312522548
+        }
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike3/startup",
+      "state": {
+        "t": 0.7666666666666674,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 30,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 500,
+        "victimX": 568,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.06333333333333341,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 257
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike3/contact",
+      "state": {
+        "t": 0.966666666666668,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 23,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 508.8888888888889,
+        "victimX": 576.8888888888889,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.26333333333333336,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 257
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike3/recovery",
+      "state": {
+        "t": 1.100000000000001,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.45,
+        "hitAt": 0.2,
+        "stage": 3,
+        "hp": 23,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 512,
+        "victimX": 580,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.13000000000000006,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 257
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike4/startup",
+      "state": {
+        "t": 1.2166666666666672,
+        "heroAction": "knee",
+        "actionTime": 0,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 23,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 512,
+        "victimX": 580,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.013333333333333412,
+        "flight": false,
+        "held": true,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 257
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike4/contact",
+      "state": {
+        "t": 1.4166666666666665,
+        "heroAction": "knee",
+        "actionTime": 0.2,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 14,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 512,
+        "victimX": 585,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.5333333333333333,
+        "flight": false,
+        "held": false,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 257,
+        "committedRelease": true
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 0.5049675991783819
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    },
+    {
+      "id": "hitch",
+      "dir": 1,
+      "label": "strike4/recovery",
+      "state": {
+        "t": 1.5499999999999994,
+        "heroAction": "knee",
+        "actionTime": 0.3333333333333333,
+        "total": 0.65,
+        "hitAt": 0.2,
+        "stage": 4,
+        "hp": 14,
+        "maxHp": 220,
+        "dir": -1,
+        "heroX": 512,
+        "victimX": 640.9670781893001,
+        "lane": 0,
+        "down": 0,
+        "stun": 0.39999999999999997,
+        "flight": false,
+        "held": false,
+        "pair": false,
+        "heroGround": 0
+      },
+      "plan": {
+        "dx": -8.73661377580381,
+        "hand": [
+          50,
+          -95
+        ],
+        "near": null,
+        "rear": false,
+        "k": 1.4698448503200001,
+        "victim": 257,
+        "committedRelease": true
+      },
+      "sockets": {
+        "near": {
+          "x": 220.6507757484,
+          "y": 210.36473921959998,
+          "nearestBodyPixel": 16.616515593210856
+        },
+        "far": null
+      },
+      "nativeUnchanged": true
+    }
+  ],
+  "textureCleanup": {
+    "sources": 4,
+    "removedPixels": 71612
+  },
+  "extraCleanup": 57074,
+  "fullCertification": false,
+  "scope": "Controlled installed Native holds and four strike stages; body-pixel socket probes are contact diagnostics, not hand-anatomy approval"
+}

@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "routes445",
+  "description": "Private level repair: opaque joins and common floors, cached pixel-equivalent glazing, Prison outdoor masks and neutral indoor artwork, realistic Subway civilian gait/idle/seated poses. Preserve native gameplay and historical evidence. Final3continuous Route74 panoramas replace tiled backdrops; native lanes and props unchanged.",
+  "files": [
+    "dist/assets/prison-rebuild/infirmary-prison.webp",
+    "dist/assets/prison-rebuild/warden-prison.webp",
+    "dist/assets/route445/homes-route74.avif",
+    "dist/assets/route445/homes-route74.webp",
+    "dist/assets/route445/stop-route74.avif",
+    "dist/assets/route445/stop-route74.webp",
+    "dist/assets/route445/woods-route74.avif",
+    "dist/assets/route445/woods-route74.webp",
+    "dist/assets/subway/civilians445.avif",
+    "dist/assets/subway/civilians445.webp",
+    "dist/environment-view156.js",
+    "dist/prison-art-view.js",
+    "dist/route74-art-view.js",
+    "dist/scenery230.js",
+    "dist/slums-art-view.js",
+    "dist/stage-panels.js",
+    "dist/subway-view238.js",
+    "qa/system242/changes/routes445.json",
+    "qa/system242/features.json",
+    "qa/system242/routes445-spec.md",
+    "qa/system242/suites.json",
+    "reports445/REPORT.md",
+    "reports445/civilian-poses.jpg",
+    "reports445/generated-package-receipts/reports342/package-source.json",
+    "reports445/generated-package-receipts/reports384/package.json",
+    "reports445/glass-equivalence.json",
+    "reports445/package-omissions.json",
+    "reports445/package-routing.json",
+    "reports445/package-verification.json",
+    "reports445/package443.json",
+    "reports445/repair-tests.json",
+    "reports445/route-panorama-omissions.json",
+    "reports445/size-before-extra-omissions.json",
+    "source-art/routes445/GENERATION.md",
+    "source-art/routes445/art-receipt.json",
+    "source-art/routes445/civilian-cutout-master.png",
+    "source-art/routes445/civilian-frames.json",
+    "source-art/routes445/homes-detail-master-0.png",
+    "source-art/routes445/homes-detail-master-1.png",
+    "source-art/routes445/homes-panorama-master.png",
+    "source-art/routes445/homes-panorama-reference.png",
+    "source-art/routes445/infirmary-neutral-master.png",
+    "source-art/routes445/infirmary-original.webp",
+    "source-art/routes445/legacy-route-assets.json",
+    "source-art/routes445/panorama-registration.json",
+    "source-art/routes445/stop-detail-master-0.png",
+    "source-art/routes445/stop-detail-master-1.png",
+    "source-art/routes445/stop-panorama-master.png",
+    "source-art/routes445/stop-panorama-reference.png",
+    "source-art/routes445/warden-neutral-master.png",
+    "source-art/routes445/warden-original.webp",
+    "source-art/routes445/woods-detail-master-0.png",
+    "source-art/routes445/woods-detail-master-1.png",
+    "source-art/routes445/woods-panorama-master.png",
+    "source-art/routes445/woods-panorama-reference.png",
+    "tests/glass445-equivalence.cjs",
+    "tests/routes445.cjs",
+    "tools/routes445/broxton244-view.cjs",
+    "tools/routes445/build.py",
+    "tools/routes445/fixture.cjs",
+    "tools/routes445/fixture444.cjs",
+    "tools/routes445/route-rebuild.cjs",
+    "tools/routes445/routes444.cjs",
+    "tools/routes445/verify.py"
+  ],
+  "features": [
+    "qa242",
+    "campaign-world",
+    "shared-fighter-rendering"
+  ],
+  "entities": {
+    "characters": [
+      "all-fighters"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "campaign-world",
+      "shared-fighter-rendering",
+      "qa242",
+      "fighter-rendering",
+      "asset-loading"
+    ],
+    "levels": [
+      "route74-woods",
+      "route74-stop",
+      "route74-homes",
+      "slums-street",
+      "slums-store",
+      "slums-floor1",
+      "slums-floor2",
+      "slums-floor3",
+      "slums-floor4",
+      "slums-floor5",
+      "slums-roof",
+      "slums-store-departments",
+      "slums-store-receiving",
+      "slums-loading-street",
+      "slums-marian-merge",
+      "slums-arnell-way",
+      "slums-neighbor-roof",
+      "slums-descent5",
+      "slums-descent4",
+      "slums-descent3",
+      "slums-descent2",
+      "slums-descent1",
+      "slums-marian-street",
+      "slums-tavern",
+      "slums-arnell-street",
+      "slums-colt",
+      "prison-yard",
+      "prison-recreation",
+      "prison-mess",
+      "prison-hall",
+      "prison-infirmary",
+      "prison-commissary",
+      "prison-laundry",
+      "prison-checkpoint",
+      "prison-security",
+      "prison-armory",
+      "prison-block-c",
+      "prison-block-b",
+      "prison-block-a",
+      "prison-administration",
+      "prison-warden",
+      "subway-arrival",
+      "subway-maintenance",
+      "subway-departure",
+      "subway-car",
+      "subway-tunnel",
+      "all-rendered-scenes",
+      "cache-store-rivermere-open",
+      "cache-store-chinese",
+      "cache-store-game-shop"
+    ]
+  },
+  "newContent": [
+    {
+      "id": "subway-civilians445",
+      "type": "asset",
+      "spec": "qa/system242/routes445-spec.md",
+      "suites": [
+        "routes445-level-repairs"
+      ],
+      "visualScenarios": [
+        "routes445-native-level-repairs"
+      ]
+    },
+    {
+      "id": "prison-neutral445",
+      "type": "asset",
+      "spec": "qa/system242/routes445-spec.md",
+      "suites": [
+        "routes445-level-repairs"
+      ],
+      "visualScenarios": [
+        "routes445-native-level-repairs"
+      ]
+    },
+    {
+      "id": "route445-continuous-panorama",
+      "type": "asset",
+      "spec": "qa/system242/routes445-spec.md",
+      "suites": [
+        "route445-rebuild-current",
+        "routes445-level-repairs"
+      ],
+      "visualScenarios": [
+        "routes445-native-level-repairs"
+      ]
+    }
+  ],
+  "risks": {
+    "visual": true,
+    "performance": true,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "R74-445-001",
+    "SLM-445-001",
+    "SUB-445-001",
+    "PRI-445-001"
+  ]
+}

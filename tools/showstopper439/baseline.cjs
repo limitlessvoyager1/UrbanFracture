@@ -1,0 +1,6 @@
+'use strict';
+// Exact opening-source diagnostic, not an owner-approved release baseline/waiver.
+const fs=require('fs'),cp=require('child_process'),path=require('path'),root=path.resolve(__dirname,'../..'),base='a2be0bd5b926dc399c10756da99620cee612897f',read=fs.readFileSync,cache=new Map(),rows=[];
+fs.readFileSync=function(file,options){if(typeof file==='string'){const p=path.relative(root,path.resolve(file)).replace(/\\/g,'/');if(p.startsWith('dist/')){if(!cache.has(p))cache.set(p,cp.execFileSync('git',['show',base+':'+p],{cwd:root,maxBuffer:30e6}));const bytes=cache.get(p);return typeof options==='string'?bytes.toString(options):options?.encoding?bytes.toString(options.encoding):bytes;}}return read.call(this,file,options);};
+try{for(const file of['tests/charge141.cjs','tests/controller144.cjs','tests/home339-replay.cjs']){try{require(root+'/'+file);rows.push({file,status:'passed'});}catch(e){rows.push({file,status:'failed',message:e.message,actual:e.actual,expected:e.expected});}}}finally{fs.readFileSync=read;}
+fs.mkdirSync('reports439',{recursive:true});fs.writeFileSync('reports439/opening-baseline-diagnostic.json',JSON.stringify({source:base,scope:'Exact opening dist bytes read from Git for unchanged existing tests; reproduction only, no release baseline approval or failure waiver',rows},null,2));console.log(JSON.stringify(rows));

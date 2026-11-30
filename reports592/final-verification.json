@@ -1,0 +1,29 @@
+{
+  "build": 592,
+  "publication": "Local repair candidate; not deployed. Last verified live Build590.",
+  "baselineCommit": "a18fa13dde49fb11102f5062fac205c95302412d",
+  "qaRun": "reports242/runs/20261129T220021952Z-d25f864e/report.json",
+  "qaReportSHA256": "4be5d98c44d41b8f96d6be9a47cca9d3817577fb0927dbcb27aa57fa94549630",
+  "counts": {
+    "executed": 17,
+    "passed": 13,
+    "failed": 4,
+    "blocked": 0,
+    "notExecuted": 748,
+    "needsReview": 0
+  },
+  "sourceChangedDuringTests": false,
+  "failedSuites": [
+    "reap575-legacy279",
+    "reap575-legacy-r2",
+    "reap575-legacy-spacing",
+    "reap575-animations"
+  ],
+  "nativeCases": 1872,
+  "nativeStarted": 1848,
+  "nativeRejected": 24,
+  "nativeFailures": 0,
+  "controlledRenderedStates": 124,
+  "visualCertification": false,
+  "githubStackMerged": false
+}

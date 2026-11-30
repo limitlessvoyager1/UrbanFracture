@@ -1,0 +1,44 @@
+fatal: path 'dist\worker-regular233-data.js' exists on disk, but not in '44d5352a'
+node:child_process:955
+    throw err;
+    ^
+
+Error: Command failed: git show 44d5352a:dist\worker-regular233-data.js
+fatal: path 'dist\worker-regular233-data.js' exists on disk, but not in '44d5352a'
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:916:11)
+    at Object.execFileSync (node:child_process:952:15)
+    at data (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\resolution342\data.cjs:4:56)
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\resolution342\data.cjs:5:82)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12) {
+  status: 128,
+  signal: null,
+  output: [
+    null,
+    '',
+    "fatal: path 'dist\\worker-regular233-data.js' exists on disk, but not in '44d5352a'\n"
+  ],
+  pid: 41000,
+  stdout: '',
+  stderr: "fatal: path 'dist\\worker-regular233-data.js' exists on disk, but not in '44d5352a'\n"
+}
+
+Node.js v22.21.0
+Traceback (most recent call last):
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\worker-reaction246.py", line 23, in <module>
+    p=Path(f'dist/worker-{name}233-data.js');d=metadata(str(p),f'WorkerArt233.{name}','44d5352a');src='dist/'+d['src'];source_bytes=subprocess.check_output(['git','show','44d5352a:'+src]);im=Image.open(io.BytesIO(source_bytes)).convert('RGBA');digest=hashlib.sha256(source_bytes).hexdigest()
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\metadata342.py", line 7, in metadata
+    return json.loads(subprocess.check_output(args,cwd=ROOT))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tools\\resolution342\\data.cjs', 'dist\\worker-regular233-data.js', 'WorkerArt233.regular', '44d5352a']' returned non-zero exit status 1.

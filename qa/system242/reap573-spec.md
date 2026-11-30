@@ -1,0 +1,11 @@
+# Reap573 local presentation and QA prerequisite correction
+
+Preserve all prior source, art and receipts; no merge or deployment. Reap573 uses a separate default-costume Reina-only12pose sheet and each victim's retained identity-specific body. Do not draw a second baked enemy. Preserve one calibrated anatomy scale and all original source bytes. Alternate costumes retain their previous renderer and remain an explicit review gap.
+
+Native Reap damage, hit times, invulnerability, action/step timing and physical coordinates are unchanged. Normalize presentation using the existing speed119factor; aim the rigid forearm layer at the visible grounded face. Preserve arm length and body shape. Center/orient the floor texture consistently, retain authored recovery poses, and constrain pre-impact rendering above the floor with a bounded-angle transition to native landing. Renderer-only offsets do not modify Native collision/ownership/damage. Full anatomical/artistic/motion certification is separate from declared-landmark endpoint checks.
+
+Native QA573 must include the shipping Grapple301Data prerequisite and actual Downtown mode flags. The earlier adapter omitted data required to select the301trajectory. Preserve earlier receipts as bounded evidence; never relabel them full-trajectory passes. Frozen279fixed-frame/root-spacing expectations and378Broxton R2 remain visible if incompatible; verify current event boundaries without rewriting frozen assertions. Normal ordinary Reap requests28damage; current enforcer Reap requests20. Do not change those values to satisfy tests.
+
+Free Defector specialists may use the existing physical separation, while their AI, threat budget, commitments, startup, recovery, dormant and grapple states retain authority. No offensive-role reassignment or boss protection bypass. Validate the before/after specialist cases and mixed crowds.
+
+Require162roster/variant-facing Reap probes, every admitted action frame, actual forearm drawImage endpoint checks, floor constraint, Native/RNG/source preservation, targeted30/60/120Hz event tests, exact original artwork hash, current controller/held-grab regressions and visible unresolved legacy failures. Full campaign, alternate costumes, human motion/art review, hardware, performance and full-release checks remain open.

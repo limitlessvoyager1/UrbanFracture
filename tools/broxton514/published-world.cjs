@@ -1,0 +1,5 @@
+'use strict';
+const crypto=require('node:crypto'),vm=require('node:vm');
+const SHA='7f96c5e75ad313f01092c24c777eb7455c252c10e0ee477057a76efcd2c91273';
+function install(bytes,sb){bytes=Buffer.from(bytes.toString().replaceAll("\r\n","\n"));if(crypto.createHash('sha256').update(bytes).digest('hex')!==SHA)throw Error('Published world350 scale source SHA changed');const source=bytes.toString(),base=source.match(/^const fighterScale=(.+);$/m)?.[1],visual=source.match(/visualFighterScale:(\(f,g\)=>fighterScale\(f,g\)\*1\.10),fire,missile/)?.[1];if(!base||!visual)throw Error('Published world350 scale anchors changed');const provider=vm.runInContext('(function(){const N=NeonCombat;const fighterScale='+base+';return{fighterScale,visualFighterScale:'+visual+'};})()',sb,{filename:'nightshade-world350.js:authoredScale'});sb.NightshadeWorld348=provider;return{source:'dist/nightshade-world350.js',sourceSHA256:SHA,baseCode:base,visualCode:visual,scope:'Exact authored pure scale providers only. Mixed world/fire rendering and its Native aim wrappers not installed.'};}
+module.exports={install,SHA};

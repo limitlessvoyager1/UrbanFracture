@@ -1,0 +1,1 @@
+Initial direct deepStrictEqual between in-memory rows and JSON-parsed baseline attempted an enormous object diff and exhausted its array buffer. The initial run is not counted passing. Replacement compares exact JSON-serialized rows and saves compact differences before setting exit status. No gameplay changes were made for this fixture correction.

@@ -1,0 +1,3 @@
+const fs=require('fs');let s=fs.readFileSync('tools/repair558/primary-proof.cjs','utf8').replace('k=api.data.scale*1.10*.95;','k=api.data.scale*1.10*.95*r.sb.HeroSize562.factor({type:\'forest\'});');fs.writeFileSync('tools/repair562/primary-proof.cjs',s);
+s=fs.readFileSync('tools/repair560/render-proof.cjs','utf8').replaceAll('api.data.muzzles[index]','(api.texture(index).registration?.muzzle||api.data.muzzles[index])');fs.writeFileSync('tools/repair562/crossbow-proof.cjs',s);
+s=fs.readFileSync('tools/repair559/proof.cjs','utf8').replace("'../repair558/primary-proof.cjs'","'./primary-proof.cjs'");fs.writeFileSync('tools/repair562/shared-proof.cjs',s);

@@ -17,7 +17,7 @@ P.catchPunch=function(e,a=e.act){if(['leroyKnuckles102','leroyPunch','uppercut']
  if(p.type!=='reina'||!p.hold?.counter)return true; // Non-knife weapons retain their automatic behind-the-attacker evade.
  const label=isKnife?'KNIFE DISARM':isKick?(choice>0?'FOREARM COUNTER':'REAR GRAB COUNTER'):(choice>0?'COMBO COUNTER':'HIP TOSS COUNTER');
  this.fx(p.x,p.y-150,label,'#fff0a0');p.counterCue=.85;p.holdBuffer=null;p.attackGesture=null;p.attackCanceled=true;this.buffer=null;
- if(isKnife){e.weapon=null;e.disarmed=true;e.knifeRollDone=true;this.effects.push({kind:'droppedWeapon',weapon:'knife',x:e.x,y:e.y,life:6});this.start(p,'counterTakedown',.9,.55,{victim:e,damage:32,counterStyle:'knife'});}
+ if(isKnife){if(N.Weapons248)N.Weapons248.disarm(this,e,false);else{e.weapon=null;e.disarmed=true;e.knifeRollDone=true;this.effects.push({kind:'droppedWeapon',weapon:'knife',x:e.x,y:e.y,life:6});}this.start(p,'counterTakedown',.9,.55,{victim:e,damage:32,counterStyle:'knife'});}
  else if(isKick&&choice<=0){const to=clamp(e.x+p.dir*32,this.bounds.min,this.bounds.max);this.start(p,'gripSwitch',.58,99,{from:p.x,to,fromY:p.y,victim:e,switchRear:false,switchDir:p.dir,automaticRear:true});}
  else if(isKick&&choice>0){this.start(p,'counterForearm',.72,.25,{victim:e,from:p.x,to:clamp(e.x-p.dir*18,this.bounds.min,this.bounds.max),damage:34});}
  else if(isKick){this.start(p,'counterTakedown',.68,.30,{victim:e,damage:20,counterStyle:'sweep'});}

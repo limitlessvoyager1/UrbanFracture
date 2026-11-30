@@ -1,0 +1,11 @@
+const fs=require('fs'),A=require('assert/strict'),cp=require('child_process'),H=b=>require('crypto').createHash('sha256').update(b).digest('hex');
+const base='238796c2d45239541a7d809036d8f1465ce43754';
+const prior=cp.execFileSync('git',['show',base+':dist/environment156.js'],{encoding:'utf8'}).replaceAll('\r\n','\n');
+const current=fs.readFileSync('dist/environment156.js','utf8').replaceAll('\r\n','\n');
+const start=current.indexOf('// A forecast runs the actual engine'),end=current.indexOf("if(typeof module!=='undefined')module.exports",start);
+A(start>0&&end>start);A.equal(current.slice(0,start)+current.slice(end),prior,'all original world simulation methods stay exact');
+for(const file of ['home433.js','home433-view.js','home-ui327.js','home434.js','home-room-ui339.js','crowd303.js','forest504-view.js','forest-downtown-art.js','legthrow-view286.js','gunner505-view.js'])A.equal(H(fs.readFileSync('dist/'+file,'utf8').replaceAll('\r\n','\n')),H(cp.execFileSync('git',['show',base+':dist/'+file],{encoding:'utf8'}).replaceAll('\r\n','\n')),'LF-equivalent554 owner '+file);
+const old=JSON.parse(fs.readFileSync('release554/asset-manifest.json')).files,now=JSON.parse(fs.readFileSync('release555/asset-manifest.json')).files;
+for(const [name,row]of Object.entries(old).filter(([n])=>n.startsWith('assets/')))A.deepEqual(now[name],row,'unchanged554 artwork '+name);
+A.equal(JSON.parse(fs.readFileSync('reports555/worker-proof.json')).exact554Fallback,true);
+console.log('PASS555 exact original world simulation, home/combat/art owners and artwork preserved; forecast addition only');

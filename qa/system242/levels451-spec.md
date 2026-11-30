@@ -1,0 +1,5 @@
+# Live Docks source registration correction
+
+Published450night storm exposed daylight in the command-room pillar gap. Previous501/175 alleged post sample is actually blue glass, RGB158/192/219. Actual steel at520/175 is85/95/103. Preserve original449glass test and Failed result. Current hash-guarded adapter corrects only this source coordinate, leaving all assertions intact. New actual-render detector checks177/160,501/175and510/245, rejects the actual published831mask as a bad fixture and covers12Docks sections/432weather-time renders without advancing world state.
+
+Docks command pane no longer subtracts over-wide guessed pillars; source-pixel stencil requires exterior chroma, preserving desaturated steel. Original source RGB unchanged; no gameplay/AI/clock/controller changes. Source831includes preserved concurrent Saito work. Prior Failed receipts, capture stages and ownership prerequisites remain unapproved and visible. Current follow-up is not a full release or a rerun of the original51suite candidate. No merge.

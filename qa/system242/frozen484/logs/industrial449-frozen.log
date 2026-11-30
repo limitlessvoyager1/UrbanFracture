@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: factory-road requires textured edges
+    at run (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\industrial-rebuild.cjs:93:4) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

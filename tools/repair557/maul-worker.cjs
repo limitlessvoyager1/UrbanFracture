@@ -1,0 +1,1 @@
+const fs=require('fs');require.cache[require.resolve('./proof.cjs')]={exports:{run:async function(r){await require('../repair552/maul-proof.cjs').run(r);fs.writeFileSync('reports557/reviewed/maul-result.json',JSON.stringify({status:'pass',source:r.renderMetadata.published,fullCertification:false},null,2)+'\n');}}};require('./render-worker.cjs');

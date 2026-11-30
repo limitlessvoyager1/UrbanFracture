@@ -24,7 +24,7 @@ if(n==='neutralAirKick')return{sheet:'mobility',index:contact(a,8),state:'neutra
 if(n==='airKnee')return{sheet:'mobility',index:a.t<a.hitAt?8:9,state:'aerial-knee-drop'};
 if(n==='sword'||n==='dashSword'||n==='airSword')return{sheet:'special',index:contact(a,n==='sword'?0:n==='dashSword'?4:8),state:n};
 if(/dodge|roll/i.test(n))return{sheet:'cartwheel',index:at(a,0,8),state:'dodge'};
-if(a?.reina134)return{sheet:'combat',index:contact({...a,hitAt:N.Audit135.reinaLive[a.combo-1][0]/60},4+(a.combo-1)*4),state:'combo-'+a.combo};
+if(a?.reina134)return{sheet:'combat',index:contact({...a,hitAt:N.Audit135.reinaWindow(a)[0]/60},4+(a.combo-1)*4),state:'combo-'+a.combo};
 if(n==='blitzKick'||n==='runKick')return{sheet:'mobility',index:contact(a,4),state:'blitz'};
 if(/heel|groundKick|airDown|sweep/.test(n))return{sheet:'mobility',index:contact(a,8),state:'heel'};
 if(/airKick|vault/.test(n))return{sheet:'mobility',index:contact(a,4),state:'air-kick'};

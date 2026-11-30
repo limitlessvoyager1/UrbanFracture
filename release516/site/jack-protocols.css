@@ -1,0 +1,37 @@
+#jackProtocolPicker[hidden] { display: none; }
+#jackProtocolPicker {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+  background: #050810de;
+  z-index: 1000;
+}
+.jackProtocolPanel {
+  width: min(680px, 100%);
+  max-height: 90vh;
+  overflow: auto;
+  padding: 24px;
+  background: #111a2a;
+  color: #f5f0e7;
+  border: 1px solid #6d809d;
+  box-sizing: border-box;
+}
+.jackProtocolPanel h2 { margin: 0; }
+.jackProtocolPanel p { color: #e8bf79; }
+.jackProtocolOptions { display: grid; gap: 8px; }
+.jackProtocolOptions button {
+  padding: 9px 14px;
+  color: #f5f0e7;
+  background: #212d3d;
+  border: 1px solid #55708d;
+  border-left: 4px solid var(--protocol-color);
+  text-align: left;
+}
+.jackProtocolOptions button:focus-visible {
+  outline: 2px solid var(--protocol-color);
+  outline-offset: 2px;
+}
+.jackProtocolOptions small { display: block; margin-top: 3px; color: #d0dfec; }
+.jackProtocolBack { margin-top: 14px; }

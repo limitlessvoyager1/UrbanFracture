@@ -1,0 +1,12 @@
+PASS449 yacht 2 areas and seven hero starts, weather matrix, immutable world state, architecture and indoor shelter
+PASS449 docks 12 areas and seven hero starts, weather matrix, immutable world state, architecture and indoor shelter
+AssertionError [ERR_ASSERTION]: no mirrored signage
+    at validate (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\levels449.cjs:2:190)
+    at C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\levels449.cjs:3:255 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

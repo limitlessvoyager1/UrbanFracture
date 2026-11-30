@@ -1,0 +1,5 @@
+# Hospital glazing corrective contract
+
+Version443 live weather exposed stale skybridge glazing coordinates and weather drawn over native opaque access doors. This follow-up changes only HospitalRebuild window geometry: actual1728x648 source aperture bands, authored posts/mullions/diagonal brace exclusions, and native portal-door/label/room-plaque exclusions. No new art, gameplay, clock, balance, Hype or controls.
+
+tests/hospital447-glass.cjs checks57actual door samples, current source glass coverage, three braces and a real raster negative fixture that rejects full rectangular weather spill. Current Hospital route/render, existing frame/alpha/landing checks, shared environment and controls must run. Source-bound native night captures and live browser retest remain required. Original443 failure screenshots and its159-suite run remain unchanged; its results do not become a fresh full run for this correction. Full game acceptance, legacy failures, owner art, hardware and performance approvals remain open. No merge.

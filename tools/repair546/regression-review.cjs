@@ -1,0 +1,10 @@
+const fs=require('fs'),crypto=require('crypto'),base='reports546/regression/',sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const c=JSON.parse(fs.readFileSync(base+'front-contact-matrix.json')),a=JSON.parse(fs.readFileSync(base+'opponent-contact-matrix.json')),seq=JSON.parse(fs.readFileSync(base+'sequence-evidence.json'));
+const evidence={path:base+'marcus-throw-contact-sheet.png',sha256:sha(base+'marcus-throw-contact-sheet.png')};
+const q={status:'failed',scope:'Local forward-throw candidate; source-bound isolated Native/Canvas diagnostics, not full-scene or human certification',sourcePins:c.sourcePins,evidence,findings:[
+ {id:'cross-contact-height',status:c.unresolved.length?'unresolved':'resolved',observation:'500 phase samples; existing authored542 punch retained.',failures:c.unresolved.length},
+ {id:'ankle-contact',status:a.unresolved.length?'unresolved':'resolved',observation:'100 actual body/ground/contact checks; unchanged3world-unit threshold. Initial two-cop failures retained.',failures:a.unresolved.length},
+ {id:'lift-reaction-and-hands',status:'unresolved',frames:[40,51,57,63],observation:'New Niko/MARCUS lift bodies and hand overlays installed; full-speed grip pressure/occlusion and all-victim dedicated lift art remain unaccepted.'},
+ {id:'paired-art-consistency',status:'unresolved',frames:[0,31,70,119],observation:'Free/initial held pose still uses older enemy art; Kevin weapon visibility and remaining enemy ground/recovery families are open. New Marcus edges show colored fringe requiring further art review.'},
+ {id:'continuous-animation-review',status:'unresolved',observation:seq.rows.length+' continuously painted194-frame actions preserve damage/contacts/state/RNG. Narrow turn silhouette, transitions and full-speed/slow-speed/full-scene quality still need review.'}
+]};fs.writeFileSync(base+'front-choreography-review.json',JSON.stringify(q,null,2)+'\n');console.log(JSON.stringify({geometry:{phase:c.unresolved.length,ankle:a.unresolved.length},continuous:seq.rows.length,manualStatus:q.status}));

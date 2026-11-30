@@ -1,0 +1,9 @@
+# Candidate582 contact and crowd follow-up
+
+Preserve Native damage, timing, ownership, gameplay protections and artwork. Keep the four575legacy failures and581frozen receipts. New582bridge scopes the spacing guard change; do not rewrite original581baseline-comparison receipts to pretend identical crowd source. No merge/deployment.
+
+Crowd projection must not introduce a new18by14hero occlusion when the free actor was clear before projection. Original60trials85→82;additional120trials159→157. Residual overlap remains unresolved. All25existing solids/wake/specialist/state/speed safety cases must pass, Normal3points/max2commitments retained.
+
+Reina ordinary holds: only correct rendering registration and near-forearm occlusion. Front early knee/idle and rear ordinary hold/knee eligible. Paired throws, specials, counters, protected states and invalid owner delegate. Translate complete authored body horizontally; maintain fixed scale and ground anchor. Repaint only original near arm through a bounded clip in existing foreground, costume-scoped. No generated limb morph or extra gameplay engine. Verify actual rendered body/contact rather than coordinate assertions alone. All24default/royal combo source poses show loose hair in inspected atlases; user-reported ponytail remains open until every selected fallback/costume/grab state is visually retested. Generated4pose draft is HOLD/unregistered because it still clusters hands; no certification inferred.
+
+Marcus defeated retest: actual Native hook at30HP, both directions, check chest-down landing persists until normal fade/removal; no standing/get-up/flip after death. Distinguish actual browser follow-up on loaded581from installed582renderer checks. Full campaign,physicalcontroller,performance and remaining all-roster artwork certification remain open.

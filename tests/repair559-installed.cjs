@@ -1,0 +1,10 @@
+const fs=require('fs'),A=require('assert/strict'),H=b=>require('crypto').createHash('sha256').update(b).digest('hex'),q=JSON.parse(fs.readFileSync('reports559/final/result.json'));
+A.equal(q.rows.length,17);A(q.rows.every(x=>x.status==='pass'));A.equal(q.fullCertification,false);
+for(const[n,h]of Object.entries({...q.source.sourcePins,...q.source.rendererSourcePins}))A.equal(H(fs.readFileSync('dist/'+n)),h,'current source '+n);
+const edge=JSON.parse(fs.readFileSync('reports559/final/niko-clean.json'));A.equal(edge.rows.length,2);A(edge.rows.every(x=>x.kept>25000&&x.removed>0));
+const uppercut=JSON.parse(fs.readFileSync('reports559/final/uppercut.json'));A.equal(uppercut.rows.length,16);A(uppercut.rows.every(x=>x.source==='assets/repair559/marcusUppercut.png'));
+const old=JSON.parse(fs.readFileSync('release558/upload-plan.json')).files,current=JSON.parse(fs.readFileSync('release559/upload-plan.json')).files;for(const[n,r]of Object.entries(old).filter(([n])=>n.startsWith('assets/')))A.equal(current[n].sha256,r.sha256,'all previous artwork exact '+n);
+for(const[n,r]of Object.entries(JSON.parse(fs.readFileSync('source-art/repair538/assets.json')).assets))A.equal(H(fs.readFileSync(r.file)),r.sha256,'exact art '+n);
+A(!current['assets/repair559/forest-crossbow-HOLD.png'],'unregistered Forest draft stays out');
+for(const[p,h]of Object.entries(JSON.parse(fs.readFileSync('source-art/repair550/historical-pins.json')).sha256))A.equal(H(fs.readFileSync(p)),h,'frozen evidence '+p);
+console.log('PASS559 current17-module actual renderer proof, exact body/geometry and prior artwork; Forest crossbow draft remains uninstalled, artistic and historical holds separate');

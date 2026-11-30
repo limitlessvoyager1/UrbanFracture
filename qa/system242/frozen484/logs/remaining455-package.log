@@ -1,0 +1,56 @@
+Traceback (most recent call last):
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\levels446\verify.py", line 21, in <module>
+    exec(compile(source,str(p),'exec'),{'__file__':str(p),'__name__':'__main__'})
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\routes445\verify.py", line 29, in <module>
+    from PIL import Image
+    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\district443\verify.py", line 10, in <module>
+    exec(compile(s,str(script),'exec'),{'__file__':str(script),'__name__':'__main__'})
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\showstopper439\verify-package.py", line 7, in <module>
+    exec(compile(source,str(script),'exec'),{'__file__':str(script),'__name__':'__main__'})
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\orion384\verify.py", line 29, in <module>
+    if p.is_file():assert p.read_bytes()==(D/p.relative_to(O)).read_bytes(),str(p);imageCount+=1
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\out\assets\arthur195-0.webp
+Traceback (most recent call last):
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\levels447\verify.py", line 5, in <module>
+    subprocess.run([sys.executable,str(R/'tools/levels446/verify.py')],cwd=R,check=True)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe', 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tools\\levels446\\verify.py']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\levels448\verify.py", line 5, in <module>
+    subprocess.run([sys.executable,str(R/'tools/levels447/verify.py')],cwd=R,check=True)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe', 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tools\\levels447\\verify.py']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\levels449\verify.py", line 5, in <module>
+    subprocess.run([sys.executable,str(R/'tools/levels448/verify.py')],cwd=R,check=True,env={**os.environ,'PYTHONUTF8':'1'})
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe', 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tools\\levels448\\verify.py']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\levels450\verify.py", line 5, in <module>
+    subprocess.run([sys.executable,str(R/'tools/levels449/verify.py')],cwd=R,check=True,env={**os.environ,'PYTHONUTF8':'1'})
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe', 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tools\\levels449\\verify.py']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\levels451\verify.py", line 5, in <module>
+    subprocess.run([sys.executable,str(R/'tools/levels450/verify.py')],cwd=R,check=True,env={**os.environ,'PYTHONUTF8':'1'})
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe', 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tools\\levels450\\verify.py']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\levels454\verify.py", line 5, in <module>
+    subprocess.run([sys.executable,str(R/'tools/levels451/verify.py')],cwd=R,check=True,env={**os.environ,'PYTHONUTF8':'1'})
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe', 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tools\\levels451\\verify.py']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\remaining455\verify.py", line 5, in <module>
+    subprocess.run([sys.executable,str(R/'tools/levels454/verify.py')],cwd=R,check=True,env={**os.environ,'PYTHONUTF8':'1'})
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe', 'C:\\Users\\spiri\\Documents\\Codex\\2026-11-15\\ca\\work\\UrbanFracturePublished\\.sites-checkout\\tools\\levels454\\verify.py']' returned non-zero exit status 1.

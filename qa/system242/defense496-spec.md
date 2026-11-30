@@ -1,0 +1,11 @@
+# Shared defense496 and Nightshade counters
+
+User-authorized changes supersede the historical percentage counter costs and Nightshade's no-block/no-counter prototype. An accepted attempt costs exactly10 energy; valid capture costs15 more. Capacity, enemy weight and Tacos do not alter these debits. Rejected locked-state inputs cost zero. Existing heavy/boss eligibility, attack geometry, cooldowns, controller mappings and other heroes' counter choreography remain.
+
+Normal windows, in simulation frames at60Hz: Niko18, Reina16, Broxton13, Nova13, Jack11, Nightshade9, Orion8, Forest7. Retain existing difficulty offsets. Jack's active Niko Protocol uses Niko's window; expiration restores Jack's window on the next attempt.
+
+All heroes retain native block chip damage and attack-strength guard costs. Costs remain real under Tacos. A block costing30+ adds100ms stagger. Depletion, including an exactly equal final cost, breaks block with at least750ms guard lockout and450ms stun. Native160ms post-block damage grace is retained; no new immunity is added. Grabs, rear hits and existing unblockable attacks retain their bypasses.
+
+Nightshade punch capture waits for Attack: front kick20f for8damage, victim stumble, drone missile38f for16damage with small64-unit explosion and bounded native flight. Kick capture automatically performs a head-level turning kick26f for24damage and native knockdown. Short/long weapon capture rolls beneath the interrupted strike and stands behind when arena/prop bounds permit; no weapon theft/damage. Shared119 owns synchronized capture and cleanup. Follow-up commitment, interruption, pause, invalid target and transition cleanup are tested. Normal jump apex125.58 is5% above119.6; the native680ms clock and plane remain.
+
+Existing whole-body current400-pose artwork is reused at its registered scales, before skin/costume wrappers. No artwork is changed. Frozen493/494 receipts remain historical; defense496 has a separate495 baseline and exact authorized runtime delta. Retain baseline failures, physical controller, browser, performance, manual art and full-release holds. This registration and rendered evidence are not game certification. Do not merge the GitHub stack.

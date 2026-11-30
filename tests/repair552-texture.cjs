@@ -1,0 +1,6 @@
+const{test}=require('node:test'),A=require('assert/strict'),fs=require('fs'),vm=require('vm'),{createCanvas}=require('../tools/fighter-render/node_modules/@napi-rs/canvas'),{authoredFunction}=require('../tools/publish516/published-render.cjs');
+test('ankle texture remains continuous and moves the source knuckle by the existing3.25units',()=>{
+ const source=fs.readFileSync('dist/legthrow-view286.js','utf8'),sb={N:{clamp:(x,a,b)=>Math.max(a,Math.min(b,x))},document:{createElement:()=>createCanvas(1,1)}};vm.createContext(sb);vm.runInContext(authoredFunction(source,'ankleArm543')+';'+authoredFunction(source,'ankleTexture552')+';globalThis.warp=ankleTexture552;',sb);
+ const im=createCanvas(240,240),c=im.getContext('2d');c.fillStyle='#785646';c.fillRect(0,0,240,240);c.fillStyle='#ff0000';c.fillRect(117,117,6,6);const q={rect:[0,0,240,240],x:-40,y:-40,w:80,h:80,hand:[0,0]},out=sb.warp(im,q),px=out.image.getContext('2d').getImageData(0,0,240,240).data;
+ let holes=0,xx=0,yy=0,n=0;for(let y=12;y<228;y++)for(let x=12;x<228;x++){const j=(y*240+x)*4;if(px[j+3]!==255)holes++;if(px[j]>220&&px[j+1]<30){xx+=x;yy+=y;n++;}}A.equal(holes,0,'no triangle-clip holes in continuous source');A(n>5);A(Math.abs(xx/n-119.5)<1);A(Math.abs(yy/n-(119.5+3.25*3))<1.5);A.equal(out.w,q.w);A.equal(out.h,q.h);
+});

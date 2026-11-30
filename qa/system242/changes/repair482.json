@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "repair482",
+  "description": "Ethan/Nora visual weapon-hand sockets, glove occlusion and cached detached-fragment cleanup. Native combat and stored artwork unchanged.",
+  "files": [
+    "dist/lab-fighters-view166.js",
+    "qa/system242/suites.json",
+    "qa/system242/features.json",
+    "qa/system242/changes/repair482.json",
+    "reports482/REPORT.md",
+    "reports482/package.json",
+    "reports482/results.json",
+    "reports482/grips.png",
+    "tests/repair482-grips.cjs",
+    "tests/repair482-preservation.cjs",
+    "tools/repair482/fixture.cjs",
+    "tools/repair482/full-render.cjs",
+    "tools/repair482/package.py",
+    "tools/repair482/register.cjs",
+    "tools/repair482/verify.py"
+  ],
+  "features": [
+    "qa242",
+    "shared-fighter-rendering"
+  ],
+  "entities": {
+    "characters": [
+      "ethan",
+      "nora"
+    ],
+    "moves": [
+      "labMelee166",
+      "labFlask166"
+    ],
+    "systems": [
+      "qa242",
+      "fighter-rendering",
+      "asset-loading"
+    ],
+    "levels": [
+      "hospital-laboratory",
+      "hospital-pharmacy",
+      "uptown-lab",
+      "syndicate-infirmary"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "visual": true,
+    "performance": true,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "REPAIR482-LAB-WEAPON-GRIP",
+    "REPAIR482-STRAY-FRAGMENTS"
+  ]
+}

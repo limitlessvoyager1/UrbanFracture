@@ -1,0 +1,1 @@
+const path=require('path'),M=require('module'),P=require('./preserved.cjs'),original=M._load,targets=['../qa481/preserved.cjs','../qa483/preserved.cjs'].map(p=>path.resolve(__dirname,p));M._load=function(id,parent,...args){return targets.includes(M._resolveFilename(id,parent))?P:original.call(this,id,parent,...args);};

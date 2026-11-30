@@ -1,0 +1,1 @@
+'use strict';const Module=require('module'),path=require('path'),P=require('./preserved.cjs'),old=Module._load,target=path.resolve(__dirname,'../qa481/preserved.cjs');Module._load=function(id,parent,...args){return Module._resolveFilename(id,parent)===target?P:old.call(this,id,parent,...args);};

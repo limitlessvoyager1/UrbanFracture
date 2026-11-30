@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "id": "repair500-working-pending-commit",
+  "description": "495-derived saved Forest/Broxton repair with3 explicit alpha-only legacy registration references; all displayed artwork and original source preserved. Prior502expandedcap rejection retained; no GitHub merge or abandoned496.",
+  "acceptanceScope": "game-change",
+  "files": [
+    "AGENTS.md",
+    "dist/assets/registration503/reina-refined-alpha.webp",
+    "dist/downtown360.html",
+    "dist/index.html",
+    "dist/reina-registration503.js",
+    "qa/system242/features.json",
+    "qa/system242/qa500/change-working500.json",
+    "qa/system242/qa500/content500.json",
+    "qa/system242/qa500/production-ownership500.json",
+    "qa/system242/qa500/source-index500.json",
+    "qa/system242/suites.json",
+    "source-art/registration503/README.md",
+    "source-art/registration503/original-delivered-refined.webp",
+    "source-art/registration503/provenance.json",
+    "tools/fighter-render/manifest.json",
+    "tools/release503/README.md",
+    "tools/release503/build.py",
+    "tools/release503/contracts.test.cjs",
+    "tools/release503/package-contract.json",
+    "tools/release503/probe-registration.cjs",
+    "tools/release503/promote.py",
+    "tools/release503/run-proof.cjs",
+    "tools/release503/verify.py"
+  ],
+  "entities": {
+    "characters": [
+      "all-fighters",
+      "broxton",
+      "forest",
+      "gunner",
+      "bruno",
+      "saito",
+      "marcus",
+      "frankie",
+      "reina",
+      "nightshade"
+    ],
+    "moves": [
+      "all-rendered-actions",
+      "broxton/grapple/forward",
+      "broxton/grapple/back",
+      "broxton/grapple/choke",
+      "broxton/blitz/definition",
+      "broxton/combo/stage-1",
+      "broxton/combo/stage-2",
+      "broxton/combo/stage-3",
+      "broxton/combo/stage-4",
+      "broxton/support-call/definition",
+      "broxton/charged-ability/charged",
+      "forest/grapple/combo",
+      "forest/grapple/poison",
+      "forest/grapple/spine",
+      "forest/grapple/legs",
+      "forest/grapple/overhead",
+      "forest/grapple/special",
+      "forest/combo/stage-1",
+      "forest/combo/stage-2",
+      "forest/combo/stage-3",
+      "forest/combo/stage-4",
+      "forest/combo/stage-5",
+      "forest/combo/stage-6",
+      "forest/charged-ability/charged",
+      "broxton-three-hit-combo497",
+      "broxton-chokeslam497",
+      "ordinary-grab-contact497",
+      "bruno-three-block-counter497",
+      "saito-flight497",
+      "broxton-all-neckline-bindings498",
+      "broxton-arena-pin498",
+      "gunner-autonomous-standing-leg-bite499",
+      "gunner-commanded-maul175",
+      "forest-grounded-lethal-settlement499",
+      "forest-family499",
+      "bruno-guard499"
+    ],
+    "systems": [
+      "qa242",
+      "fighter-rendering",
+      "asset-loading",
+      "hero-broxton",
+      "hero-forest-gunner",
+      "npc-combat",
+      "weapons-resources",
+      "runtime-ui-diagnostics",
+      "shared-pair-ownership",
+      "npc-feedback497",
+      "backup-hud",
+      "source-registered-sparse-rgb",
+      "companion-ownership",
+      "forest-controller-fixture-bridge",
+      "published-downtown-entrypoint",
+      "qa-published-native-render-adapter"
+    ],
+    "levels": [
+      "all-rendered-scenes",
+      "wrestling-arena"
+    ]
+  },
+  "features": [
+    "qa242",
+    "shared-fighter-rendering",
+    "runtime-ui-diagnostics",
+    "published499-qa"
+  ],
+  "newContent": [
+    {
+      "id": "broxton497-combat-pairs",
+      "type": "mechanic",
+      "spec": "qa/system242/broxton497-spec.md",
+      "suites": [
+        "repair497-native",
+        "repair497-throws",
+        "repair497-feedback-native"
+      ],
+      "visualScenarios": [
+        "repair497-pair-contacts",
+        "repair497-chokeslam-all-frames",
+        "repair497-enemy-feedback"
+      ]
+    },
+    {
+      "id": "broxton497-chokeslam-art",
+      "type": "asset",
+      "spec": "qa/system242/broxton497-spec.md",
+      "suites": [
+        "repair497-native",
+        "repair497-throws",
+        "repair497-feedback-native"
+      ],
+      "visualScenarios": [
+        "repair497-pair-contacts",
+        "repair497-chokeslam-all-frames",
+        "repair497-enemy-feedback"
+      ]
+    },
+    {
+      "id": "enemy497-reactions",
+      "type": "mechanic",
+      "spec": "qa/system242/broxton497-spec.md",
+      "suites": [
+        "repair497-native",
+        "repair497-throws",
+        "repair497-feedback-native"
+      ],
+      "visualScenarios": [
+        "repair497-pair-contacts",
+        "repair497-chokeslam-all-frames",
+        "repair497-enemy-feedback"
+      ]
+    },
+    {
+      "id": "broxton498-necklace-sparse",
+      "type": "asset",
+      "spec": "qa/system242/broxton498-spec.md",
+      "suites": [
+        "repair498-necklace",
+        "repair498-gait",
+        "repair498-arena"
+      ],
+      "visualScenarios": [
+        "broxton498-each-reviewed-pose-both-costumes",
+        "broxton498-natural-neck-occlusion",
+        "broxton498-arena-pin"
+      ]
+    },
+    {
+      "id": "broxton498-arena-pin",
+      "type": "asset",
+      "spec": "qa/system242/broxton498-spec.md",
+      "suites": [
+        "repair498-necklace",
+        "repair498-gait",
+        "repair498-arena"
+      ],
+      "visualScenarios": [
+        "broxton498-each-reviewed-pose-both-costumes",
+        "broxton498-natural-neck-occlusion",
+        "broxton498-arena-pin"
+      ]
+    },
+    {
+      "id": "gunner499-autonomous-reaction",
+      "type": "mechanic",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "forest499-ground-settlement",
+      "type": "mechanic",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "forest499-active-presentation",
+      "type": "asset",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "forest499-off-candidate-families",
+      "type": "asset",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "bruno499-guard",
+      "type": "asset",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "broxton499-candidates",
+      "type": "asset",
+      "spec": "qa/system242/qa500/SCOPE.md",
+      "suites": [
+        "qa500-registry"
+      ],
+      "visualScenarios": [
+        "broxton499-candidates-manual-hold"
+      ]
+    },
+    {
+      "id": "marcus499-candidates",
+      "type": "asset",
+      "spec": "qa/system242/qa500/SCOPE.md",
+      "suites": [
+        "qa500-registry"
+      ],
+      "visualScenarios": [
+        "marcus499-candidates-manual-hold"
+      ]
+    },
+    {
+      "id": "registration502-references",
+      "type": "asset",
+      "spec": "source-art/registration502/README.md",
+      "suites": [
+        "registration502-contract",
+        "registration502-render-proof"
+      ],
+      "visualScenarios": [
+        "registration502-source-pixel-preservation"
+      ]
+    },
+    {
+      "id": "registration503-references",
+      "type": "asset",
+      "spec": "source-art/registration503/README.md",
+      "suites": [
+        "registration503-contract",
+        "registration503-render-proof"
+      ],
+      "visualScenarios": [
+        "registration503-source-pixel-preservation"
+      ]
+    }
+  ],
+  "risks": {
+    "performance": true,
+    "visual": true,
+    "majorIntegration": true,
+    "physicalController": true
+  },
+  "issues": [
+    "QA498-001",
+    "QA499-001",
+    "QA499-002",
+    "QA499-003",
+    "QA499-004"
+  ]
+}

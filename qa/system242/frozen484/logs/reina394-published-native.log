@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: Exactly one pipe must be painted
+
+0 !== 1
+
+    at C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa242\reina394-render-audit.cjs:25:233 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

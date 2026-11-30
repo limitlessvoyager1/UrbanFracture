@@ -1,0 +1,114 @@
+'use strict';
+
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
+const {load}=require('../tools/qa242/runtime.cjs');
+const {N,sb}=load(431,{URL,URLSearchParams,location:{href:'https://playtest.invalid/'}});
+N.Practice278??={options:()=>[]};
+vm.runInContext(fs.readFileSync('dist/downtown345.js','utf8'),sb);
+const published=sb.NeonScenes71.scenes.filter(N.Downtown345.playtestScene);
+assert(published.some(s=>s.id===N.HomeCompletion431.trainingId));
+sb.NeonScenes71.scenes.splice(0,sb.NeonScenes71.scenes.length,...published);
+const H=N.Home338,O=N.HomeObjects339,C=N.HomeCompletion431,D=N.PromptDrop325;
+const g=new N.Brawler();
+g.selectHero('reina');
+g.playing=true;
+g.homeOffer327={key:'mission431'};
+g.levelClear={title:'Block secured',next:{name:'Next campaign route'}};
+g.homeIntel327=[{id:'receipt-1',text:'Recovered the Syndicate dispatch manifest.'}];
+let journal='';
+D.bind(g,{read:()=>journal,write:value=>journal=value});
+N.Home327.enter(g);
+
+function at(id){
+ const q=C.objects.find(q=>q.id===id);
+ Object.assign(g.homeNav338,{area:'interior',floor:q.floor??0,portal:null,align:null,stair:null});
+ Object.assign(g.player,{x:q.x,prevX:q.x,y:q.y,prevY:q.y,dir:1});
+ assert.equal(H.collision(g,q.x,q.y),null,id+' is reachable without clipping through furniture');
+ assert.equal(H.room(g).id,q.room);
+ assert.equal(H.near(g)?.id,id);
+ assert(H.interact(g));
+ assert(O.view(g));
+ return q;
+}
+
+N.Home327.state(g).completed.mission431={name:'Block secured',frame:220};
+at('command-terminal');
+O.act(g,'briefing:missions');
+assert(O.view(g).lines.includes('Completed · Block secured'));
+assert(O.view(g).lines.includes('Next route · Next campaign route'));
+O.act(g,'briefing:evidence');
+assert(O.view(g).lines.includes('Recovered the Syndicate dispatch manifest.'));
+assert(O.act(g,'phone:map').phone==='map');
+O.close(g);
+
+N.MasterItems319.state(g).wallet=100000;
+const order=D.purchase(g,D.quote(g,'pizza'));
+at('delivery-locker');
+assert(!O.actions(g).some(q=>q.id.startsWith('collect:')));
+D.advance(g,31);
+assert(O.actions(g).some(q=>q.id==='collect:'+order.id));
+O.act(g,'collect:'+order.id);
+assert.throws(()=>O.act(g,'collect:'+order.id));
+const item=N.Home327.state(g).storage[0];
+assert.equal(item.kind,'pizza');
+O.act(g,'withdraw:'+item.id);
+assert.equal(N.Reserve320.slot(g).id,item.id);
+assert.equal(N.Home327.state(g).storage.length,0);
+O.act(g,'deposit');
+assert.equal(N.Home327.state(g).storage[0].id,item.id);
+assert(!N.Reserve320.slot(g));
+const restore=new N.Brawler();
+restore.playing=true;
+D.bind(restore,{read:()=>journal,write:()=>{}});
+D.restoreSaved(restore);
+assert.equal(N.Home327.state(restore).storage[0].id,item.id);
+assert.equal(D.state(restore).orders[0].status,'collected');
+O.close(g);
+
+sb.ReinaCostume={available:true};
+const workshop=at('workshop-bench');
+assert.equal(O.act(g,'costume:royal-uniform').costume,'royal-uniform');
+assert.equal(g.player.costume,'royal-uniform');
+assert(O.actions(g).find(x=>x.id==='costume:royal-uniform').disabled);
+O.close(g);
+g.homeNav338.floor=0;
+assert.equal(O.valid(g,workshop),false);
+
+g.player.hp=g.player.maxHp*.5;
+g.player.defense=g.player.maxDefense*.5;
+at('bedroom-bed');
+O.act(g,'bedroom:rest');
+assert.equal(g.player.hp,g.player.maxHp*.75);
+assert.equal(g.player.defense,g.player.maxDefense*.75);
+assert.throws(()=>O.act(g,'bedroom:rest'));
+O.close(g);
+Object.assign(g.homeNav338,{floor:0,area:'interior'});
+Object.assign(g.player,{x:1710,y:920,dir:1});
+assert(H.interact(g));
+assert(O.actions(g).find(q=>q.id==='meal').disabled,'bedroom and kitchen share the exact same recovery receipt');
+O.close(g);
+
+at('training-mat');
+const before=N.MasterItems319.save(g);
+const launch=new URL(O.act(g,'training:group').training);
+assert.equal(launch.searchParams.get('hero278'),'reina');
+assert.equal(launch.searchParams.get('scene284'),C.trainingId);
+assert.notEqual(launch.searchParams.get('practice278'),null);
+const arena=new N.Brawler();
+arena.downtown345=arena.uptownReview=true;
+arena.selectHero(launch.searchParams.get('hero278'));
+const cfg=N.Practice282.fromQuery(arena,launch.searchParams,launch.searchParams.get('practice278'));
+N.Practice282.setup(arena,cfg);
+assert.equal(arena.zoneDefinition.id,C.trainingId);
+assert.equal(arena.environmentSceneId,C.trainingId);
+assert.equal(arena.enemies.length,3);
+assert.equal(arena.practice278.unlimited282,true);
+for(let i=0;i<90;i++)arena.tick(1/60,{right:true});
+assert.deepEqual(N.MasterItems319.save(g),before);
+assert.equal(H.room(g).id,'training');
+O.close(g);
+
+assert(fs.readFileSync('dist/game360.js','utf8').includes("homeScene.value='hq-test328'"));
+console.log('PASS HQ room interactions, receipts, floor geometry, shared recovery and isolated native training');

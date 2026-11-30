@@ -1,0 +1,6 @@
+const fs=require('node:fs'),vm=require('node:vm');
+const file='tests/gunner173.cjs',source=fs.readFileSync(file,'utf8').split("assert.equal(T.mode(new N.Brawler())")[0];
+const ctx={require,console,performance,Date,Math,module:{exports:{}}};vm.createContext(ctx);vm.runInContext(source+';module.exports={N,T,C,setup,enemy,run};',ctx,{filename:file});
+const {N,T,C,setup,enemy}=ctx.module.exports,{g,p,d,s}=setup('defensive',70),e=enemy(g);d.x=p.x+40;g.start(e,'kick',.8,.45,{damage:15,reach:140});e.dir=-1;
+const result={incoming:C.incoming(g)?.id,eligible:T.eligible(g,e),available:C.available(g),scripted:C.scripted(g),time:g.time,actor:{x:p.x,y:p.y,hp:p.hp,maxHp:p.maxHp,hold:!!p.hold,heldBy:!!p.heldBy},enemy:{x:e.x,y:e.y,hp:e.hp,dir:e.dir,down:e.down,stun:e.stun,act:e.act},dog:{x:d.x,y:d.y},state:s,gate:{zoneClear:g.zoneClear,transition:g.transition,uptownFade:g.uptownFade,finScene:g.finScene,alleyIntro:g.alleyIntro,bossEnding:g.bossEnding,cinematic:N.Lab149?.cinematic?.(g)}};
+result.denied=e.denied135;result.director=N.Director148.debug(g);C.scan(g,s);result.task=s.task?.kind;fs.writeFileSync('reports518/intercept-diagnosis.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));

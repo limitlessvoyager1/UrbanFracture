@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "qa481-final",
+  "description": "Finalize QA-only worker integration contract to approved Baylor237 and PCBI316 identities, preserve all failed receipts and unchanged runtime/art; no merge.",
+  "files": [
+    "qa/system242/contracts481.json",
+    "qa/system242/qa481-spec.md",
+    "reports481/REPORT.md",
+    "tests/qa481-contracts.cjs",
+    "tools/qa481/manifest.cjs",
+    "tools/qa481/worker-suite.cjs",
+    "qa/system242/frozen481/worker-integration-current-alias.log",
+    "qa/system242/frozen481/worker-integration-current-spawn.log",
+    "qa/system242/changes/qa481-final.json"
+  ],
+  "features": [
+    "qa242",
+    "shared-fighter-rendering",
+    "campaign-world"
+  ],
+  "entities": {
+    "characters": [
+      "all-fighters"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "qa242",
+      "fighter-rendering",
+      "asset-loading",
+      "campaign-world"
+    ],
+    "levels": [
+      "all-rendered-scenes",
+      "route74-woods",
+      "route74-stop",
+      "route74-homes",
+      "slums-street",
+      "slums-store",
+      "slums-floor1",
+      "slums-floor2",
+      "slums-floor3",
+      "slums-floor4",
+      "slums-floor5",
+      "slums-roof",
+      "slums-store-departments",
+      "slums-store-receiving",
+      "slums-loading-street",
+      "slums-marian-merge",
+      "slums-arnell-way",
+      "slums-neighbor-roof",
+      "slums-descent5",
+      "slums-descent4",
+      "slums-descent3",
+      "slums-descent2",
+      "slums-descent1",
+      "slums-marian-street",
+      "slums-tavern",
+      "slums-arnell-street",
+      "slums-colt",
+      "prison-yard",
+      "prison-recreation",
+      "prison-mess",
+      "prison-hall",
+      "prison-infirmary",
+      "prison-commissary",
+      "prison-laundry",
+      "prison-checkpoint",
+      "prison-security",
+      "prison-armory",
+      "prison-block-c",
+      "prison-block-b",
+      "prison-block-a",
+      "prison-administration",
+      "prison-warden",
+      "subway-arrival",
+      "subway-maintenance",
+      "subway-departure",
+      "subway-car",
+      "subway-tunnel",
+      "cache-store-rivermere-open",
+      "cache-store-chinese",
+      "cache-store-game-shop"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "visual": false,
+    "performance": false,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "QA481-LEGACY-FIXTURE",
+    "QA481-PORTABLE-HISTORY",
+    "QA481-CURRENT-CONTRACTS",
+    "QA481-WORKER-SPAWN-UNRESOLVED"
+  ]
+}

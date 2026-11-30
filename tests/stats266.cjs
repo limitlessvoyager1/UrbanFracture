@@ -7,11 +7,11 @@ for(const hero of Object.keys(N.HEROES)){const g=setup(hero),p=g.player,r=S.insp
 {const g=setup('orion'),r=S.inspect(g,'orion');ok(r.rows.find(x=>x.label==='Run acceleration').configured===N.Orion205.config.runAcceleration,'real booster acceleration');g.player.walkSpeed=100;step(g,60,{right:true});const row=S.inspect(g,'orion').rows.find(x=>x.label==='Forward walk');ok(row.configured===135&&row.current===100&&Math.abs(row.measured-100)<1e-7&&Math.abs(row.difference+35)<1e-7,'baseline/current/measured separate');}
 {const g=setup(),r=S.inspect(g,'live:'+g.enemies[0].id);ok(r.instance===g.enemies[0].id&&r.name==='Marcus','actual enemy selection');ok(r.rows.find(x=>x.label==='Forward walk').configured==='N/A','context enemy no invented fixed scalar');}
 {const g=setup();S.height=e=>e.jump>0?Math.sin(e.jump/.68*Math.PI)*(e.jumpApex||104):0;g.command('jump',{});step(g,45);const v=S.inspect(g,'reina').samples;ok(v.jumpDuration&&Math.abs(v.jumpDuration.value-41/60)<1e-7,'native jump completion duration');ok(v.neutralJump?.value===0,'neutral world displacement');ok(v.jumpHeight?.value>103,'actual renderer height adapter');}
-// Current header and gameplay sources remain unchanged by these QA corrections.
-const proof=JSON.parse(fs.readFileSync('reports266/header-storage.json'));for(const r of proof.files){require('../tools/resolution342/preserved.cjs').verify(r.path);n++;}
+// Exact version380 gameplay files stay unchanged by this test-only contract repair.
+const proof=JSON.parse(fs.readFileSync('reports266/header-storage.json'));for(const r of proof.files){require('../tools/qa397/preserved.cjs').verify(r.path);n++;}
 // Explicit negative: non-finite telemetry must not display an invented number.
 {const g=setup();g.player.walkSpeed=NaN;ok(S.inspect(g,'reina').rows.find(x=>x.label==='Forward walk').current==='N/A','invalid scalar fails closed');}
-console.log('PASS266',n,'registry/runtime separation, seven native movement probes, 60-frame gating, world units, no spawning/balance changes, header-body identity');
+console.log('PASS266',n,'registry/runtime separation, seven native movement probes, 60-frame gating, world units, no spawning/balance changes, current QA-repair source identity');
 for(const hero of Object.keys(N.HEROES)){const g=setup(hero);step(g,65,{right:true,run:true});const v=S.inspect(g,hero).samples.run;ok(v&&v.value>0,'actual run observed '+hero);ok(v.distance>0&&v.modifiers.includes('running'),'run context '+hero);}
 {const g=setup();S.enable(g,false);step(g,65,{right:true});ok(!S.inspect(g,'reina').samples.forward,'disabled inspector no capture');S.enable(g,true);step(g,60,{right:true});ok(S.inspect(g,'reina').samples.forward,'re-enabled capture');}
 {const g=setup();g.ai=N.Brawler.prototype.ai;g.enemies[0].x=1500;g.enemies[0].y=g.player.y;g.enemies[0].cd=0;step(g,180);const r=S.inspect(g,'live:'+g.enemies[0].id);ok(r.samples.forward?.value>0,'native enemy movement measured from real AI');}

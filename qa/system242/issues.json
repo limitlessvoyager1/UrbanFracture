@@ -31,6 +31,60 @@
       "evidence": "616 retained source images are inventoried; first opaque-foot adapter covers Forest contact frames only.",
       "next": "Add source-derived foot/scale certificates per character, NPC, prop and scenery family. Missing coverage stays explicit.",
       "waivesFailure": false
+    },
+    {
+      "id": "QA499-001",
+      "severity": "review",
+      "kind": "animation-family-continuity",
+      "status": "open",
+      "evidence": "Forest modern idle still falls back to older action/reaction families. Published locomotion probes preserve gameplay in32 sampled phases, but the four-key candidates remain animation/knife HOLD. All12 published primary134 windup/contact cases remain visual HOLD, including stage1. New realistic Marcus sources are unregistered; one walk and one kneeling key are not complete animations. Saito and wider character variants remain in scope. Source inventory and core-state diagnostics are not visual certification.",
+      "next": "Complete actual-owner replacements and inspect source-registered poses, paired contacts and full animations in both facings at normal/reduced speed.",
+      "waivesFailure": false
+    },
+    {
+      "id": "QA499-002",
+      "severity": "critical",
+      "kind": "gunner-contact-choreography",
+      "status": "open",
+      "evidence": "Native499 standing automatic leg bite preserves173 no-auto-knockdown; commanded175/177 maul retains original damage/timings. Modern dog assets remain candidates pending actual muzzle/ankle registration and victim reactions. The earlier automatic-grounding prototype is superseded.",
+      "next": "Verify physical approach, mouth contact, standing leg-bite reactions and commanded takedown/ground struggle without render-only snapping or duplicate damage. Roll out the new controller with its matching verified artwork; do not publish the new source-based contact datum against the old bite artwork alone.",
+      "waivesFailure": false
+    },
+    {
+      "id": "QA498-001",
+      "severity": "review",
+      "kind": "broxton-visual-contact",
+      "status": "open",
+      "evidence": "Bank152 bounded neckline corrections pass source/mask/private-costume checks, including exact guards for five demonstrated premultiplied-alpha RGB normalizations. Five unsupported endpoints plus ambiguous/connector and animation-speed reviews remain open. New HD walk sources meet individual detail targets but fail near/far phase continuity; they remain unregistered. Chokeslam foreground gloves still require neck/face-contact resolution.",
+      "next": "Complete held poses and paired visual contacts; retain failed/superseded evidence and inspect every affected owner at actual game scale.",
+      "waivesFailure": false
+    },
+    {
+      "id": "QA499-003",
+      "severity": "review",
+      "kind": "candidate-readiness",
+      "status": "open",
+      "evidence": "Pending497/498/499 changes still require final QA242 feature/content/ownership registration, preservation bridges, exact impact execution and artifact verification. Existing256MiB expanded-artifact contract is a repository hold, not a verified hosting-provider limit. Original controller125/127 fixtures retain their missing-tactics-confirmation failures; separate499 bridge passes unchanged assertions.",
+      "next": "Bind the exact final source and evidence, investigate all selected failures and resolve packaging without waiving checks or degrading frozen artwork. Keep physical-controller, browser, owner and release evidence distinct. Do not merge the stack while blockers remain.",
+      "waivesFailure": false
+    },
+    {
+      "id": "QA499-004",
+      "severity": "critical",
+      "kind": "published-entrypoint-coverage",
+      "status": "open",
+      "evidence": "The artifact contract maps published index.html to dist/downtown360.html. The new published499 adapter exercises actual game360 body routing, Jack fallback and authored visual1.10 scale. Published Native regressions pass43 Node cases plus90 default dog movement trajectories. Security owner reconciliation passes12 actual clean hits,12 explicit residual fixtures,20 pure API exclusions and4 readiness fallbacks. Forest134 published contact probe preserves gameplay in12 windup/contact cases but every replacement pose remains visual HOLD. Earlier base and synthetic-constructor inventories remain scoped diagnostics, never full playtest certification.",
+      "next": "Complete corrected deployed-actor captures and candidate visual contacts, then register and bind final impact evidence. Full world/game-loop, hardware and manual visual review remain separate.",
+      "waivesFailure": false
+    },
+    {
+      "id": "QA499-005",
+      "severity": "review",
+      "kind": "security-hurt-family",
+      "status": "resolved",
+      "evidence": "The lower financial renderer's wrong-robber fallback now uses existing blue-uniform pain art and a correct-blue readiness fallback. Actual clean-hit EnemyReactions290 remains unchanged and captures the correct blue idle for its mesh. Published regression passes12 Native clean-hit rate/facing/recovery cases,12 explicitly labeled residual-stun presentation fixtures,20 API exclusions and4 readiness fallbacks. Original overconstrained exact-pain failures and corrected owner decision are preserved in external security-production evidence. No Native reachability claim is made for the residual fixtures.",
+      "next": "Retain both exact-source paths and strict Native/RNG preservation assertions in final impact execution. Wider realistic-style and full animation certification remain open under QA499-001.",
+      "waivesFailure": false
     }
   ]
 }

@@ -1,0 +1,29 @@
+node:assert:150
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: QA-only production/art changed: dist/lab-fighters-view166.js
++ actual - expected
+
++ '40c144c2c50944c2de63c2b6efac26fd91194135fdd1017bd2a2b1120374798c'
+- '85a6a10db3547da98614d1f2c6fb9e8aefa3ae8940b7804453595ce3cb505937'
+
+    at Object.verify (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tools\qa481\preserved.cjs:1:689)
+    at Object.<anonymous> (C:\Users\spiri\Documents\Codex\2026-11-15\ca\work\UrbanFracturePublished\.sites-checkout\tests\qa481-production.cjs:1:129)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '40c144c2c50944c2de63c2b6efac26fd91194135fdd1017bd2a2b1120374798c',
+  expected: '85a6a10db3547da98614d1f2c6fb9e8aefa3ae8940b7804453595ce3cb505937',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.21.0

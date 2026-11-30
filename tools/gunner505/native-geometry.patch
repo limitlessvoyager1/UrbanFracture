@@ -1,0 +1,50 @@
+--- a/dist/gunner499.js
++++ b/dist/gunner499.js
+@@ -9,7 +9,8 @@
+ const rollout={enabled:false};
+ function readyFor(g,v){
+  const dog=root.Gunner499Art,victim=root.GunnerVictimView499;
+- if(!rollout.enabled||!dog?.enabled||!victim?.enabled||dog.dogOnly!==false||!dog.pairRevision||dog.pairRevision!==victim.pairRevision||typeof dog.readyForPair!=='function'||typeof victim.readyForPair!=='function')return false;
++ if(!rollout.enabled)return N.Gunner505?.readyFor?.(g,v)===true;
++ if(!dog?.enabled||!victim?.enabled||dog.dogOnly!==false||!dog.pairRevision||dog.pairRevision!==victim.pairRevision||typeof dog.readyForPair!=='function'||typeof victim.readyForPair!=='function')return false;
+  try{return dog.readyForPair(g,v,'standing-leg-bite')===true&&victim.readyForPair(g,v,'standing-leg-bite')===true;}catch{return false;}
+ }
+ function stamp(g,t,phase,start,duration){const v=t.enemy,d=g.gunner125,q={task:t,hero:g.player,dog:d,victim:v,phase,start,duration,until:start+duration,dir:t.dir499||t.dir||d.dir,mode:t.kind==='attack173'?'autonomous':'commanded'};for(const a of[d,v])if(a)actors.set(a,{...q,actor:a,id:a.id,type:a.type});return q;}
+@@ -30,12 +31,13 @@
+  v.act=null;v.walk=0;v.stun=Math.max(v.stun||0,.1);v.stagger=Math.max(v.stagger||0,.1);
+ };
+ function contactDistance(g,t){
++ const source=N.Gunner505?.contact?.(g,t);if(source)return source.distance;
+  const visual=root.NightshadeWorld348?.visualFighterScale;
+  const scale=f=>visual?visual(f,g):F.scale(f)*(g.zone===11?1.12:1);
+  const arena=root.WrestlingArena?.ringScale?.(g,t.enemy.y)??1;
+  return (config.mouthLocal*scale(g.gunner125)+config.ankleLocal*scale(t.enemy))*arena;
+ }
+-function move(g,t,dt,bite=false){const d=g.gunner125,v=t.enemy;g.gunnerDrive126=true;try{F.dogMove(g,v.x-t.dir499*contactDistance(g,t),v.y,dt,bite?50:T.mode(g)==='offensive'?500:430,{allowNearHero499:true});}finally{g.gunnerDrive126=false;}d.dir=t.dir499;d.z=0;d.state=bite?'bite':'run';}
++function move(g,t,dt,bite=false){const d=g.gunner125,v=t.enemy,source=N.Gunner505?.contact?.(g,t);g.gunnerDrive126=true;try{F.dogMove(g,source?.stopX??v.x-t.dir499*contactDistance(g,t),source?.stopY??v.y,dt,bite?50:T.mode(g)==='offensive'?500:430,{allowNearHero499:true});}finally{g.gunnerDrive126=false;}d.dir=t.dir499;d.z=0;d.state=bite?'bite':'run';}
+ const priorTask=T.tickTask;
+ T.tickTask=function(g,s,dt){const t=s.task;if(t?.kind!=='attack173')return priorTask(g,s,dt);
+  if(!t.auto499&&!readyFor(g,t.enemy))return priorTask(g,s,dt);
+@@ -52,7 +54,8 @@
+  if(!T.eligible(g,v)||!C.clearPath(g,d,v)){cancel(g,t);return true;}
+  const age=g.time-t.start;if(age+1e-7<config.telegraph){d.z=0;d.state='guard';d.dir=t.dir499;stamp(g,t,'telegraph',t.start,config.telegraph);if(!t.growled499){t.growled499=true;g.event('gunnerGrowl499',{target:v.id,autonomous:true});}return true;}
+  t.phase='approach499';stamp(g,t,'approach',t.start+config.telegraph,config.approachTimeout);move(g,t,dt);
+- if(Math.abs((v.x-d.x)*t.dir499-contactDistance(g,t))<=config.contactTolerance&&Math.abs(d.y-v.y)<=config.lane&&!t.spent){
++ const source=N.Gunner505?.contact?.(g,t),touching=source?Math.hypot(d.x-source.stopX,d.y-source.stopY)<=source.tolerance:Math.abs((v.x-d.x)*t.dir499-contactDistance(g,t))<=config.contactTolerance&&Math.abs(d.y-v.y)<=config.lane;
++ if(touching&&!t.spent){
+   t.spent=true;const hp=v.hp,accepted=g.damage(v,t.damage,t.dir499,false,{attacker:g.player,gunnerAuto173:true,gunner126:true,push:6});
+   if(!accepted||v.hp>=hp||v.hp<=0){t.phase='return';t.returnAt=g.time;clearArt(g,t);return true;}
+   t.contact499=g.time;t.contactInvUntil499=g.time+(v.inv||0);t.phase='bite';v.maulOwner175=t;v.forestLock125=t.action499;v.act=null;v.walk=0;F.floor(g,t.action499,v.x);d.state='bite';d.z=0;g.event('gunnerLegBite499',{target:v.id,damage:hp-v.hp});stamp(g,t,'leg-bite',t.contact499,config.struggle);return true;
+--- a/dist/maul175.js
++++ b/dist/maul175.js
+@@ -13,8 +13,8 @@
+  if(t.phase==='command'&&age>=6/60-1e-7){t.received=true;t.phase='ack';t.ackAt=g.time;d.ack175={start:g.time,look:Math.sign(p.x-d.x)||-t.dir};g.event('gunnerCommand125');trace(g,'command received',{commandReceived:true});}
+  if(t.phase==='command'){d.state='alert';return true;}
+  if(t.phase==='ack'){const a=g.time-t.ackAt;d.state='alert';d.z=0;d.dir=a<3/60?Math.sign(p.x-d.x)||d.dir:Math.sign(v.x-d.x)||t.dir;if(a>=2/60-1e-7&&!t.barked){t.barked=true;g.event('gunnerBark175');trace(g,'bark',{bark:true});}if(a>=5/60-1e-7){d.ack175=null;t.phase='run';t.runAt=g.time;trace(g,'ScriptedAttack',{scriptedAttack:true});}else return true;}
+- if(t.phase==='run'||t.phase==='leap'){const distance=Math.hypot(v.x-d.x,(v.y-d.y)*1.8);if(t.phase==='run'&&distance<155){t.phase='leap';t.leapAt=g.time;g.event('gunnerJump125');}move(g,v.x-t.dir*38,v.y,dt,720);d.state=t.phase==='leap'?'leap':'run';d.dir=Math.sign(v.x-d.x)||t.dir;d.z=t.phase==='leap'?Math.sin(Math.min(1,(g.time-t.leapAt)/.2)*Math.PI)*30:0;if(g.time>=(t.stepAt||0)&&t.phase==='run'){t.stepAt=g.time+.16;g.event('gunnerStep125');}
+- if(Math.abs(d.x-v.x)<=65&&Math.abs(d.y-v.y)<=26&&(t.phase!=='leap'||g.time-t.leapAt>=.12)){if(!N.Combat134.eligible(g,v)&&!(t.allowHeld177&&v.heldBy===p&&!v.wakeInv&&!v.flight&&!g.bossProtected(v))){if(v.inv>0&&!v.wakeInv&&!v.heldBy&&!v.flight&&g.time-t.runAt<2.5){d.z=0;d.state='alert';return true;}trace(g,'failed',{reason:'Target became protected'});C.cancel(g);return true;}t.phase='bite';t.contactAt=g.time;d.z=0;g.event('gunnerLand125');N.Forest177?.onTackle(g,t);damage(g,t,t.tackleDamage177??14,'tackle');trace(g,'tackle contact',{tackle:true});}
++ if(t.phase==='run'||t.phase==='leap'){const source=N.Gunner505?.contact?.(g,t),distance=Math.hypot(v.x-d.x,(v.y-d.y)*1.8);if(t.phase==='run'&&distance<155){t.phase='leap';t.leapAt=g.time;g.event('gunnerJump125');}move(g,source?.stopX??v.x-t.dir*38,source?.stopY??v.y,dt,720);d.state=t.phase==='leap'?'leap':'run';d.dir=Math.sign(v.x-d.x)||t.dir;d.z=t.phase==='leap'?Math.sin(Math.min(1,(g.time-t.leapAt)/.2)*Math.PI)*30:0;if(g.time>=(t.stepAt||0)&&t.phase==='run'){t.stepAt=g.time+.16;g.event('gunnerStep125');}
++ if((source?Math.hypot(d.x-source.stopX,d.y-source.stopY)<=source.tolerance:Math.abs(d.x-v.x)<=65&&Math.abs(d.y-v.y)<=26)&&(t.phase!=='leap'||g.time-t.leapAt>=.12)){if(!N.Combat134.eligible(g,v)&&!(t.allowHeld177&&v.heldBy===p&&!v.wakeInv&&!v.flight&&!g.bossProtected(v))){if(v.inv>0&&!v.wakeInv&&!v.heldBy&&!v.flight&&g.time-t.runAt<2.5){d.z=0;d.state='alert';return true;}trace(g,'failed',{reason:'Target became protected'});C.cancel(g);return true;}t.phase='bite';t.contactAt=g.time;d.z=0;g.event('gunnerLand125');N.Forest177?.onTackle(g,t);damage(g,t,t.tackleDamage177??14,'tackle');trace(g,'tackle contact',{tackle:true});}
+  else if(g.time-t.runAt>2.5){trace(g,'failed',{reason:'Pathfinding failure'});C.cancel(g);}return true;}
+  if(t.phase==='bite'){d.state='bite';d.z=0;d.dir=Math.sign(v.x-d.x)||t.dir;v.act=null;v.walk=0;F.floor(g,t.action,v.x);for(let i=0;i<(t.biteFrames177||[9,22,35]).length;i++)if(g.time-t.contactAt+1e-7>=(t.biteFrames177||[9,22,35])[i]/60&&!t.damageEvents.includes(i)){t.damageEvents.push(i);damage(g,t,t.biteDamage177??10,'bite'+i);}if(g.time-t.contactAt>=(t.biteDuration177??38/60)){t.phase='return';t.complete=true;release(g,t);trace(g,'maul complete',{complete:true});}return true;}
+  if(t.phase==='return'){d.state='return';d.z=0;move(g,p.x-p.dir*88,p.y,dt,340);d.state='return';if(Math.hypot(d.x-(p.x-p.dir*88),d.y-p.y)<24||age>6){C.cancel(g);trace(g,'returned');}return true;}return true;}

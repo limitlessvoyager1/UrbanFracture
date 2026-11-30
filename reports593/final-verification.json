@@ -1,0 +1,29 @@
+{
+  "build": 593,
+  "publication": "Local candidate only; not packaged, pushed, deployed or merged",
+  "baselineLiveBuild": 590,
+  "baselineLiveCommit": "a18fa13dde49fb11102f5062fac205c95302412d",
+  "qaRun": "reports242/runs/20261129T222720444Z-a642601f/report.json",
+  "qaReportSHA256": "8179c85021c386a0762395bdd64129049bd6b73bf5f089e8e8c34285225263b1",
+  "counts": {
+    "executed": 18,
+    "passed": 14,
+    "failed": 4,
+    "blocked": 0,
+    "notExecuted": 748,
+    "needsReview": 0
+  },
+  "sourceChangedDuringTests": false,
+  "failedSuites": [
+    "reap575-legacy279",
+    "reap575-legacy-r2",
+    "reap575-legacy-spacing",
+    "reap575-animations"
+  ],
+  "newRepairSuite": "passed",
+  "renderedStates": 124,
+  "nativeEvidence": "1872 prior source-bound probes revalidated against unchanged installed Native modules; not newly rerun",
+  "browserRetests": "reports593/browser-retests.json",
+  "visualCertification": false,
+  "githubStackMerged": false
+}

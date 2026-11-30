@@ -1,0 +1,10 @@
+const fs=require('fs'),A=require('assert/strict'),H=b=>require('crypto').createHash('sha256').update(b).digest('hex');
+const r=JSON.parse(fs.readFileSync('reports557/reviewed/result.json'));A.equal(r.fullCertification,false);A.equal(r.rows.length,13);A(r.rows.every(q=>q.status==='pass'));
+for(const [n,sha]of Object.entries({...r.source.sourcePins,...r.source.rendererSourcePins}))A.equal(H(fs.readFileSync('dist/'+n)),sha,'stale rendered source '+n);
+const assets=JSON.parse(fs.readFileSync('source-art/repair538/assets.json')).assets;for(const [name,q]of Object.entries(assets))A.equal(H(fs.readFileSync(q.file)),q.sha256,'changed selected art '+name);
+const rear=JSON.parse(fs.readFileSync('reports557/reviewed/rear-maul/report.json'));A.equal(rear.tasks.length,6);A.equal(rear.skipped.length,0);A(rear.productionApproach&&!rear.nativeReadinessFixtureOverride);A(rear.rows.every(q=>q.nativePreserved&&q.rngPreserved&&!q.controlledDogPlacement));
+const ground=JSON.parse(fs.readFileSync('reports557/reviewed/forest-body.json'));A.equal(ground.rows.length,10);A.equal(ground.groundScale,.86);A.equal(ground.knifeFactor,1.12);
+const home=JSON.parse(fs.readFileSync('reports557/home/report.json'));A(home.passed&&home.renderOnly&&home.activeWorldClock);A.equal(home.rows.length,12);A(home.lightningFlash>0);
+const old=JSON.parse(fs.readFileSync('reports554/crowd-before.json')).rows,current=JSON.parse(fs.readFileSync('reports557/crowd-after.json')).rows;A.equal(current.length,12);A(current.every(q=>q.maxCost<=3&&q.maxCommitments<=2&&q.attacks>0));A(current.reduce((s,q)=>s+q.pairs,0)<old.reduce((s,q)=>s+q.pairs,0)*.2);
+for(const [p,h]of Object.entries(JSON.parse(fs.readFileSync('source-art/repair550/historical-pins.json')).sha256))A.equal(H(fs.readFileSync(p)),h,'frozen historical evidence '+p);
+console.log('PASS557 bridge554 source-bound current render, real-world home, bounded crowd and exact selected-art evidence; artistic/hardware/full certification remains separate');

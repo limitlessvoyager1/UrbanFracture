@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "repair476",
+  "description": "Pixel-identical sky compositing optimization and native-socket Industrial lift, stair and catwalk presentation repairs; preserve gameplay/art and retain old contract failures.",
+  "files": [
+    "dist/environment-view156.js",
+    "dist/industrial-plants428-view.js",
+    "qa/system242/features.json",
+    "qa/system242/suites.json",
+    "qa/system242/changes/repair476.json",
+    "reports476/REPORT.md",
+    "reports476/package.json",
+    "tests/repair476-sky.cjs",
+    "tests/repair476-portals.cjs",
+    "tests/repair476-preservation.cjs",
+    "tools/repair476/benchmark.cjs",
+    "tools/repair476/fixture.cjs",
+    "tools/repair476/industrial.cjs",
+    "tools/repair476/package.py",
+    "tools/repair476/probe.cjs",
+    "tools/repair476/register.cjs",
+    "tools/repair476/verify.py"
+  ],
+  "features": [
+    "qa242",
+    "shared-fighter-rendering",
+    "campaign-world"
+  ],
+  "entities": {
+    "characters": [
+      "all-fighters"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "qa242",
+      "fighter-rendering",
+      "asset-loading",
+      "campaign-world"
+    ],
+    "levels": [
+      "all-rendered-scenes",
+      "route74-woods",
+      "route74-stop",
+      "route74-homes",
+      "slums-street",
+      "slums-store",
+      "slums-floor1",
+      "slums-floor2",
+      "slums-floor3",
+      "slums-floor4",
+      "slums-floor5",
+      "slums-roof",
+      "slums-store-departments",
+      "slums-store-receiving",
+      "slums-loading-street",
+      "slums-marian-merge",
+      "slums-arnell-way",
+      "slums-neighbor-roof",
+      "slums-descent5",
+      "slums-descent4",
+      "slums-descent3",
+      "slums-descent2",
+      "slums-descent1",
+      "slums-marian-street",
+      "slums-tavern",
+      "slums-arnell-street",
+      "slums-colt",
+      "prison-yard",
+      "prison-recreation",
+      "prison-mess",
+      "prison-hall",
+      "prison-infirmary",
+      "prison-commissary",
+      "prison-laundry",
+      "prison-checkpoint",
+      "prison-security",
+      "prison-armory",
+      "prison-block-c",
+      "prison-block-b",
+      "prison-block-a",
+      "prison-administration",
+      "prison-warden",
+      "subway-arrival",
+      "subway-maintenance",
+      "subway-departure",
+      "subway-car",
+      "subway-tunnel",
+      "cache-store-rivermere-open",
+      "cache-store-chinese",
+      "cache-store-game-shop"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "visual": true,
+    "performance": false,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "REPAIR476-SKY-COPY",
+    "REPAIR476-STAIR-GROUNDING",
+    "REPAIR476-FREIGHT-CATWALK",
+    "REPAIR476-LEGACY-CONTRACTS"
+  ]
+}

@@ -1,0 +1,4 @@
+'use strict';const fs=require('fs'),path=require('path'),Module=require('module'),crypto=require('crypto'),assert=require('assert/strict');
+function prepare(s){assert.equal(crypto.createHash('sha256').update(s.replace(/\r\n/g,'\n')).digest('hex'),"26bfc92dc9ef25d8fcf336df7bd2112ec7c5bf3b83b844a232e5756cf31551a7",'Retained source must remain exact');return s.replace("../tools/routes444/fixture.cjs","../tools/routes445/fixture444.cjs");}
+function main(){const file=path.resolve(__dirname,"../../tests/routes444.cjs"),raw=fs.readFileSync(file,'utf8');assert.throws(()=>prepare(raw+' '));const m=new Module(file);m.filename=file;m.paths=Module._nodeModulePaths(path.dirname(file));m._compile(prepare(raw),file);console.log("PASS445 retained46scene assertions with original440source AND binary asset negative fixtures");}
+module.exports={prepare};if(require.main===module)main();

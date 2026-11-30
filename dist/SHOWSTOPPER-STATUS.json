@@ -1,0 +1,23 @@
+{
+  "feature": "Nova Showstopper playtest integration",
+  "githubPR": 37,
+  "githubCandidate": "b00304cd2f0a0ce4b34d877b3a6115ea32e689b5",
+  "hostedOpeningSource": "a2be0bd5b926dc399c10756da99620cee612897f",
+  "certified": false,
+  "merged": false,
+  "activation": {"input": "R2 / F", "energy": 50, "seconds": 10, "cooldownSeconds": 40},
+  "hostedVerification": {
+    "showstopperNativeTests": {"passed": 66, "failed": 0},
+    "sharedControllerCounterHomeFiles": {"passed": 5, "failed": 0},
+    "actualHostedMealActivationChecks": 136,
+    "actualFeastHypeThrowCombinations": 10,
+    "renderFixture": "passed after explicit registration of two existing home data dependencies",
+    "physicalController": "not tested",
+    "shippingBrowser": "not verified"
+  },
+  "knownHostedFailures": ["charge141", "controller144", "home339-replay"],
+  "knownGitHubPRFailures": ["qa242-recovered-history", "reina396-native-preservation", "reina399-native-source", "qa242-preservation401"],
+  "remainingGates": ["host-blocked policy fixture", "approved visual/art evidence", "all-moves coverage", "physical DualSense/DSX", "human balance", "approved performance target and baseline", "current coverage inventory", "cumulative PR declaration arrangement", "full release QA"],
+  "visualReviewConcern": "Standing oval aura remains during prone/kip-up; no artistic acceptance inferred.",
+  "evidence": "Original failures and historical receipts retained; development deployment is not certification."
+}

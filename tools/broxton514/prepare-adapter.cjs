@@ -1,0 +1,25 @@
+'use strict';const fs=require('node:fs'),p=require('node:path'),A=require('node:assert/strict'),C=require('node:crypto'),R=p.resolve(__dirname,'../..'),sha=b=>C.createHash('sha256').update(b).digest('hex'),rows=[];
+function one(s,a,b){A.equal(s.split(a).length,2,a);return s.replace(a,b);}
+function copy(name,fn){const b=fs.readFileSync(p.join(R,'tools/forest499',name)),s=fn(b.toString());fs.writeFileSync(p.join(__dirname,name),s);rows.push({from:'tools/forest499/'+name,to:'tools/broxton514/'+name,before:sha(b),after:sha(s)});}
+copy('published-runtime.cjs',s=>{s=one(s,"require('./published-flint.cjs')","require('../forest499/published-flint.cjs')");s=one(s,'parts=factor(bytes);','parts=factor(Buffer.from(bytes.toString().replaceAll("\\r\\n","\\n")));');s=one(s,"'jack-taylor-data.js'];","'jack-taylor-data.js','broxton-shoulder179-data.js','broxton-backbreaker179-data.js'];");s=one(s,"'enemy-feedback497.js','broxton497.js'];","'enemy-feedback497.js','broxton497.js','broxton-shoulder179.js','counter-ready499.js','forest-grab501.js','conquer-city.js','gunner505.js'];");return one(s,"else execute(file);metadata.lateNative.push(file);","else if(file==='counter-ready499.js')execute(file,require('./counter-factor.cjs').parts().native);else execute(file);metadata.lateNative.push(file);");});
+copy('published-manifest.cjs',s=>{s=one(s,'const manifest=JSON.parse(JSON.stringify(base.manifest));',`const manifest=JSON.parse(JSON.stringify(base.manifest));
+ for(const file of ['broxton-shoulder179-data.js','broxton-gloves499-data.js','broxton-backbreaker179-data.js','broxton-reactions513-data.js','forest504-data.js','gunner505-data.js','forest515-data.js'])if(!manifest.dataModules.includes(file))manifest.dataModules.push(file);
+ for(const file of ['broxton-chain-view.js','broxton-shoulder179.js','counter-ready499.js','broxton-gloves499.js','forest-grab501-view.js','kiyomi-city-view.js','broxton-backbreaker179-view.js','forest504-view.js','gunner505-view.js','forest515-view.js'])if(!manifest.renderModules.includes(file))manifest.renderModules.push(file);
+ for(const file of ['counter-ready499.js','forest-grab501-view.js','kiyomi-city-view.js','gunner505-view.js'])if(!manifest.drawOwners.includes(file))manifest.drawOwners.push(file);
+ for(const file of ['broxton-chain-view.js','broxton-shoulder179-data.js','broxton-shoulder179.js','counter-ready499.js'])if(!manifest.lateRequired.includes(file))manifest.lateRequired.push(file);
+`);s=one(s,"execute(file,sb){if(file==='flint351.js')","execute(file,sb){if(file==='counter-ready499.js'){vm.runInContext(require('./counter-factor.cjs').parts().render,sb,{filename:file+':render-only'});return;}if(file==='flint351.js')");return s;});
+copy('published-render.cjs',s=>one(s,"require('../fighter-render/load.cjs')","require('./render-load.cjs')"));
+let renderLoad=fs.readFileSync(p.join(R,'tools/fighter-render/load.cjs'),'utf8');
+renderLoad=one(renderLoad,"require('./prerequisites.cjs')","require('../fighter-render/prerequisites.cjs')");
+renderLoad=one(renderLoad,'sb.Image=class extends Image{',`sb.crypto=require('node:crypto').webcrypto;sb.fetch=async url=>{const clean=String(url).split('?')[0];if(!/^assets\\/gunner505\\/[a-z0-9-]+\\.webp$/.test(clean))throw Error('Fixture fetch outside declared Gunner assets: '+clean);const bytes=fs.readFileSync(path.join(prerequisites.root,'dist',clean));return {ok:true,arrayBuffer:async()=>bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength)};};
+sb.Image=class extends Image{
+  addEventListener(type,fn){(this.browserListeners??=new Map());const rows=this.browserListeners.get(type)||[];rows.push(fn);this.browserListeners.set(type,rows);}
+  removeEventListener(type,fn){this.browserListeners?.set(type,(this.browserListeners.get(type)||[]).filter(q=>q!==fn));}
+  dispatchBrowserEvent(type){let stopped=false;const event={type,target:this,currentTarget:this,stopImmediatePropagation(){stopped=true;}};for(const fn of this.browserListeners?.get(type)||[]){fn.call(this,event);if(stopped)break;}return !stopped;}
+`);
+renderLoad=one(renderLoad,'try{callback?.call(this);}','try{if(this.dispatchBrowserEvent("load"))callback?.call(this);}');
+fs.writeFileSync(p.join(__dirname,'render-load.cjs'),renderLoad);
+// World scale is an exact pure extraction; preserve its existing hash guard verbatim.
+const world=fs.readFileSync(p.join(R,'tools/forest499/published-world.cjs'),'utf8');
+fs.writeFileSync(p.join(__dirname,'published-world.cjs'),one(world,'function install(bytes,sb){','function install(bytes,sb){bytes=Buffer.from(bytes.toString().replaceAll("\\r\\n","\\n"));'));
+fs.writeFileSync(p.join(R,'reports514/adapter-provenance.json'),JSON.stringify({scope:'Versioned actual modular candidate adapter over preserved512 source, including live512 chain/Shoulder owners and exact counter-ready Native/render separation. Earlier499 adapter untouched.',rows},null,2)+'\n');console.log('Prepared versioned514 Native/Canvas adapter; no historical fixture changed.');

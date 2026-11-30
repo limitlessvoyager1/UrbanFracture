@@ -1,0 +1,442 @@
+{
+  "schema": 1,
+  "status": "partial-provisional",
+  "activeArtCertified": false,
+  "records": [
+    {
+      "id": "broxton497-combat-pairs",
+      "type": "mechanic",
+      "spec": "qa/system242/broxton497-spec.md",
+      "suites": [
+        "repair497-native",
+        "repair497-throws",
+        "repair497-feedback-native"
+      ],
+      "visualScenarios": [
+        "repair497-pair-contacts",
+        "repair497-chokeslam-all-frames",
+        "repair497-enemy-feedback"
+      ]
+    },
+    {
+      "id": "broxton497-chokeslam-art",
+      "type": "asset",
+      "spec": "qa/system242/broxton497-spec.md",
+      "suites": [
+        "repair497-native",
+        "repair497-throws",
+        "repair497-feedback-native"
+      ],
+      "visualScenarios": [
+        "repair497-pair-contacts",
+        "repair497-chokeslam-all-frames",
+        "repair497-enemy-feedback"
+      ]
+    },
+    {
+      "id": "enemy497-reactions",
+      "type": "mechanic",
+      "spec": "qa/system242/broxton497-spec.md",
+      "suites": [
+        "repair497-native",
+        "repair497-throws",
+        "repair497-feedback-native"
+      ],
+      "visualScenarios": [
+        "repair497-pair-contacts",
+        "repair497-chokeslam-all-frames",
+        "repair497-enemy-feedback"
+      ]
+    },
+    {
+      "id": "broxton498-necklace-sparse",
+      "type": "asset",
+      "spec": "qa/system242/broxton498-spec.md",
+      "suites": [
+        "repair498-necklace",
+        "repair498-gait",
+        "repair498-arena"
+      ],
+      "visualScenarios": [
+        "broxton498-each-reviewed-pose-both-costumes",
+        "broxton498-natural-neck-occlusion",
+        "broxton498-arena-pin"
+      ]
+    },
+    {
+      "id": "broxton498-arena-pin",
+      "type": "asset",
+      "spec": "qa/system242/broxton498-spec.md",
+      "suites": [
+        "repair498-necklace",
+        "repair498-gait",
+        "repair498-arena"
+      ],
+      "visualScenarios": [
+        "broxton498-each-reviewed-pose-both-costumes",
+        "broxton498-natural-neck-occlusion",
+        "broxton498-arena-pin"
+      ]
+    },
+    {
+      "id": "gunner499-autonomous-reaction",
+      "type": "mechanic",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "forest499-ground-settlement",
+      "type": "mechanic",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "forest499-active-presentation",
+      "type": "asset",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "forest499-off-candidate-families",
+      "type": "asset",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "bruno499-guard",
+      "type": "asset",
+      "spec": "qa/system242/forest499-spec.md",
+      "suites": [
+        "repair499-ground",
+        "repair499-gunner-native",
+        "repair499-gunner-view"
+      ],
+      "visualScenarios": [
+        "forest499-idle-walk-run-both-facings",
+        "gunner499-physical-mouth-ankle-published-scale",
+        "gunner499-owned-reactions-and-interruption",
+        "forest499-grounded-lethal-release",
+        "forest499-provisional-family-matrix",
+        "bruno499-guard-current-body"
+      ]
+    },
+    {
+      "id": "broxton499-candidates",
+      "type": "asset",
+      "spec": "qa/system242/qa500/SCOPE.md",
+      "suites": [
+        "qa500-registry"
+      ],
+      "visualScenarios": [
+        "broxton499-candidates-manual-hold"
+      ]
+    },
+    {
+      "id": "marcus499-candidates",
+      "type": "asset",
+      "spec": "qa/system242/qa500/SCOPE.md",
+      "suites": [
+        "qa500-registry"
+      ],
+      "visualScenarios": [
+        "marcus499-candidates-manual-hold"
+      ]
+    },
+    {
+      "id": "registration502-references",
+      "type": "asset",
+      "spec": "source-art/registration502/README.md",
+      "suites": [
+        "registration502-contract",
+        "registration502-render-proof"
+      ],
+      "visualScenarios": [
+        "registration502-source-pixel-preservation"
+      ]
+    },
+    {
+      "id": "registration503-references",
+      "type": "asset",
+      "spec": "source-art/registration503/README.md",
+      "suites": [
+        "registration503-contract",
+        "registration503-render-proof"
+      ],
+      "visualScenarios": [
+        "registration503-source-pixel-preservation"
+      ]
+    },
+    {
+      "id": "repair554-rear-marcus-art",
+      "type": "asset",
+      "spec": "qa/system242/repair554-spec.md",
+      "suites": [
+        "repair554-native",
+        "repair554-installed"
+      ],
+      "visualScenarios": [
+        "repair554-ground-size",
+        "repair554-rear-maul",
+        "repair554-home-window-states",
+        "normal-crowd-readability"
+      ]
+    },
+    {
+      "id": "repair554-forest-ground-blade",
+      "type": "asset",
+      "spec": "qa/system242/repair554-spec.md",
+      "suites": [
+        "repair554-native",
+        "repair554-installed"
+      ],
+      "visualScenarios": [
+        "repair554-ground-size",
+        "repair554-rear-maul",
+        "repair554-home-window-states",
+        "normal-crowd-readability"
+      ]
+    },
+    {
+      "id": "repair554-crowd-projection",
+      "type": "mechanic",
+      "spec": "qa/system242/repair554-spec.md",
+      "suites": [
+        "repair554-native",
+        "repair554-installed"
+      ],
+      "visualScenarios": [
+        "repair554-ground-size",
+        "repair554-rear-maul",
+        "repair554-home-window-states",
+        "normal-crowd-readability"
+      ]
+    },
+    {
+      "id": "repair554-home-world",
+      "type": "mechanic",
+      "spec": "qa/system242/repair554-spec.md",
+      "suites": [
+        "repair554-native",
+        "repair554-installed"
+      ],
+      "visualScenarios": [
+        "repair554-ground-size",
+        "repair554-rear-maul",
+        "repair554-home-window-states",
+        "normal-crowd-readability"
+      ]
+    },
+    {
+      "id": "repair554-niko-held-cleanup",
+      "type": "asset",
+      "spec": "qa/system242/repair554-spec.md",
+      "suites": [
+        "repair554-native",
+        "repair554-installed"
+      ],
+      "visualScenarios": [
+        "repair554-ground-size",
+        "repair554-rear-maul",
+        "repair554-home-window-states",
+        "normal-crowd-readability"
+      ]
+    },
+    {
+      "id": "weather555-phone",
+      "type": "mechanic",
+      "spec": "qa/system242/weather555-spec.md",
+      "suites": [
+        "weather555-native",
+        "weather555-ui",
+        "weather555-delivery"
+      ],
+      "visualScenarios": [
+        "phone-weather-hourly",
+        "home-weather-current"
+      ]
+    },
+    {
+      "id": "repair556-current",
+      "type": "mechanic",
+      "spec": "qa/system242/repair556-spec.md",
+      "suites": [
+        "repair556-native",
+        "home556-ui",
+        "niko556-air",
+        "repair556-delivery"
+      ],
+      "visualScenarios": [
+        "marcus-current-attacks",
+        "home-window-preview",
+        "settled-support-wait"
+      ]
+    },
+    {
+      "id": "repair557-current",
+      "type": "mechanic",
+      "spec": "qa/system242/repair557-spec.md",
+      "suites": [
+        "repair557-native",
+        "repair557-installed",
+        "repair557-delivery"
+      ],
+      "visualScenarios": [
+        "marcus-low-kick",
+        "current-full-render-proof",
+        "live-home-weather"
+      ]
+    },
+    {
+      "id": "repair558-current",
+      "type": "mechanic",
+      "spec": "qa/system242/repair558-spec.md",
+      "suites": [
+        "repair558-native",
+        "repair558-installed",
+        "repair558-delivery"
+      ],
+      "visualScenarios": [
+        "forest-primary-native-contact",
+        "marcus-paired-edge-cleanup"
+      ]
+    },
+    {
+      "id": "repair559-current",
+      "type": "mechanic",
+      "spec": "qa/system242/repair559-spec.md",
+      "suites": [
+        "repair559-native",
+        "repair559-installed",
+        "repair559-delivery"
+      ],
+      "visualScenarios": [
+        "niko-ankle-release-cleanup",
+        "marcus-uppercut"
+      ]
+    },
+    {
+      "id": "repair560-crossbow",
+      "type": "mechanic",
+      "spec": "qa/system242/repair560-spec.md",
+      "suites": [
+        "repair560-crossbow",
+        "repair560-native",
+        "repair560-render"
+      ],
+      "visualScenarios": [
+        "forest-crossbow-prepare-aim-fire-recover-both-facings"
+      ]
+    },
+    {
+      "id": "hero-size562",
+      "type": "mechanic",
+      "spec": "qa/system242/repair562-spec.md",
+      "suites": [
+        "repair562-native",
+        "repair562-render",
+        "repair562-delivery"
+      ],
+      "visualScenarios": [
+        "five-hero-common-ground-lineup",
+        "size-contact-regressions"
+      ]
+    },
+    {
+      "id": "expanded-grapple565",
+      "type": "mechanic",
+      "spec": "qa/system242/repair565-spec.md",
+      "suites": [
+        "repair565-native",
+        "repair565-preservation",
+        "repair565-render"
+      ],
+      "visualScenarios": [
+        "expanded-roster-front-lift-ankle",
+        "ground-identity-and-knee-continuity"
+      ]
+    },
+    {
+      "id": "publication566",
+      "type": "mechanic",
+      "spec": "qa/system242/repair565-spec.md",
+      "suites": [
+        "repair566-publish",
+        "repair566-delivery"
+      ],
+      "visualScenarios": [
+        "verified-size-contact-publication"
+      ]
+    },
+    {
+      "id": "publication568",
+      "type": "mechanic",
+      "spec": "qa/system242/repair568-spec.md",
+      "suites": [
+        "repair568-publish",
+        "repair568-render",
+        "repair568-native",
+        "repair568-delivery",
+        "character-audit568-inventory"
+      ],
+      "visualScenarios": [
+        "verified-size-contact-publication",
+        "full-roster-audit-incomplete"
+      ]
+    }
+  ],
+  "holds": [
+    "Candidate coverage bindings are impact registrations, not active module approval.",
+    "Gunner500 default checks preserve173; enabled499 pairing is fixture-only and not shipping approval.",
+    "Broxton499 walk and Marcus499 source art remain provisional/OFF; no new runtime/art registration implied.",
+    "Registration-only references do not certify or replace displayed artwork; original RGB and first failed cold-context diagnostic preserved.",
+    "503 adds only a third legacy alignment reference; expanded service256MiB cap is authoritative; no visual certification."
+  ]
+}

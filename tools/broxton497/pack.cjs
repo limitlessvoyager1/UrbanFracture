@@ -1,0 +1,13 @@
+'use strict';const fs=require('fs'),path=require('path'),crypto=require('crypto');const {createCanvas,loadImage}=require('../fighter-render/prerequisites.cjs').requireCanvas();
+const root=path.resolve(__dirname,'../..'),H=b=>crypto.createHash('sha256').update(b).digest('hex');
+const hands=[[[190,140],[230,140]],[[249,125],[279,125]],[[252,125],[280,125]],[[263,143],[285,143]],[[235,60],[258,60]],[[241,26],[264,26]],[[241,26],[264,26]],[[247,82],[268,82]],[[226,183],[248,183]],[[225,260],[245,260]],[[231,190],[276,190]],[[195,125],[235,125]]];
+(async()=>{const variants={},metadata=[];for(const variant of ['navy','burgundy']){const raw=fs.readFileSync(path.join(root,'source-art/broxton497/chokeslam-'+variant+'.png')),im=await loadImage(raw),atlas=createCanvas(512*4,512*3),ac=atlas.getContext('2d');const rows=[];
+ for(let n=0;n<12;n++){const x=n%4*im.width/4,y=Math.round(Math.floor(n/4)*im.height/3),bottom=Math.round((Math.floor(n/4)+1)*im.height/3),cv=createCanvas(im.width/4,bottom-y),c=cv.getContext('2d');c.drawImage(im,x,y,im.width/4,bottom-y,0,0,cv.width,cv.height);const px=c.getImageData(0,0,cv.width,cv.height);let fringe=0;
+  // Register generated alpha and reject chroma-key remnants, never recolor body pixels.
+  for(let i=0;i<px.data.length;i+=4){const[r,g,b,a]=px.data.slice(i,i+4);if(a&&((r>205&&g<82&&b<92)||(g>190&&r<170&&b<130))){px.data[i+3]=0;fringe++;}}c.putImageData(px,0,0);
+  let foot=0;for(let yy=0;yy<cv.height;yy++)for(let xx=0;xx<cv.width;xx++)if(px.data[(yy*cv.width+xx)*4+3]>96)foot=Math.max(foot,yy);const dx=256-cv.width/2,dy=500-foot;
+  ac.drawImage(cv,n%4*512+dx,Math.floor(n/4)*512+dy);const row={rect:[n%4*512,Math.floor(n/4)*512,512,512],ax:256,ay:500,scale:.445,ground:500,hands:hands[n].map(([hx,hy])=>[hx+dx,hy+dy]),rawFoot:foot,removedFringePixels:fringe};rows.push(row);if(variant==='navy')metadata.push(row);
+ }
+ const bytes=atlas.toBuffer('image/avif',{quality:90,alphaQuality:100,speed:5,threads:2});fs.writeFileSync(path.join(root,'dist/assets/broxton497/chokeslam-'+variant+'.avif'),bytes);variants[variant]={rawSHA256:H(raw),atlasSHA256:H(bytes),bytes:bytes.length,frames:rows};}
+ const data={schema:1,scale:.445,frames:metadata,variants};fs.writeFileSync(path.join(root,'source-art/broxton497/registration.json'),JSON.stringify(data,null,2)+'\n');fs.writeFileSync(path.join(root,'dist/broxton-chokeslam497-data.js'),'globalThis.BroxtonChokeslam497Data='+JSON.stringify(data)+';\n');console.log(JSON.stringify(Object.fromEntries(Object.entries(variants).map(([k,v])=>[k,v.bytes]))));
+})().catch(e=>{console.error(e);process.exitCode=1});

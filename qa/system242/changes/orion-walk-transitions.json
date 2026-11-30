@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "orion-walk-transitions",
+  "description": "ORION-001: bind retained side-facing whole-body walk poses and presentation-only start/turn/boost/brake transitions; native player-state equivalence checked at30/60/120Hz.",
+  "files": [
+    "ORION385-LOCOMOTION-REPAIR.md",
+    "dist/orion384.js",
+    "dist/orion384-data.js",
+    "dist/assets/orion385/walk.webp",
+    "qa/system242/suites.json",
+    "qa/system242/changes/orion-walk-transitions.json",
+    "reports342/package-source.json",
+    "reports384/package-verification.json",
+    "reports384/package.json",
+    "reports385/walk-import.json",
+    "reports385/walk-atlas.png",
+    "source-archive/orion384-before385.js",
+    "source-archive/orion384-before385-data.js",
+    "tests/orion385-walk.py",
+    "tests/orion385-locomotion.cjs",
+    "tools/orion384/pack_walk.py",
+    "tools/orion384/pack.py",
+    "tools/orion384/audit.cjs"
+  ],
+  "features": [
+    "qa242",
+    "shared-fighter-rendering"
+  ],
+  "entities": {
+    "characters": [
+      "orion"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "qa242",
+      "fighter-rendering",
+      "asset-loading"
+    ],
+    "levels": [
+      "all-rendered-scenes"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "performance": false,
+    "visual": true,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "ORION-001"
+  ]
+}

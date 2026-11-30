@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "id": "fairways441",
+  "description": "Bounded scenery-join repairs across all eight Fairways sections, authoritative lounge exterior-window state binding with indoor foreground depth, and reachable Route74 reinforcement destinations. Existing art/native progression/combat stats preserved; not full certification. Final glazing calibration/opt-in weather batching; QA-only canonical path repair preserves frozen image inventory.",
+  "files": [
+    "dist/assets/fairways-joins441/avenue-1.webp",
+    "dist/assets/fairways-joins441/avenue-2.webp",
+    "dist/assets/fairways-joins441/club-1.webp",
+    "dist/assets/fairways-joins441/club-2.webp",
+    "dist/assets/fairways-joins441/court-1.webp",
+    "dist/assets/fairways-joins441/front-1.webp",
+    "dist/assets/fairways-joins441/front-2.webp",
+    "dist/assets/fairways-joins441/golf-1.webp",
+    "dist/assets/fairways-joins441/golf-2.webp",
+    "dist/assets/fairways-joins441/rear-1.webp",
+    "dist/assets/fairways-joins441/rear-2.webp",
+    "dist/assets/fairways-joins441/spa-1.webp",
+    "dist/assets/fairways-joins441/tennis-1.webp",
+    "dist/assets/fairways-joins441/tennis-2.webp",
+    "dist/environment-view156.js",
+    "dist/fairways-art-view.js",
+    "dist/route74197.js",
+    "qa/system242/changes/fairways441.json",
+    "qa/system242/fairways441-assets.json",
+    "qa/system242/features.json",
+    "qa/system242/repair-references/fairways441/README.md",
+    "qa/system242/repair-references/fairways441/asset-path-reference.json",
+    "qa/system242/repair-references/fairways441/assets.before.py",
+    "qa/system242/repair-references/fairways441/calibration-reference.json",
+    "qa/system242/repair-references/fairways441/environment-view156.before.js",
+    "qa/system242/repair-references/fairways441/environment-view156.initial-candidate.js.txt",
+    "qa/system242/repair-references/fairways441/fairways-art-view.before.js",
+    "qa/system242/repair-references/fairways441/fairways-art-view.initial-candidate.js.txt",
+    "qa/system242/repair-references/fairways441/fairways-rebuild.before.cjs",
+    "qa/system242/repair-references/fairways441/fairways441.initial-candidate.cjs.txt",
+    "qa/system242/repair-references/fairways441/manifest.json",
+    "qa/system242/repair-references/fairways441/route74197.before.js",
+    "qa/system242/suites.json",
+    "source-art/fairways441/avenue-1-master.png",
+    "source-art/fairways441/avenue-2-master.png",
+    "source-art/fairways441/club-1-master.png",
+    "source-art/fairways441/club-2-master.png",
+    "source-art/fairways441/court-1-master.png",
+    "source-art/fairways441/front-1-master.png",
+    "source-art/fairways441/front-2-master.png",
+    "source-art/fairways441/golf-1-master.png",
+    "source-art/fairways441/golf-2-master.png",
+    "source-art/fairways441/provenance.json",
+    "source-art/fairways441/rear-1-master.png",
+    "source-art/fairways441/rear-2-master.png",
+    "source-art/fairways441/spa-1-master.png",
+    "source-art/fairways441/targets/avenue-1.jpg",
+    "source-art/fairways441/targets/avenue-2.jpg",
+    "source-art/fairways441/targets/club-1.jpg",
+    "source-art/fairways441/targets/club-2.jpg",
+    "source-art/fairways441/targets/court-1.jpg",
+    "source-art/fairways441/targets/front-1.jpg",
+    "source-art/fairways441/targets/front-2.jpg",
+    "source-art/fairways441/targets/golf-1.jpg",
+    "source-art/fairways441/targets/golf-2.jpg",
+    "source-art/fairways441/targets/rear-1.jpg",
+    "source-art/fairways441/targets/rear-2.jpg",
+    "source-art/fairways441/targets/spa-1.jpg",
+    "source-art/fairways441/targets/tennis-1.jpg",
+    "source-art/fairways441/targets/tennis-2.jpg",
+    "source-art/fairways441/tennis-1-master.png",
+    "source-art/fairways441/tennis-2-master.png",
+    "tests/fairways-rebuild.cjs",
+    "tests/fairways441.cjs",
+    "tests/qa441-asset-paths.py",
+    "tests/route441-entry.cjs",
+    "tools/levels441/build.py",
+    "tools/levels441/verify.py",
+    "tools/qa242/assets.py"
+  ],
+  "features": [
+    "campaign-world",
+    "shared-fighter-rendering",
+    "qa242"
+  ],
+  "entities": {
+    "characters": [
+      "all-fighters"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "campaign-world",
+      "shared-fighter-rendering",
+      "qa242",
+      "fighter-rendering",
+      "asset-loading"
+    ],
+    "levels": [
+      "fairways-avenue",
+      "fairways-front",
+      "fairways-spa",
+      "fairways-rear",
+      "fairways-club",
+      "fairways-golf",
+      "fairways-tennis",
+      "fairways-court",
+      "route74-woods",
+      "route74-stop",
+      "route74-homes",
+      "all-rendered-scenes"
+    ]
+  },
+  "newContent": [
+    {
+      "id": "fairways441-avenue-1",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-avenue-1"
+      ]
+    },
+    {
+      "id": "fairways441-avenue-2",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-avenue-2"
+      ]
+    },
+    {
+      "id": "fairways441-front-1",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-front-1"
+      ]
+    },
+    {
+      "id": "fairways441-front-2",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-front-2"
+      ]
+    },
+    {
+      "id": "fairways441-spa-1",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-spa-1"
+      ]
+    },
+    {
+      "id": "fairways441-rear-1",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-rear-1"
+      ]
+    },
+    {
+      "id": "fairways441-rear-2",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-rear-2"
+      ]
+    },
+    {
+      "id": "fairways441-club-1",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-club-1"
+      ]
+    },
+    {
+      "id": "fairways441-club-2",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-club-2"
+      ]
+    },
+    {
+      "id": "fairways441-golf-1",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-golf-1"
+      ]
+    },
+    {
+      "id": "fairways441-golf-2",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-golf-2"
+      ]
+    },
+    {
+      "id": "fairways441-tennis-1",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-tennis-1"
+      ]
+    },
+    {
+      "id": "fairways441-tennis-2",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-tennis-2"
+      ]
+    },
+    {
+      "id": "fairways441-court-1",
+      "type": "asset",
+      "spec": "source-art/fairways441/provenance.json",
+      "suites": [
+        "fairways441-render-state",
+        "fairways-rebuild-current"
+      ],
+      "visualScenarios": [
+        "fairways441-court-1"
+      ]
+    }
+  ],
+  "risks": {
+    "visual": true,
+    "performance": true,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "FWE-VIS-001",
+    "FWE-STATE-001",
+    "FWE-NATIVE-001"
+  ]
+}

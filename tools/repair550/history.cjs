@@ -1,0 +1,7 @@
+'use strict';const fs=require('fs'),crypto=require('crypto'),A=require('assert/strict'),manifest=require('../../source-art/repair550/history/manifest.json');
+const hash=(kind,b)=>crypto.createHash('sha1').update(Buffer.concat([Buffer.from(kind+' '+b.length+'\0'),b])).digest('hex');
+function checked(file,kind,expected){A(file.startsWith('source-art/repair550/history/'));const b=fs.readFileSync(file);A.equal(hash(kind,b),expected,'historical Git object altered');return b;}
+function read(request){A(Object.hasOwn(manifest.requests,request),'uncatalogued historical request');const colon=request.indexOf(':'),commit=request.slice(0,colon),parts=request.slice(colon+1).split('/');A(parts.length&&parts.every(p=>p&&p!=='.'&&p!=='..'));const c=manifest.commits[commit],body=checked(c.file,'commit',commit),root=body.toString('utf8').match(/^tree ([a-f0-9]{40})\n/)[1];A.equal(root,c.root);let sha=root;
+for(const name of parts){const b=checked(manifest.trees[sha],'tree',sha);let at=0,next;while(at<b.length){const space=b.indexOf(32,at),zero=b.indexOf(0,space);A(space>at&&zero>space&&zero+21<=b.length);if(b.subarray(space+1,zero).toString('utf8')===name)next=b.subarray(zero+1,zero+21).toString('hex');at=zero+21;}A(next,'historical path not present');sha=next;}
+A.equal(sha,manifest.requests[request]);const q=manifest.blobs[sha],b=checked(q.file,'blob',sha);A.equal(b.length,q.size);A.equal(crypto.createHash('sha256').update(b).digest('hex'),q.sha256);return b;}
+module.exports={read,manifest,hash};

@@ -1,0 +1,5010 @@
+{
+  "schema": 1,
+  "requiredAssets": [
+    "assets/agent363/knife.webp",
+    "assets/agent363/run.webp",
+    "assets/agent363/walk.webp",
+    "assets/airport-rebuild/airfield-airport.avif",
+    "assets/airport-rebuild/arrivals-airport.avif",
+    "assets/airport-rebuild/baggage-airport.avif",
+    "assets/airport-rebuild/bus-airport.avif",
+    "assets/airport-rebuild/bus-stand-airport.avif",
+    "assets/airport-rebuild/check-in-airport.avif",
+    "assets/airport-rebuild/concourse-airport.avif",
+    "assets/airport-rebuild/connector-airport.avif",
+    "assets/airport-rebuild/curb-road-airport.avif",
+    "assets/airport-rebuild/customs-airport.avif",
+    "assets/airport-rebuild/departures-airport.avif",
+    "assets/airport-rebuild/escalator-airport.avif",
+    "assets/airport-rebuild/limousine-airport.avif",
+    "assets/airport-rebuild/runway-airport.avif",
+    "assets/airport-rebuild/security-airport.avif",
+    "assets/airport-rebuild/terminal-gallery-airport.avif",
+    "assets/arthur195-0.webp",
+    "assets/arthur195-1.webp",
+    "assets/arthur195-10.webp",
+    "assets/arthur195-11.webp",
+    "assets/arthur195-12.webp",
+    "assets/arthur195-13.webp",
+    "assets/arthur195-14.webp",
+    "assets/arthur195-15.webp",
+    "assets/arthur195-16.webp",
+    "assets/arthur195-17.webp",
+    "assets/arthur195-18.webp",
+    "assets/arthur195-19.webp",
+    "assets/arthur195-2.webp",
+    "assets/arthur195-20.webp",
+    "assets/arthur195-21.webp",
+    "assets/arthur195-22.webp",
+    "assets/arthur195-3.webp",
+    "assets/arthur195-4.webp",
+    "assets/arthur195-5.webp",
+    "assets/arthur195-6.webp",
+    "assets/arthur195-7.webp",
+    "assets/arthur195-8.webp",
+    "assets/arthur195-9.webp",
+    "assets/backup371/bruiser.webp",
+    "assets/backup371/gunner.webp",
+    "assets/backup377/hammer.webp",
+    "assets/bank-elevator-v2.webp",
+    "assets/bank-interior-v2.webp",
+    "assets/bank-rooftop201.avif",
+    "assets/broxton-costumes/arena-pin.webp",
+    "assets/broxton-costumes/call.webp",
+    "assets/broxton-costumes/idle.webp",
+    "assets/broxton-costumes/pool.webp",
+    "assets/broxton-costumes/poses-0.webp",
+    "assets/broxton-costumes/poses-1.webp",
+    "assets/broxton-costumes/poses-2.webp",
+    "assets/broxton-costumes/poses-3.webp",
+    "assets/broxton-costumes/poses-4.webp",
+    "assets/broxton-costumes/poses-5.webp",
+    "assets/broxton-costumes/run.webp",
+    "assets/broxton-costumes/shirt-fix.webp",
+    "assets/broxton-costumes/walk.webp",
+    "assets/broxton359/pool.webp",
+    "assets/broxton359/poses-0.webp",
+    "assets/broxton359/poses-1.webp",
+    "assets/broxton359/poses-2.webp",
+    "assets/broxton359/poses-3.webp",
+    "assets/broxton359/poses-4.webp",
+    "assets/broxton359/poses-5.webp",
+    "assets/broxton359/shirt-fix.webp",
+    "assets/broxton366/call.webp",
+    "assets/broxton369/idle.webp",
+    "assets/broxton369/run.webp",
+    "assets/broxton369/walk.webp",
+    "assets/bruno-shove337.webp",
+    "assets/cache-interiors336.webp",
+    "assets/casino-rebuild/gold-cards-casino.webp",
+    "assets/casino-rebuild/gold-entry-casino.webp",
+    "assets/casino-rebuild/gold-roulette-casino.webp",
+    "assets/casino-rebuild/gold-vip-casino.webp",
+    "assets/casino-rebuild/patrons-1.webp",
+    "assets/casino-rebuild/patrons-2.webp",
+    "assets/casino-rebuild/patrons-3.webp",
+    "assets/casino-rebuild/slot.webp",
+    "assets/casino-rebuild/suite-bedroom-casino.webp",
+    "assets/casino-rebuild/suite-dining-casino.webp",
+    "assets/casino-rebuild/suite-lounge-casino.webp",
+    "assets/casino-rebuild/table.webp",
+    "assets/casino-rebuild/terrace-bar-casino.webp",
+    "assets/casino-rebuild/terrace-pool-casino.webp",
+    "assets/chinatown-rebuild/approach-dojo-chinatown.avif",
+    "assets/chinatown-rebuild/approach-west-chinatown.avif",
+    "assets/chinatown-rebuild/dojo-chinatown.avif",
+    "assets/chinatown-rebuild/gate-shops-chinatown.avif",
+    "assets/chinatown-rebuild/gateway-chinatown.avif",
+    "assets/chinatown-rebuild/lantern.webp",
+    "assets/chinatown-rebuild/market-east-chinatown.avif",
+    "assets/chinatown-rebuild/market-middle-chinatown.avif",
+    "assets/chinatown-rebuild/market-west-chinatown.avif",
+    "assets/colt204-0.webp",
+    "assets/colt204-1.webp",
+    "assets/colt204-10.webp",
+    "assets/colt204-11.webp",
+    "assets/colt204-12.webp",
+    "assets/colt204-13.webp",
+    "assets/colt204-14.webp",
+    "assets/colt204-15.webp",
+    "assets/colt204-2.webp",
+    "assets/colt204-3.webp",
+    "assets/colt204-4.webp",
+    "assets/colt204-5.webp",
+    "assets/colt204-6.webp",
+    "assets/colt204-7.webp",
+    "assets/colt204-8.webp",
+    "assets/colt204-9.webp",
+    "assets/combat248/broxton-weapon-0.webp",
+    "assets/combat248/broxton-weapon-1.webp",
+    "assets/combat248/broxton-weapon-4.webp",
+    "assets/combat248/broxton-weapon-7.webp",
+    "assets/combat248/niko-weapon-0.webp",
+    "assets/combat248/niko-weapon-1.webp",
+    "assets/combat248/niko-weapon-4.webp",
+    "assets/combat248/niko-weapon-7.webp",
+    "assets/combat248/nova-weapon-0.webp",
+    "assets/combat248/nova-weapon-1.webp",
+    "assets/combat248/nova-weapon-4.webp",
+    "assets/combat248/nova-weapon-7.webp",
+    "assets/combat248/orion-weapon-0.webp",
+    "assets/combat248/orion-weapon-1.webp",
+    "assets/combat248/orion-weapon-4.webp",
+    "assets/combat248/orion-weapon-7.webp",
+    "assets/combat248/orionLeft-weapon-0.webp",
+    "assets/combat248/orionLeft-weapon-1.webp",
+    "assets/combat248/orionLeft-weapon-4.webp",
+    "assets/combat248/orionLeft-weapon-7.webp",
+    "assets/combat248/reina-weapon-0.webp",
+    "assets/combat248/reina-weapon-1.webp",
+    "assets/combat248/reina-weapon-4.webp",
+    "assets/combat248/reina-weapon-7.webp",
+    "assets/combat249/broxton-0.webp",
+    "assets/combat249/broxton-1.webp",
+    "assets/combat249/broxton-2.webp",
+    "assets/combat249/broxton-3.webp",
+    "assets/combat249/broxton-4.webp",
+    "assets/combat249/broxton-5.webp",
+    "assets/combat249/broxton-6.webp",
+    "assets/combat249/broxton-7.webp",
+    "assets/combat249/niko-0.webp",
+    "assets/combat249/niko-1.webp",
+    "assets/combat249/niko-2.webp",
+    "assets/combat249/niko-3.webp",
+    "assets/combat249/niko-4.webp",
+    "assets/combat249/niko-5.webp",
+    "assets/combat249/niko-6.webp",
+    "assets/combat249/niko-7.webp",
+    "assets/combat249/nova-0.webp",
+    "assets/combat249/nova-1.webp",
+    "assets/combat249/nova-2.webp",
+    "assets/combat249/nova-3.webp",
+    "assets/combat249/nova-4.webp",
+    "assets/combat249/nova-5.webp",
+    "assets/combat249/nova-6.webp",
+    "assets/combat249/nova-7.webp",
+    "assets/combat249/orion-0.webp",
+    "assets/combat249/orion-1.webp",
+    "assets/combat249/orion-2.webp",
+    "assets/combat249/orion-3.webp",
+    "assets/combat249/orion-4.webp",
+    "assets/combat249/orion-5.webp",
+    "assets/combat249/orion-6.webp",
+    "assets/combat249/orion-7.webp",
+    "assets/combat249/orionLeft-0.webp",
+    "assets/combat249/orionLeft-1.webp",
+    "assets/combat249/orionLeft-2.webp",
+    "assets/combat249/orionLeft-3.webp",
+    "assets/combat249/orionLeft-4.webp",
+    "assets/combat249/orionLeft-5.webp",
+    "assets/combat249/orionLeft-6.webp",
+    "assets/combat249/orionLeft-7.webp",
+    "assets/combat249/reina-0.webp",
+    "assets/combat249/reina-1.webp",
+    "assets/combat249/reina-2.webp",
+    "assets/combat249/reina-3.webp",
+    "assets/combat249/reina-4.webp",
+    "assets/combat249/reina-5.webp",
+    "assets/combat249/reina-6.webp",
+    "assets/combat249/reina-7.webp",
+    "assets/deep-woods147.webp",
+    "assets/dirk182.webp",
+    "assets/district-joins443/casino-0-1.webp",
+    "assets/district-joins443/casino-0-2.webp",
+    "assets/district-joins443/casino-0-3.webp",
+    "assets/district-joins443/casino-1-1.webp",
+    "assets/district-joins443/casino-1-2.webp",
+    "assets/district-joins443/casino-2-1.webp",
+    "assets/district-joins443/chinatown-0-1.webp",
+    "assets/district-joins443/chinatown-1-1.webp",
+    "assets/district-joins443/chinatown-1-2.webp",
+    "assets/district-joins443/chinatown-2-1.webp",
+    "assets/district-joins443/government-0-1.webp",
+    "assets/district-joins443/government-0-2.webp",
+    "assets/district-joins443/government-1-1.webp",
+    "assets/district-joins443/government-2-1.webp",
+    "assets/district-joins443/government-5-1.webp",
+    "assets/district-joins443/government-6-1.webp",
+    "assets/districts-atlas-v1.webp",
+    "assets/docks-rebuild/arrival-docks.webp",
+    "assets/docks-rebuild/bar-docks.webp",
+    "assets/docks-rebuild/command-docks.webp",
+    "assets/docks-rebuild/company-docks.webp",
+    "assets/docks-rebuild/container-docks.webp",
+    "assets/docks-rebuild/crate.webp",
+    "assets/docks-rebuild/district-docks.webp",
+    "assets/docks-rebuild/forklift.webp",
+    "assets/docks-rebuild/receiving-docks.webp",
+    "assets/docks-rebuild/repair-docks.webp",
+    "assets/docks-rebuild/shepard-docks.webp",
+    "assets/docks-rebuild/ship-deck-docks.webp",
+    "assets/docks-rebuild/ship-interior-docks.webp",
+    "assets/docks-rebuild/storage-docks.webp",
+    "assets/docks-rebuild/warehouse-docks.webp",
+    "assets/docks-rebuild/waterfront-docks.webp",
+    "assets/docks-rebuild/yard-docks.webp",
+    "assets/downtown-night-stage-v1.webp",
+    "assets/downtown345/brick-jackal.webp",
+    "assets/downtown345/bruno-frankie.webp",
+    "assets/downtown345/carmen-flint.webp",
+    "assets/downtown345/club.webp",
+    "assets/downtown345/heroBase.webp",
+    "assets/downtown345/heroExtra.webp",
+    "assets/downtown345/marcus-kevin.webp",
+    "assets/downtown345/poseRepairs.webp",
+    "assets/downtown345/rooms.webp",
+    "assets/downtown345/saito-akari.webp",
+    "assets/downtown350/dining.webp",
+    "assets/downtown350/explosion.webp",
+    "assets/downtown350/hotel-front.webp",
+    "assets/downtown350/nightlife.webp",
+    "assets/downtown350/residential.webp",
+    "assets/downtown350/road.webp",
+    "assets/downtown350/service.webp",
+    "assets/downtown351/kitchen.webp",
+    "assets/downtown351/lobby.webp",
+    "assets/downtown394/riverbloom-spin-cycle.webp",
+    "assets/emergency182.webp",
+    "assets/enemies312/bruno-reactions.webp",
+    "assets/enemies312/kevin-reactions.webp",
+    "assets/enemies313/baylor-helmet.webp",
+    "assets/enemies313/baylor-walk.webp",
+    "assets/enemies313/frankie-getup322.webp",
+    "assets/energy316-pickups.webp",
+    "assets/estates-cart196-0.webp",
+    "assets/estates-cart196-1.webp",
+    "assets/estates-cart196-2.webp",
+    "assets/estates-citizens196-0.webp",
+    "assets/estates-citizens196-1.webp",
+    "assets/estates-citizens196-2.webp",
+    "assets/estates-citizens196-3.webp",
+    "assets/estates-citizens196-4.webp",
+    "assets/estates-citizens196-5.webp",
+    "assets/experimental344/downtown.webp",
+    "assets/experimental344/drone.webp",
+    "assets/experimental344/nightshade.webp",
+    "assets/fairways-joins441/avenue-1.webp",
+    "assets/fairways-joins441/avenue-2.webp",
+    "assets/fairways-joins441/club-1.webp",
+    "assets/fairways-joins441/club-2.webp",
+    "assets/fairways-joins441/court-1.webp",
+    "assets/fairways-joins441/front-1.webp",
+    "assets/fairways-joins441/front-2.webp",
+    "assets/fairways-joins441/golf-1.webp",
+    "assets/fairways-joins441/golf-2.webp",
+    "assets/fairways-joins441/rear-1.webp",
+    "assets/fairways-joins441/rear-2.webp",
+    "assets/fairways-joins441/spa-1.webp",
+    "assets/fairways-joins441/tennis-1.webp",
+    "assets/fairways-joins441/tennis-2.webp",
+    "assets/fairways-rebuild/avenue.webp",
+    "assets/fairways-rebuild/club.webp",
+    "assets/fairways-rebuild/court.webp",
+    "assets/fairways-rebuild/fitness.webp",
+    "assets/fairways-rebuild/front.webp",
+    "assets/fairways-rebuild/gate.webp",
+    "assets/fairways-rebuild/golf.webp",
+    "assets/fairways-rebuild/green.webp",
+    "assets/fairways-rebuild/rear.webp",
+    "assets/fairways-rebuild/spa.webp",
+    "assets/fairways-rebuild/tennis.webp",
+    "assets/fairways-rebuild/terrace.webp",
+    "assets/feastfleet397/amara-parked.webp",
+    "assets/feastfleet397/amara-riding.webp",
+    "assets/feastfleet397/amara-standing.webp",
+    "assets/feastfleet397/jin-parked.webp",
+    "assets/feastfleet397/jin-riding.webp",
+    "assets/feastfleet397/jin-standing.webp",
+    "assets/feastfleet397/luis-parked.webp",
+    "assets/feastfleet397/luis-riding.webp",
+    "assets/feastfleet397/luis-standing.webp",
+    "assets/feastfleet397/malik-parked.webp",
+    "assets/feastfleet397/malik-riding.webp",
+    "assets/feastfleet397/malik-standing.webp",
+    "assets/feastfleet397/priya-parked.webp",
+    "assets/feastfleet397/priya-riding.webp",
+    "assets/feastfleet397/priya-standing.webp",
+    "assets/feds-rebuild/armory-feds.avif",
+    "assets/feds-rebuild/command-feds.avif",
+    "assets/feds-rebuild/entry-feds.avif",
+    "assets/feds-rebuild/evidence-feds.avif",
+    "assets/feds-rebuild/field-feds.avif",
+    "assets/feds-rebuild/interrogation-feds.avif",
+    "assets/feds-rebuild/lab-feds.avif",
+    "assets/feds-rebuild/lobby-feds.avif",
+    "assets/feds-rebuild/ops-feds.avif",
+    "assets/feds-rebuild/squad-feds.avif",
+    "assets/financial-alt76.webp",
+    "assets/financial-crash-frontage-v1.webp",
+    "assets/financial-district-atlas-v1.webp",
+    "assets/financial-streets-v2.webp",
+    "assets/flint350/attacks.webp",
+    "assets/flint351/armed.webp",
+    "assets/flint493/getup.webp",
+    "assets/forest-downtown/dog-repair134.webp",
+    "assets/forest-downtown/forest-counter127.webp",
+    "assets/forest-downtown/forest-extra125.webp",
+    "assets/forest-downtown/forest-gait127.webp",
+    "assets/forest-downtown/forest-grapple125.webp",
+    "assets/forest-downtown/forest-grapples177.webp",
+    "assets/forest-downtown/forest-heel125.webp",
+    "assets/forest-downtown/forest-idle.webp",
+    "assets/forest-downtown/forest-motion125.webp",
+    "assets/forest-downtown/forest-pickup-throw.webp",
+    "assets/forest-downtown/forest-repair134.webp",
+    "assets/forest-downtown/forest-run240.webp",
+    "assets/forest-downtown/gunner-extra126.webp",
+    "assets/forest-downtown/gunner-gait127.webp",
+    "assets/forest-downtown/gunner-idle.webp",
+    "assets/forest-downtown/gunner125.webp",
+    "assets/forest-road/granite-switchback.webp",
+    "assets/forest-road/granite-turnout.webp",
+    "assets/forest-road/high-meadow.webp",
+    "assets/forest-road/mountain-overlook.webp",
+    "assets/forest-road/obsidian-lake.webp",
+    "assets/forest-road/old-growth.webp",
+    "assets/government-rebuild/admin-gallery-government.webp",
+    "assets/government-rebuild/admin-office-door-government.webp",
+    "assets/government-rebuild/approach-government.webp",
+    "assets/government-rebuild/cell-door.webp",
+    "assets/government-rebuild/cells-east-government.webp",
+    "assets/government-rebuild/cells-west-government.webp",
+    "assets/government-rebuild/civic-assembly-government.webp",
+    "assets/government-rebuild/civic-court-government.webp",
+    "assets/government-rebuild/civic-plaza-government.webp",
+    "assets/government-rebuild/dirk-court-government.webp",
+    "assets/government-rebuild/floor-hatch.webp",
+    "assets/government-rebuild/governor-office-government.webp",
+    "assets/government-rebuild/lobby-hall-government.webp",
+    "assets/government-rebuild/lobby-offices-government.webp",
+    "assets/government-rebuild/tunnel-service-government.webp",
+    "assets/government-rebuild/tunnel-stairs-government.webp",
+    "assets/helicopter-pilot201.avif",
+    "assets/highway-rebuild/airport-ramp-highway.avif",
+    "assets/highway-rebuild/on-ramp-highway.avif",
+    "assets/highway-rebuild/power-ramp-highway.avif",
+    "assets/highway-rebuild/roadworks-highway.avif",
+    "assets/highway-rebuild/trailer-highway.avif",
+    "assets/highway-rebuild/work-zone-highway.avif",
+    "assets/highway/vehicles234.webp",
+    "assets/home-training431.avif",
+    "assets/home433/balcony.avif",
+    "assets/home433/exterior.avif",
+    "assets/home433/ground.avif",
+    "assets/home433/sitting.avif",
+    "assets/home433/stairs.avif",
+    "assets/home434/default.avif",
+    "assets/home434/pheasant-kimono-blue.avif",
+    "assets/home434/pheasant-kimono.avif",
+    "assets/home434/upper.avif",
+    "assets/hospital-rebuild/cafeteria-hospital.avif",
+    "assets/hospital-rebuild/cardio-hospital.avif",
+    "assets/hospital-rebuild/concourse-hospital.avif",
+    "assets/hospital-rebuild/diagnostics-hospital.avif",
+    "assets/hospital-rebuild/garage-hospital.avif",
+    "assets/hospital-rebuild/laundry-hospital.avif",
+    "assets/hospital-rebuild/loading-hospital.avif",
+    "assets/hospital-rebuild/mental-health-hospital.avif",
+    "assets/hospital-rebuild/morgue-hospital.avif",
+    "assets/hospital-rebuild/pharmacy-hospital.avif",
+    "assets/hospital-rebuild/recovery-hospital.avif",
+    "assets/hospital-rebuild/roof446-hospital.avif",
+    "assets/hospital-rebuild/skybridge-hospital.avif",
+    "assets/hospital-rebuild/specialist-hospital.avif",
+    "assets/hospital-rebuild/theatre-hospital.avif",
+    "assets/hospital-rebuild/vip-hospital.avif",
+    "assets/hospital-rebuild/ward-hospital.avif",
+    "assets/hospital-rebuild/xray-hospital.avif",
+    "assets/hospital314/doors.webp",
+    "assets/hospital315-witness.webp",
+    "assets/hotel-back-alley66.webp",
+    "assets/hotel-nightlife-extra73.webp",
+    "assets/hotel-nightlife63.webp",
+    "assets/hydro-rebuild/control-exit-hydro.avif",
+    "assets/hydro-rebuild/control-hydro.avif",
+    "assets/hydro-rebuild/dam-east-hydro.avif",
+    "assets/hydro-rebuild/dam-west-hydro.avif",
+    "assets/hydro-rebuild/gallery-hydro.avif",
+    "assets/hydro-rebuild/lift-hydro.avif",
+    "assets/hydro-rebuild/turbine-exit-hydro.avif",
+    "assets/hydro-rebuild/turbines-hydro.avif",
+    "assets/industrial-plants/assembly-lower.avif",
+    "assets/industrial-plants/assembly-upper.avif",
+    "assets/industrial-plants/chemical-lower.avif",
+    "assets/industrial-plants/chemical-upper.avif",
+    "assets/industrial-plants/smelter-lower.avif",
+    "assets/industrial-plants/smelter-upper.avif",
+    "assets/industrial-rebuild/abandoned-rust.avif",
+    "assets/industrial-rebuild/crossroads-rust.avif",
+    "assets/industrial-rebuild/factory-rust.avif",
+    "assets/industrial-rebuild/north-rust.avif",
+    "assets/industrial-rebuild/outskirts-rust.avif",
+    "assets/industrial-rebuild/power-rust.avif",
+    "assets/industrial-rebuild/rail-office-rust.avif",
+    "assets/industrial-rebuild/railyard-rust.avif",
+    "assets/industrial-rebuild/smelter-rust.avif",
+    "assets/industrial-rebuild/south-rust.avif",
+    "assets/industrial-rebuild/storage-rust.avif",
+    "assets/industrial-rebuild/water-rust.avif",
+    "assets/industrial-rebuild/woods-rust.avif",
+    "assets/industrial317/freight.webp",
+    "assets/industrial330/storage.webp",
+    "assets/items319/pickups.webp",
+    "assets/jameson193-0.webp",
+    "assets/jameson193-1.webp",
+    "assets/jameson193-10.webp",
+    "assets/jameson193-11.webp",
+    "assets/jameson193-12.webp",
+    "assets/jameson193-13.webp",
+    "assets/jameson193-14.webp",
+    "assets/jameson193-15.webp",
+    "assets/jameson193-16.webp",
+    "assets/jameson193-17.webp",
+    "assets/jameson193-18.webp",
+    "assets/jameson193-19.webp",
+    "assets/jameson193-2.webp",
+    "assets/jameson193-3.webp",
+    "assets/jameson193-4.webp",
+    "assets/jameson193-5.webp",
+    "assets/jameson193-6.webp",
+    "assets/jameson193-7.webp",
+    "assets/jameson193-8.webp",
+    "assets/jameson193-9.webp",
+    "assets/katana355/swords-0.webp",
+    "assets/katana355/swords-1.webp",
+    "assets/katana355/swords-2.webp",
+    "assets/lab-fire167.webp",
+    "assets/lab-workers139.webp",
+    "assets/lab456/doors.webp",
+    "assets/lakeside140.webp",
+    "assets/legthrow286/niko-0.webp",
+    "assets/legthrow286/niko-1.webp",
+    "assets/legthrow286/niko-10.webp",
+    "assets/legthrow286/niko-11.webp",
+    "assets/legthrow286/niko-2.webp",
+    "assets/legthrow286/niko-3.webp",
+    "assets/legthrow286/niko-4.webp",
+    "assets/legthrow286/niko-5.webp",
+    "assets/legthrow286/niko-6.webp",
+    "assets/legthrow286/niko-7.webp",
+    "assets/legthrow286/niko-8.webp",
+    "assets/legthrow286/niko-9.webp",
+    "assets/male193-0.webp",
+    "assets/male193-1.webp",
+    "assets/male193-2.webp",
+    "assets/male193-3.webp",
+    "assets/male193-4.webp",
+    "assets/male193-5.webp",
+    "assets/mall-rebuild/arcade-exit-mall.avif",
+    "assets/mall-rebuild/arcade-prizes-mall.avif",
+    "assets/mall-rebuild/atrium-mall.avif",
+    "assets/mall-rebuild/department-appliances-mall.avif",
+    "assets/mall-rebuild/department-fashion-mall.avif",
+    "assets/mall-rebuild/electronics-mall.avif",
+    "assets/mall-rebuild/italian-mall.avif",
+    "assets/mall-rebuild/jewelry-mall.avif",
+    "assets/mall-rebuild/lot-entry-mall.avif",
+    "assets/mall-rebuild/lot-mall.avif",
+    "assets/mall-rebuild/lower-fashion-mall.avif",
+    "assets/mall-rebuild/lower-food-mall.avif",
+    "assets/mall-rebuild/lower-shops-mall.avif",
+    "assets/mall-rebuild/maintenance-hvac-mall.avif",
+    "assets/mall-rebuild/maintenance-security-mall.avif",
+    "assets/mall-rebuild/pharmacy-mall.avif",
+    "assets/mall-rebuild/planter.webp",
+    "assets/mall-rebuild/roof-entry-mall.avif",
+    "assets/mall-rebuild/roof-mall.avif",
+    "assets/mall-rebuild/shutter.webp",
+    "assets/mall-rebuild/upper-arcade-entry-mall.avif",
+    "assets/mall-rebuild/upper-coffee-mall.avif",
+    "assets/mall-rebuild/upper-electronics-mall.avif",
+    "assets/mall-rebuild/upper-restaurants-mall.avif",
+    "assets/mall/appliance280.webp",
+    "assets/mall/chair280.webp",
+    "assets/mall/prop-basketball236.webp",
+    "assets/mall/prop-cabinet236.webp",
+    "assets/mall/prop-cologne236.webp",
+    "assets/mall/prop-pinball236.webp",
+    "assets/mall/prop-popcorn236.webp",
+    "assets/mall/prop-racing236.webp",
+    "assets/mall/prop-shirts236.webp",
+    "assets/mall/prop-sunglasses236.webp",
+    "assets/mall/table306.webp",
+    "assets/mt-valor/creek-cave.avif",
+    "assets/mt-valor/crystal-cave.avif",
+    "assets/mt-valor/foothills.avif",
+    "assets/mt-valor/laboratory.avif",
+    "assets/mt-valor/overlook.avif",
+    "assets/mt-valor/summit.avif",
+    "assets/mt-valor/upper.avif",
+    "assets/nightlife-pedestrians95.webp",
+    "assets/nightshade252/foundation-0.webp",
+    "assets/nightshade252/foundation-1.webp",
+    "assets/nightshade252/foundation-10.webp",
+    "assets/nightshade252/foundation-11.webp",
+    "assets/nightshade252/foundation-2.webp",
+    "assets/nightshade252/foundation-3.webp",
+    "assets/nightshade252/foundation-4.webp",
+    "assets/nightshade252/foundation-5.webp",
+    "assets/nightshade252/foundation-6.webp",
+    "assets/nightshade252/foundation-7.webp",
+    "assets/nightshade252/foundation-8.webp",
+    "assets/nightshade252/foundation-9.webp",
+    "assets/nightshade252/run-0.webp",
+    "assets/nightshade252/run-1.webp",
+    "assets/nightshade252/run-2.webp",
+    "assets/nightshade252/run-3.webp",
+    "assets/nightshade252/run-4.webp",
+    "assets/nightshade252/run-5.webp",
+    "assets/nightshade252/run-6.webp",
+    "assets/nightshade252/run-7.webp",
+    "assets/nightshade252/walk-0.webp",
+    "assets/nightshade252/walk-1.webp",
+    "assets/nightshade252/walk-2.webp",
+    "assets/nightshade252/walk-3.webp",
+    "assets/nightshade252/walk-4.webp",
+    "assets/nightshade252/walk-5.webp",
+    "assets/nightshade252/walk-6.webp",
+    "assets/nightshade252/walk-7.webp",
+    "assets/nightshade255/gun-0.webp",
+    "assets/nightshade255/gun-1.webp",
+    "assets/nightshade255/gun-2.webp",
+    "assets/nightshade255/gun-3.webp",
+    "assets/nightshade255/gun-4.webp",
+    "assets/nightshade255/gun-5.webp",
+    "assets/nightshade255/gun-6.webp",
+    "assets/nightshade257/grab-0.webp",
+    "assets/nightshade257/grab-1.webp",
+    "assets/nightshade257/grab-2.webp",
+    "assets/nightshade257/grab-3.webp",
+    "assets/nightshade257/grab-4.webp",
+    "assets/nightshade257/grab-6.webp",
+    "assets/nightshade257/grab-7.webp",
+    "assets/nightshade257/main-0.webp",
+    "assets/nightshade257/main-1.webp",
+    "assets/nightshade257/main-10.webp",
+    "assets/nightshade257/main-11.webp",
+    "assets/nightshade257/main-12.webp",
+    "assets/nightshade257/main-13.webp",
+    "assets/nightshade257/main-2.webp",
+    "assets/nightshade257/main-3.webp",
+    "assets/nightshade257/main-4.webp",
+    "assets/nightshade257/main-5.webp",
+    "assets/nightshade257/main-6.webp",
+    "assets/nightshade257/main-7.webp",
+    "assets/nightshade257/main-8.webp",
+    "assets/nightshade257/main-9.webp",
+    "assets/nightshade257/pen-0.webp",
+    "assets/nightshade257/pen-1.webp",
+    "assets/nightshade258/grab-0.webp",
+    "assets/nightshade258/grab-1.webp",
+    "assets/nightshade258/grab-10.webp",
+    "assets/nightshade258/grab-11.webp",
+    "assets/nightshade258/grab-12.webp",
+    "assets/nightshade258/grab-13.webp",
+    "assets/nightshade258/grab-2.webp",
+    "assets/nightshade258/grab-3.webp",
+    "assets/nightshade258/grab-4.webp",
+    "assets/nightshade258/grab-5.webp",
+    "assets/nightshade258/grab-6.webp",
+    "assets/nightshade258/grab-7.webp",
+    "assets/nightshade263/special-0.webp",
+    "assets/nightshade263/special-10.webp",
+    "assets/nightshade263/special-11.webp",
+    "assets/nightshade263/special-4.webp",
+    "assets/nightshade263/special-5.webp",
+    "assets/nightshade263/special-6.webp",
+    "assets/nightshade263/special-7.webp",
+    "assets/nightshade263/special-8.webp",
+    "assets/nightshade263/special-9.webp",
+    "assets/nightshade264/counter-2.webp",
+    "assets/nightshade264/counter-4.webp",
+    "assets/nightshade264/counter-6.webp",
+    "assets/nightshade276/blitz-2.webp",
+    "assets/nightshade276/blitz-3.webp",
+    "assets/nightshade276/blitz-4.webp",
+    "assets/nightshade276/blitz-5.webp",
+    "assets/nightshade276/blitz-6.webp",
+    "assets/nightshade276/blitz-7.webp",
+    "assets/nightshade276/blitz-8.webp",
+    "assets/nightshade276/weapon-0.webp",
+    "assets/nightshade276/weapon-1.webp",
+    "assets/nightshade276/weapon-2.webp",
+    "assets/nightshade276/weapon-3.webp",
+    "assets/nightshade276/weapon-4.webp",
+    "assets/nightshade276/weapon-5.webp",
+    "assets/nightshade276/weapon-6.webp",
+    "assets/nightshade276/weapon-7.webp",
+    "assets/nightshade329/throw.webp",
+    "assets/nightshade346/enemy-brick-jackal.webp",
+    "assets/nightshade346/enemy-bruno-frankie.webp",
+    "assets/nightshade346/enemy-carmen-flint.webp",
+    "assets/nightshade346/enemy-marcus-kevin.webp",
+    "assets/nightshade346/enemy-saito-akari.webp",
+    "assets/nightshade346/grapple-backroll.webp",
+    "assets/nightshade346/grapple-combo.webp",
+    "assets/nightshade346/hero-command.webp",
+    "assets/nightshade346/hero-melee.webp",
+    "assets/nightshade346/victim-motion-brick-jackal.webp",
+    "assets/nightshade346/victim-motion-bruno-frankie.webp",
+    "assets/nightshade346/victim-motion-carmen-flint.webp",
+    "assets/nightshade346/victim-motion-marcus-kevin.webp",
+    "assets/nightshade346/victim-motion-saito-akari.webp",
+    "assets/nightshade347/hero-beat347.webp",
+    "assets/nightshade347/hero-rise347.webp",
+    "assets/nightshade347/hero-step347.webp",
+    "assets/nightshade347/hero-sweep347.webp",
+    "assets/nightshade347/hero-vault347.webp",
+    "assets/nightshade347/heroBase347.webp",
+    "assets/nightshade347/heroExtra347.webp",
+    "assets/nightshade348/flame.webp",
+    "assets/nightshade349/blitz.webp",
+    "assets/nightshade349/tools.webp",
+    "assets/nightshade352/blitz.webp",
+    "assets/nightshade360/drone.webp",
+    "assets/nightshade360/poses-0.webp",
+    "assets/nightshade360/poses-1.webp",
+    "assets/nightshade360/poses-10.webp",
+    "assets/nightshade360/poses-11.webp",
+    "assets/nightshade360/poses-12.webp",
+    "assets/nightshade360/poses-2.webp",
+    "assets/nightshade360/poses-3.webp",
+    "assets/nightshade360/poses-4.webp",
+    "assets/nightshade360/poses-5.webp",
+    "assets/nightshade360/poses-6.webp",
+    "assets/nightshade360/poses-7.webp",
+    "assets/nightshade360/poses-8.webp",
+    "assets/nightshade360/poses-9.webp",
+    "assets/nightshade360/run.webp",
+    "assets/nightshade360/walk.webp",
+    "assets/nightshade493/idle-hd.webp",
+    "assets/niko283/kick-0.webp",
+    "assets/niko283/kick-1.webp",
+    "assets/niko283/kick-2.webp",
+    "assets/niko283/kick-3.webp",
+    "assets/niko283/kick-4.webp",
+    "assets/niko283/kick-5.webp",
+    "assets/niko283/kick-6.webp",
+    "assets/niko283/kick-7.webp",
+    "assets/niko283/marcus-0.webp",
+    "assets/niko283/marcus-1.webp",
+    "assets/niko283/marcus-10.webp",
+    "assets/niko283/marcus-11.webp",
+    "assets/niko283/marcus-12.webp",
+    "assets/niko283/marcus-13.webp",
+    "assets/niko283/marcus-14.webp",
+    "assets/niko283/marcus-15.webp",
+    "assets/niko283/marcus-8.webp",
+    "assets/niko283/marcus-9.webp",
+    "assets/niko283/niko-0.webp",
+    "assets/niko283/niko-10.webp",
+    "assets/niko283/niko-11.webp",
+    "assets/niko283/niko-12.webp",
+    "assets/niko283/niko-13.webp",
+    "assets/niko283/niko-14.webp",
+    "assets/niko283/niko-15.webp",
+    "assets/niko283/niko-8.webp",
+    "assets/niko283/niko-9.webp",
+    "assets/niko283/stomp-0.webp",
+    "assets/niko283/stomp-1.webp",
+    "assets/niko283/stomp-2.webp",
+    "assets/niko283/stomp-3.webp",
+    "assets/niko284/gait-0.webp",
+    "assets/niko284/gait-1.webp",
+    "assets/niko284/gait-10.webp",
+    "assets/niko284/gait-11.webp",
+    "assets/niko284/gait-12.webp",
+    "assets/niko284/gait-13.webp",
+    "assets/niko284/gait-14.webp",
+    "assets/niko284/gait-15.webp",
+    "assets/niko284/gait-2.webp",
+    "assets/niko284/gait-3.webp",
+    "assets/niko284/gait-4.webp",
+    "assets/niko284/gait-5.webp",
+    "assets/niko284/gait-6.webp",
+    "assets/niko284/gait-7.webp",
+    "assets/niko284/gait-8.webp",
+    "assets/niko284/gait-9.webp",
+    "assets/nova-portrait398.webp",
+    "assets/nova435/taunt.webp",
+    "assets/nova437/kip-up.webp",
+    "assets/ophelia-pin193-0.webp",
+    "assets/ophelia-pin193-1.webp",
+    "assets/ophelia193-0.webp",
+    "assets/ophelia193-1.webp",
+    "assets/ophelia193-10.webp",
+    "assets/ophelia193-11.webp",
+    "assets/ophelia193-12.webp",
+    "assets/ophelia193-13.webp",
+    "assets/ophelia193-14.webp",
+    "assets/ophelia193-15.webp",
+    "assets/ophelia193-16.webp",
+    "assets/ophelia193-17.webp",
+    "assets/ophelia193-18.webp",
+    "assets/ophelia193-19.webp",
+    "assets/ophelia193-2.webp",
+    "assets/ophelia193-3.webp",
+    "assets/ophelia193-4.webp",
+    "assets/ophelia193-5.webp",
+    "assets/ophelia193-6.webp",
+    "assets/ophelia193-7.webp",
+    "assets/ophelia193-8.webp",
+    "assets/ophelia193-9.webp",
+    "assets/orion384/core-L.webp",
+    "assets/orion384/core-R.webp",
+    "assets/orion384/extra.webp",
+    "assets/orion384/grapple-L.webp",
+    "assets/orion384/grapple-R.webp",
+    "assets/orion384/motion.webp",
+    "assets/orion384/walk.webp",
+    "assets/orion385/walk.webp",
+    "assets/orion391/multislam.webp",
+    "assets/orion395/blitz.webp",
+    "assets/park-visitors161.webp",
+    "assets/pcbi316/jaguar-bridge.webp",
+    "assets/pcbi316/jaguar.webp",
+    "assets/pcbi316/talon.webp",
+    "assets/phone323.webp",
+    "assets/pool-extra193-0.webp",
+    "assets/pool-extra193-1.webp",
+    "assets/pool-extra193-2.webp",
+    "assets/portraits443/boss.webp",
+    "assets/portraits443/enforcer.webp",
+    "assets/portraits443/thug.webp",
+    "assets/prison-rebuild/administration-prison.webp",
+    "assets/prison-rebuild/armory-prison.webp",
+    "assets/prison-rebuild/block-a-prison.webp",
+    "assets/prison-rebuild/block-b-prison.webp",
+    "assets/prison-rebuild/block-c-prison.webp",
+    "assets/prison-rebuild/checkpoint-open-prison.webp",
+    "assets/prison-rebuild/checkpoint-prison.webp",
+    "assets/prison-rebuild/commissary-prison.webp",
+    "assets/prison-rebuild/door-closed.webp",
+    "assets/prison-rebuild/door-open.webp",
+    "assets/prison-rebuild/hall-prison.webp",
+    "assets/prison-rebuild/infirmary-prison.webp",
+    "assets/prison-rebuild/laundry-prison.webp",
+    "assets/prison-rebuild/mess-prison.webp",
+    "assets/prison-rebuild/recreation-prison.webp",
+    "assets/prison-rebuild/security-prison.webp",
+    "assets/prison-rebuild/table-tipped.webp",
+    "assets/prison-rebuild/table.webp",
+    "assets/prison-rebuild/warden-prison.webp",
+    "assets/prison-rebuild/yard-prison.webp",
+    "assets/prison/guard331.webp",
+    "assets/private-airstrip/apron.avif",
+    "assets/private-airstrip/gate.avif",
+    "assets/private-airstrip/hangar.avif",
+    "assets/private-airstrip/runway.avif",
+    "assets/private-jet/cabin.avif",
+    "assets/private-jet/cockpit.avif",
+    "assets/reaction274/carmen-0.webp",
+    "assets/reaction274/carmen-1.webp",
+    "assets/reaction274/carmen-2.webp",
+    "assets/rebar380/enforcer.webp",
+    "assets/reina-concept-v1.webp",
+    "assets/reina-pheasant432/embroidery.webp",
+    "assets/reina-pheasant432/home-blue.avif",
+    "assets/reina-pheasant432/home.avif",
+    "assets/reina-pheasant432/portrait-blue.avif",
+    "assets/reina-pheasant432/portrait.avif",
+    "assets/reina272/hook-0.webp",
+    "assets/reina272/hook-1.webp",
+    "assets/reina272/hook-10.webp",
+    "assets/reina272/hook-11.webp",
+    "assets/reina272/hook-2.webp",
+    "assets/reina272/hook-3.webp",
+    "assets/reina272/hook-4.webp",
+    "assets/reina272/hook-5.webp",
+    "assets/reina272/hook-6.webp",
+    "assets/reina272/hook-7.webp",
+    "assets/reina272/hook-8.webp",
+    "assets/reina272/hook-9.webp",
+    "assets/reina275/reina-0.webp",
+    "assets/reina275/reina-1.webp",
+    "assets/reina275/reina-2.webp",
+    "assets/reina275/reina-3.webp",
+    "assets/reina275/reina-4.webp",
+    "assets/reina275/reina-5.webp",
+    "assets/reina275/reina-6.webp",
+    "assets/reina275/reina-7.webp",
+    "assets/reina275/reina-8.webp",
+    "assets/reina275/reina-9.webp",
+    "assets/reina279/grab-0.webp",
+    "assets/reina279/grab-1.webp",
+    "assets/reina279/grab-2.webp",
+    "assets/reina279/grab-3.webp",
+    "assets/reina279/grab-4.webp",
+    "assets/reina279/grab-5.webp",
+    "assets/reina279/grab-6.webp",
+    "assets/reina279/grab-7.webp",
+    "assets/reina280/walk-0.webp",
+    "assets/reina280/walk-1.webp",
+    "assets/reina280/walk-2.webp",
+    "assets/reina280/walk-3.webp",
+    "assets/reina280/walk-4.webp",
+    "assets/reina280/walk-5.webp",
+    "assets/reina280/walk-6.webp",
+    "assets/reina280/walk-7.webp",
+    "assets/reina282/0.webp",
+    "assets/reina282/1.webp",
+    "assets/reina282/10.webp",
+    "assets/reina282/11.webp",
+    "assets/reina282/12.webp",
+    "assets/reina282/13.webp",
+    "assets/reina282/14.webp",
+    "assets/reina282/15.webp",
+    "assets/reina282/2.webp",
+    "assets/reina282/3.webp",
+    "assets/reina282/4.webp",
+    "assets/reina282/5.webp",
+    "assets/reina282/6.webp",
+    "assets/reina282/7.webp",
+    "assets/reina282/8.webp",
+    "assets/reina282/9.webp",
+    "assets/reina354/dive.webp",
+    "assets/reina354/extra-0.webp",
+    "assets/reina354/extra-1.webp",
+    "assets/reina354/poses-0.webp",
+    "assets/reina354/poses-1.webp",
+    "assets/reina354/poses-10.webp",
+    "assets/reina354/poses-11.webp",
+    "assets/reina354/poses-12.webp",
+    "assets/reina354/poses-2.webp",
+    "assets/reina354/poses-3.webp",
+    "assets/reina354/poses-4.webp",
+    "assets/reina354/poses-5.webp",
+    "assets/reina354/poses-6.webp",
+    "assets/reina354/poses-7.webp",
+    "assets/reina354/poses-8.webp",
+    "assets/reina354/poses-9.webp",
+    "assets/reina354/weapons.webp",
+    "assets/reina381/att.webp",
+    "assets/reina381/loc.webp",
+    "assets/reina382/corrections.webp",
+    "assets/reina382/extra.webp",
+    "assets/reina383/motion.webp",
+    "assets/reina395/contact.webp",
+    "assets/reina395/swing-throw.webp",
+    "assets/reina396/katana-dive.webp",
+    "assets/reina396/kip.webp",
+    "assets/reina399/marcus-held.webp",
+    "assets/reina399/powerbomb-victim.avif",
+    "assets/reina399/royal-0.avif",
+    "assets/reina399/royal-1.avif",
+    "assets/reina399/royal-10.avif",
+    "assets/reina399/royal-11.avif",
+    "assets/reina399/royal-2.avif",
+    "assets/reina399/royal-3.avif",
+    "assets/reina399/royal-4.avif",
+    "assets/reina399/royal-5.avif",
+    "assets/reina399/royal-6.avif",
+    "assets/reina399/royal-7.avif",
+    "assets/reina399/royal-8.avif",
+    "assets/reina399/royal-9.avif",
+    "assets/reina399/royal-portrait.webp",
+    "assets/repair262/fear-0.webp",
+    "assets/repair262/fear-1.webp",
+    "assets/repair262/fear-2.webp",
+    "assets/repair262/fear-3.webp",
+    "assets/repair262/green-0.webp",
+    "assets/repair262/green-1.webp",
+    "assets/repair262/green-2.webp",
+    "assets/repair262/green-3.webp",
+    "assets/repair262/kevin-0.webp",
+    "assets/repair262/kevin-1.webp",
+    "assets/repair262/kevin-2.webp",
+    "assets/repair262/kevin-3.webp",
+    "assets/repair262/prone-0.webp",
+    "assets/repair262/prone-1.webp",
+    "assets/repair262/prone-10.webp",
+    "assets/repair262/prone-11.webp",
+    "assets/repair262/prone-2.webp",
+    "assets/repair262/prone-3.webp",
+    "assets/repair262/prone-4.webp",
+    "assets/repair262/prone-5.webp",
+    "assets/repair262/prone-6.webp",
+    "assets/repair262/prone-7.webp",
+    "assets/repair262/prone-8.webp",
+    "assets/repair262/prone-9.webp",
+    "assets/repair262/purple-0.webp",
+    "assets/repair262/purple-1.webp",
+    "assets/repair262/purple-2.webp",
+    "assets/repair262/purple-3.webp",
+    "assets/repair262/red-0.webp",
+    "assets/repair262/red-1.webp",
+    "assets/repair262/red-2.webp",
+    "assets/repair262/red-3.webp",
+    "assets/repair262/taser-5.webp",
+    "assets/repair262/taser-8.webp",
+    "assets/repair262/vault-8.webp",
+    "assets/repair262/vault-9.webp",
+    "assets/repair277/dodge-0.webp",
+    "assets/repair277/dodge-1.webp",
+    "assets/repair277/dodge-2.webp",
+    "assets/repair277/dodge-3.webp",
+    "assets/repair277/dodge-4.webp",
+    "assets/repair277/dodge-5.webp",
+    "assets/repair277/flint-0.webp",
+    "assets/repair277/flint-1.webp",
+    "assets/reverse285/pose-0.webp",
+    "assets/reverse285/pose-1.webp",
+    "assets/reverse285/pose-2.webp",
+    "assets/reverse285/pose-3.webp",
+    "assets/reverse285/pose-6.webp",
+    "assets/reverse285/pose-7.webp",
+    "assets/reverse285/pose-8.webp",
+    "assets/reverse285/pose-9.webp",
+    "assets/review287/fall-0.webp",
+    "assets/review287/fall-1.webp",
+    "assets/review287/fall-10.webp",
+    "assets/review287/fall-11.webp",
+    "assets/review287/fall-2.webp",
+    "assets/review287/fall-3.webp",
+    "assets/review287/fall-4.webp",
+    "assets/review287/fall-5.webp",
+    "assets/review287/fall-6.webp",
+    "assets/review287/fall-7.webp",
+    "assets/review287/fall-8.webp",
+    "assets/review287/fall-9.webp",
+    "assets/review287/niko-0.webp",
+    "assets/review287/niko-1.webp",
+    "assets/review287/niko-2.webp",
+    "assets/review287/niko-3.webp",
+    "assets/review287/niko-4.webp",
+    "assets/review287/niko-5.webp",
+    "assets/review287/niko-6.webp",
+    "assets/review287/niko-7.webp",
+    "assets/review306/carmen-held.webp",
+    "assets/review306/reina-recoil-0.webp",
+    "assets/review306/reina-recoil-1.webp",
+    "assets/review306/reina-recoil-2.webp",
+    "assets/review306/reina-recoil-3.webp",
+    "assets/river-traffic151.webp",
+    "assets/riverfront-a174.webp",
+    "assets/riverfront-b174.webp",
+    "assets/riverfront-dock152.webp",
+    "assets/route445/homes-route74.avif",
+    "assets/route445/stop-route74.avif",
+    "assets/route445/woods-route74.avif",
+    "assets/route74-cars197-0.webp",
+    "assets/route74-cars197-1.webp",
+    "assets/route74-cars197-2.webp",
+    "assets/route74-cars197-3.webp",
+    "assets/route74-gus197-0.webp",
+    "assets/route74-gus197-1.webp",
+    "assets/route74-gus197-10.webp",
+    "assets/route74-gus197-11.webp",
+    "assets/route74-gus197-12.webp",
+    "assets/route74-gus197-13.webp",
+    "assets/route74-gus197-14.webp",
+    "assets/route74-gus197-15.webp",
+    "assets/route74-gus197-2.webp",
+    "assets/route74-gus197-3.webp",
+    "assets/route74-gus197-4.webp",
+    "assets/route74-gus197-5.webp",
+    "assets/route74-gus197-6.webp",
+    "assets/route74-gus197-7.webp",
+    "assets/route74-gus197-8.webp",
+    "assets/route74-gus197-9.webp",
+    "assets/route74-rebuild/sedan-wreck.webp",
+    "assets/route74-rebuild/sedan.webp",
+    "assets/route74-rebuild/wagon-wreck.webp",
+    "assets/route74-rebuild/wagon.webp",
+    "assets/service-alley-v1.webp",
+    "assets/slums-crowd202.webp",
+    "assets/slums-rebuild/apartment-hall-slums.avif",
+    "assets/slums-rebuild/apartment-landing-slums.avif",
+    "assets/slums-rebuild/arnell-street-slums.avif",
+    "assets/slums-rebuild/cache-apartment-slums.avif",
+    "assets/slums-rebuild/community-slums.avif",
+    "assets/slums-rebuild/loading-alley-slums.avif",
+    "assets/slums-rebuild/marian-front-slums.avif",
+    "assets/slums-rebuild/marian-tavern-slums.avif",
+    "assets/slums-rebuild/open-apartment-slums.avif",
+    "assets/slums-rebuild/rivermere-fork-slums.avif",
+    "assets/slums-rebuild/rivermere-west-slums.avif",
+    "assets/slums-rebuild/roof-far-slums.avif",
+    "assets/slums-rebuild/roof-near-slums.avif",
+    "assets/slums-rebuild/store-aisles-slums.avif",
+    "assets/slums-rebuild/store-entrance-slums.avif",
+    "assets/slums-rebuild/store-receiving-slums.avif",
+    "assets/slums-rebuild/tavern-slums.avif",
+    "assets/sprites/akari-base48-v1.webp",
+    "assets/sprites/akari-motion48-v1.webp",
+    "assets/sprites/akari-v1.webp",
+    "assets/sprites/akari-walk52-v1.webp",
+    "assets/sprites/animation-update-v31.webp",
+    "assets/sprites/anti-air-v1.webp",
+    "assets/sprites/arthur-sterling152.webp",
+    "assets/sprites/attack297-bruno.webp",
+    "assets/sprites/attack297-marcus.webp",
+    "assets/sprites/attack297-marcusSlash.webp",
+    "assets/sprites/attack297-reina.webp",
+    "assets/sprites/attack297-reinaDash.webp",
+    "assets/sprites/attack297-reinaExtra.webp",
+    "assets/sprites/axe-shock-getup-v1.webp",
+    "assets/sprites/bank-furniture-v1.webp",
+    "assets/sprites/boss-v1.webp",
+    "assets/sprites/boss-walk-v1.webp",
+    "assets/sprites/bouncer-walk52-v1.webp",
+    "assets/sprites/brick-flat56.webp",
+    "assets/sprites/broxton-base-v1.webp",
+    "assets/sprites/broxton-block48-v1.webp",
+    "assets/sprites/broxton-clinch-v4.webp",
+    "assets/sprites/broxton-combat179.webp",
+    "assets/sprites/broxton-counters51-v1.webp",
+    "assets/sprites/broxton-grapples-v1.webp",
+    "assets/sprites/broxton-grapples-v2.webp",
+    "assets/sprites/broxton-lariat244-0.webp",
+    "assets/sprites/broxton-lariat244-1.webp",
+    "assets/sprites/broxton-lariat244-10.webp",
+    "assets/sprites/broxton-lariat244-11.webp",
+    "assets/sprites/broxton-lariat244-2.webp",
+    "assets/sprites/broxton-lariat244-3.webp",
+    "assets/sprites/broxton-lariat244-4.webp",
+    "assets/sprites/broxton-lariat244-5.webp",
+    "assets/sprites/broxton-lariat244-6-fixed.webp",
+    "assets/sprites/broxton-lariat244-7.webp",
+    "assets/sprites/broxton-lariat244-8.webp",
+    "assets/sprites/broxton-lariat244-9.webp",
+    "assets/sprites/broxton-locomotion-v5.webp",
+    "assets/sprites/broxton-motion-v2.webp",
+    "assets/sprites/broxton-repair189-0.webp",
+    "assets/sprites/broxton-repair189-1.webp",
+    "assets/sprites/broxton-repair189-10.webp",
+    "assets/sprites/broxton-repair189-11.webp",
+    "assets/sprites/broxton-repair189-12.webp",
+    "assets/sprites/broxton-repair189-13.webp",
+    "assets/sprites/broxton-repair189-14.webp",
+    "assets/sprites/broxton-repair189-15.webp",
+    "assets/sprites/broxton-repair189-2.webp",
+    "assets/sprites/broxton-repair189-3.webp",
+    "assets/sprites/broxton-repair189-4.webp",
+    "assets/sprites/broxton-repair189-5.webp",
+    "assets/sprites/broxton-repair189-6.webp",
+    "assets/sprites/broxton-repair189-7.webp",
+    "assets/sprites/broxton-repair189-8.webp",
+    "assets/sprites/broxton-repair189-9.webp",
+    "assets/sprites/broxton-spear137.webp",
+    "assets/sprites/broxton-throw245-0.webp",
+    "assets/sprites/broxton-throw245-1.webp",
+    "assets/sprites/broxton-throw245-2.webp",
+    "assets/sprites/broxton-throw245-3.webp",
+    "assets/sprites/broxton-throw245-4.webp",
+    "assets/sprites/broxton-throw245-5.webp",
+    "assets/sprites/broxton-throw245-6.webp",
+    "assets/sprites/broxton-throw245-7.webp",
+    "assets/sprites/broxton-walk-v3.webp",
+    "assets/sprites/broxton-walk52-v1.webp",
+    "assets/sprites/bruno-gait130.webp",
+    "assets/sprites/bruno-grapples49-v1.webp",
+    "assets/sprites/bruno-held-v2.webp",
+    "assets/sprites/bruno-paired-counter-v31.webp",
+    "assets/sprites/bruno-reactions296.webp",
+    "assets/sprites/carmen-baton-takedown.webp",
+    "assets/sprites/carmen-run57.webp",
+    "assets/sprites/carmen-v1.webp",
+    "assets/sprites/carmen-walk-v2.webp",
+    "assets/sprites/casino-props192-0.webp",
+    "assets/sprites/casino-props192-1.webp",
+    "assets/sprites/casino-props192-2.webp",
+    "assets/sprites/casino-props192-3.webp",
+    "assets/sprites/casino-props192-4.webp",
+    "assets/sprites/casino-props192-5.webp",
+    "assets/sprites/casino-security192-0.webp",
+    "assets/sprites/casino-security192-1.webp",
+    "assets/sprites/casino-security192-10.webp",
+    "assets/sprites/casino-security192-11.webp",
+    "assets/sprites/casino-security192-12.webp",
+    "assets/sprites/casino-security192-13.webp",
+    "assets/sprites/casino-security192-14.webp",
+    "assets/sprites/casino-security192-15.webp",
+    "assets/sprites/casino-security192-2.webp",
+    "assets/sprites/casino-security192-3.webp",
+    "assets/sprites/casino-security192-4.webp",
+    "assets/sprites/casino-security192-5.webp",
+    "assets/sprites/casino-security192-6.webp",
+    "assets/sprites/casino-security192-7.webp",
+    "assets/sprites/casino-security192-8.webp",
+    "assets/sprites/casino-security192-9.webp",
+    "assets/sprites/cell-inmates190-0.webp",
+    "assets/sprites/cell-inmates190-1.webp",
+    "assets/sprites/cell-inmates190-2.webp",
+    "assets/sprites/cell-inmates190-3.webp",
+    "assets/sprites/cell-inmates190-4.webp",
+    "assets/sprites/cell-inmates190-5.webp",
+    "assets/sprites/civic-citizens190-0.webp",
+    "assets/sprites/civic-citizens190-1.webp",
+    "assets/sprites/civic-citizens190-2.webp",
+    "assets/sprites/civic-citizens190-3.webp",
+    "assets/sprites/civic-citizens190-4.webp",
+    "assets/sprites/civic-citizens190-5.webp",
+    "assets/sprites/civic-citizens190-6.webp",
+    "assets/sprites/civic-citizens190-7.webp",
+    "assets/sprites/civilian-run-v31.webp",
+    "assets/sprites/cop-motion46-v1.webp",
+    "assets/sprites/cop-walk52-v1.webp",
+    "assets/sprites/court-npcs189-0.webp",
+    "assets/sprites/court-npcs189-1.webp",
+    "assets/sprites/court-npcs189-2.webp",
+    "assets/sprites/court-npcs189-3.webp",
+    "assets/sprites/dirk-gait190-0.webp",
+    "assets/sprites/dirk-gait190-1.webp",
+    "assets/sprites/dirk-gait190-2.webp",
+    "assets/sprites/dirk-gait190-3.webp",
+    "assets/sprites/dirk-gait190-4.webp",
+    "assets/sprites/dirk-gait190-5.webp",
+    "assets/sprites/dirk-gait190-6.webp",
+    "assets/sprites/dirk-gait190-7.webp",
+    "assets/sprites/dorian153.webp",
+    "assets/sprites/enemy281/bikerChain-0.webp",
+    "assets/sprites/enemy281/bikerChain-1.webp",
+    "assets/sprites/enemy281/bikerChain-2.webp",
+    "assets/sprites/enemy281/bikerChain-3.webp",
+    "assets/sprites/enemy281/bikerChain-4.webp",
+    "assets/sprites/enemy281/bikerChain-5.webp",
+    "assets/sprites/enemy281/bikerChain-6.webp",
+    "assets/sprites/enemy281/bikerChain-7.webp",
+    "assets/sprites/enemy281/bikerWalk-0.webp",
+    "assets/sprites/enemy281/bikerWalk-1.webp",
+    "assets/sprites/enemy281/bikerWalk-2.webp",
+    "assets/sprites/enemy281/bikerWalk-3.webp",
+    "assets/sprites/enemy281/bikerWalk-4.webp",
+    "assets/sprites/enemy281/bikerWalk-5.webp",
+    "assets/sprites/enemy281/bikerWalk-6.webp",
+    "assets/sprites/enemy281/bikerWalk-7.webp",
+    "assets/sprites/enemy281/brunoPunch-0.webp",
+    "assets/sprites/enemy281/brunoPunch-1.webp",
+    "assets/sprites/enemy281/brunoPunch-2.webp",
+    "assets/sprites/enemy281/brunoPunch-3.webp",
+    "assets/sprites/enemy281/brunoPunch-4.webp",
+    "assets/sprites/enemy281/brunoPunch-5.webp",
+    "assets/sprites/enemy281/brunoPunch-6.webp",
+    "assets/sprites/enemy281/brunoPunch-7.webp",
+    "assets/sprites/enemy281/kevinKnife-0.webp",
+    "assets/sprites/enemy281/kevinKnife-1.webp",
+    "assets/sprites/enemy281/kevinKnife-2.webp",
+    "assets/sprites/enemy281/kevinKnife-3.webp",
+    "assets/sprites/enemy281/kevinKnife-4.webp",
+    "assets/sprites/enemy281/kevinKnife-5.webp",
+    "assets/sprites/enemy281/kevinKnife-6.webp",
+    "assets/sprites/enemy281/kevinKnife-7.webp",
+    "assets/sprites/enemy281/kevinWalk-0.webp",
+    "assets/sprites/enemy281/kevinWalk-1.webp",
+    "assets/sprites/enemy281/kevinWalk-2.webp",
+    "assets/sprites/enemy281/kevinWalk-3.webp",
+    "assets/sprites/enemy281/kevinWalk-4.webp",
+    "assets/sprites/enemy281/kevinWalk-5.webp",
+    "assets/sprites/enemy281/kevinWalk-6.webp",
+    "assets/sprites/enemy281/kevinWalk-7.webp",
+    "assets/sprites/enemy281/marcusPunch-0.webp",
+    "assets/sprites/enemy281/marcusPunch-1.webp",
+    "assets/sprites/enemy281/marcusPunch-2.webp",
+    "assets/sprites/enemy281/marcusPunch-3.webp",
+    "assets/sprites/enemy281/marcusPunch-4.webp",
+    "assets/sprites/enemy281/marcusPunch-5.webp",
+    "assets/sprites/enemy281/marcusPunch-6.webp",
+    "assets/sprites/enemy281/marcusPunch-7.webp",
+    "assets/sprites/enforcer-v1.webp",
+    "assets/sprites/financial-enemies-v1.webp",
+    "assets/sprites/financial-held245-0.webp",
+    "assets/sprites/financial-held245-1.webp",
+    "assets/sprites/financial-held245-2.webp",
+    "assets/sprites/financial-held245-3.webp",
+    "assets/sprites/financial-held245-4.webp",
+    "assets/sprites/financial-held245-5.webp",
+    "assets/sprites/financial-opening-v1.webp",
+    "assets/sprites/financial-tech-v1.webp",
+    "assets/sprites/flint-combat47-v1.webp",
+    "assets/sprites/flint-knife-walk62.webp",
+    "assets/sprites/flint-unarmed-walk186.webp",
+    "assets/sprites/flint-unarmed186.webp",
+    "assets/sprites/flint-v1.webp",
+    "assets/sprites/flint-walk70.webp",
+    "assets/sprites/frankie-held245-0.webp",
+    "assets/sprites/frankie-held245-1.webp",
+    "assets/sprites/frankie-held245-2.webp",
+    "assets/sprites/frankie-held245-3.webp",
+    "assets/sprites/frankie-knee-windup.webp",
+    "assets/sprites/frankie-mask167.webp",
+    "assets/sprites/frankie167.webp",
+    "assets/sprites/grab-air-v1.webp",
+    "assets/sprites/grapple301-german-bruno.webp",
+    "assets/sprites/grapple301-german-marcus.webp",
+    "assets/sprites/grapple301-powerbomb.webp",
+    "assets/sprites/grapple301-reap-bruno.webp",
+    "assets/sprites/grapple301-reap-marcus.webp",
+    "assets/sprites/grip-transitions124.webp",
+    "assets/sprites/jackal-held59.webp",
+    "assets/sprites/jackal-walk59.webp",
+    "assets/sprites/kevin-brick-v1.webp",
+    "assets/sprites/kevin-ground117.webp",
+    "assets/sprites/kevin-held59.webp",
+    "assets/sprites/lab-fighters166.webp",
+    "assets/sprites/lab-gait456.webp",
+    "assets/sprites/leroy-ground106.webp",
+    "assets/sprites/leroy-recovery102.webp",
+    "assets/sprites/leroy-walk62.webp",
+    "assets/sprites/marcus-reactions289.webp",
+    "assets/sprites/mobility-v1.webp",
+    "assets/sprites/niko-air191-0.webp",
+    "assets/sprites/niko-air191-1.webp",
+    "assets/sprites/niko-air191-2.webp",
+    "assets/sprites/niko-air191-3.webp",
+    "assets/sprites/niko-air191-4.webp",
+    "assets/sprites/niko-air191-5.webp",
+    "assets/sprites/niko-air191-6.webp",
+    "assets/sprites/niko-air191-7.webp",
+    "assets/sprites/niko-grapples185.webp",
+    "assets/sprites/niko-motion185.webp",
+    "assets/sprites/niko-palms190-0.webp",
+    "assets/sprites/niko-palms190-1.webp",
+    "assets/sprites/niko-palms190-2.webp",
+    "assets/sprites/niko-palms190-3.webp",
+    "assets/sprites/nova-acrobat81.webp",
+    "assets/sprites/nova-air94.webp",
+    "assets/sprites/nova-attacks81.webp",
+    "assets/sprites/nova-backthrow105.webp",
+    "assets/sprites/nova-belly92.webp",
+    "assets/sprites/nova-clinch83.webp",
+    "assets/sprites/nova-ddt90.webp",
+    "assets/sprites/nova-exploding128.webp",
+    "assets/sprites/nova-face91.webp",
+    "assets/sprites/nova-flex89.webp",
+    "assets/sprites/nova-gait97.webp",
+    "assets/sprites/nova-grapple81.webp",
+    "assets/sprites/nova-hurricanrana85.webp",
+    "assets/sprites/nova-idle83.webp",
+    "assets/sprites/nova-knees93.webp",
+    "assets/sprites/nova-motion81.webp",
+    "assets/sprites/nova-reactions102.webp",
+    "assets/sprites/nova-recovery83.webp",
+    "assets/sprites/nova-shock130.webp",
+    "assets/sprites/nova-special97.webp",
+    "assets/sprites/nova-tracksuit.webp",
+    "assets/sprites/recovery-taser-v1.webp",
+    "assets/sprites/recovery-v1.webp",
+    "assets/sprites/reina-blitz-v1.webp",
+    "assets/sprites/reina-charge-walk149.webp",
+    "assets/sprites/reina-combat45-v1.webp",
+    "assets/sprites/reina-combat47-v1.webp",
+    "assets/sprites/reina-dragon121.webp",
+    "assets/sprites/reina-german120.webp",
+    "assets/sprites/reina-german123.webp",
+    "assets/sprites/reina-german130.webp",
+    "assets/sprites/reina-hip118.webp",
+    "assets/sprites/reina-kip169.webp",
+    "assets/sprites/reina-motion46-v1.webp",
+    "assets/sprites/reina-neutral44-v1.webp",
+    "assets/sprites/reina-reap119.webp",
+    "assets/sprites/reina-rear-grab59.webp",
+    "assets/sprites/reina-refined-v1.webp",
+    "assets/sprites/reina-repair134.webp",
+    "assets/sprites/reina-rising-blade187.webp",
+    "assets/sprites/reina-run-v1.webp",
+    "assets/sprites/reina-tech-v1.webp",
+    "assets/sprites/reina-tornado130.webp",
+    "assets/sprites/reina-v1.webp",
+    "assets/sprites/reina-walk-v1.webp",
+    "assets/sprites/reina-weapon-counters122.webp",
+    "assets/sprites/sato-motion46-v1.webp",
+    "assets/sprites/sato-v1.webp",
+    "assets/sprites/sato-walk52-v1.webp",
+    "assets/sprites/scientist-held245-0.webp",
+    "assets/sprites/scientist-held245-1.webp",
+    "assets/sprites/scientist-held245-2.webp",
+    "assets/sprites/scientist-held245-3.webp",
+    "assets/sprites/shuffle-walk52-v1.webp",
+    "assets/sprites/spin-combat-v1.webp",
+    "assets/sprites/throw-tech-v1.webp",
+    "assets/sprites/thug-v1.webp",
+    "assets/sprites/thug-walk-v1.webp",
+    "assets/sprites/velvet-patrons-v1.webp",
+    "assets/sprites/velvet-patrons58.webp",
+    "assets/sprites/velvet-woman-walk56.webp",
+    "assets/stadium-rebuild/cabin-rhinos.avif",
+    "assets/stadium-rebuild/concourse-east-rhinos.avif",
+    "assets/stadium-rebuild/concourse-rhinos.avif",
+    "assets/stadium-rebuild/endzone-rhinos.avif",
+    "assets/stadium-rebuild/facilities-rhinos.avif",
+    "assets/stadium-rebuild/field-middle-rhinos.avif",
+    "assets/stadium-rebuild/field-west-rhinos.avif",
+    "assets/stadium-rebuild/lockers-rhinos.avif",
+    "assets/stadium-rebuild/parking-rhinos.avif",
+    "assets/stadium-rebuild/tailgate-rhinos.avif",
+    "assets/stadium-rebuild/team-exit-rhinos.avif",
+    "assets/stadium-rebuild/tickets-rhinos.avif",
+    "assets/stadium-rebuild/vip-rhinos.avif",
+    "assets/stadium/baylor-0237.webp",
+    "assets/stadium/baylor-10237.webp",
+    "assets/stadium/baylor-11237.webp",
+    "assets/stadium/baylor-12237.webp",
+    "assets/stadium/baylor-1237.webp",
+    "assets/stadium/baylor-13237.webp",
+    "assets/stadium/baylor-14237.webp",
+    "assets/stadium/baylor-15237.webp",
+    "assets/stadium/baylor-2237.webp",
+    "assets/stadium/baylor-3237.webp",
+    "assets/stadium/baylor-4237.webp",
+    "assets/stadium/baylor-5237.webp",
+    "assets/stadium/baylor-6237.webp",
+    "assets/stadium/baylor-7237.webp",
+    "assets/stadium/baylor-8237.webp",
+    "assets/stadium/baylor-9237.webp",
+    "assets/stadium/fans-0237.webp",
+    "assets/stadium/fans-1237.webp",
+    "assets/stadium/fans-2237.webp",
+    "assets/stadium/fans-3237.webp",
+    "assets/stadium/fans332.webp",
+    "assets/stadium313/idle.webp",
+    "assets/stadium313/run.webp",
+    "assets/style310/traffic.webp",
+    "assets/style310/travelers.webp",
+    "assets/subway/arrival238.avif",
+    "assets/subway/car238.avif",
+    "assets/subway/car245.avif",
+    "assets/subway/civilians445.avif",
+    "assets/subway/departure238.avif",
+    "assets/subway/maintenance238.avif",
+    "assets/subway/station-track247.avif",
+    "assets/subway/train-closed238.avif",
+    "assets/subway/train-open238.avif",
+    "assets/subway/tunnel245.avif",
+    "assets/syndicate-base/armory.avif",
+    "assets/syndicate-base/barracks.avif",
+    "assets/syndicate-base/brig.avif",
+    "assets/syndicate-base/bunker.avif",
+    "assets/syndicate-base/checkpoint.avif",
+    "assets/syndicate-base/comms.avif",
+    "assets/syndicate-base/depot.avif",
+    "assets/syndicate-base/gym.avif",
+    "assets/syndicate-base/helipad.avif",
+    "assets/syndicate-base/infirmary.avif",
+    "assets/syndicate-base/lab.avif",
+    "assets/syndicate-base/mess.avif",
+    "assets/syndicate-base/motor.avif",
+    "assets/syndicate-base/power.avif",
+    "assets/syndicate-base/tunnels.avif",
+    "assets/syndicate-base/warehouse.avif",
+    "assets/syndicate-base/yard.avif",
+    "assets/traffic-vehicle-0155.webp",
+    "assets/traffic-vehicle-1155.webp",
+    "assets/traffic-vehicle-2155.webp",
+    "assets/traffic-vehicle-3155.webp",
+    "assets/traffic333.webp",
+    "assets/trail-log147.webp",
+    "assets/uptown-mall129.webp",
+    "assets/uptown-park-a172.webp",
+    "assets/uptown-park-b172.webp",
+    "assets/uptown-park-c172.webp",
+    "assets/uptown-promenade113.webp",
+    "assets/uptown-rebuild/deep-lab.webp",
+    "assets/uptown-rebuild/deep.webp",
+    "assets/uptown-rebuild/mall-market.webp",
+    "assets/uptown-rebuild/mall.webp",
+    "assets/uptown-rebuild/park-pavilion.webp",
+    "assets/uptown-rebuild/park.webp",
+    "assets/uptown-rebuild/promenade-green.webp",
+    "assets/uptown-rebuild/promenade.webp",
+    "assets/uptown-rebuild/riverfront-dock.webp",
+    "assets/uptown-rebuild/riverfront.webp",
+    "assets/uptown-rebuild/storage.webp",
+    "assets/uptown-rebuild/woods-creek.webp",
+    "assets/uptown-rebuild/woods.webp",
+    "assets/uptown-rebuild/workroom.webp",
+    "assets/uptown-traffic113.webp",
+    "assets/velvet-exterior-v1.webp",
+    "assets/velvet-interior-v2.webp",
+    "assets/venue-furniture-v2.webp",
+    "assets/visual362/flint-walk.webp",
+    "assets/visual362/neon-cell.webp",
+    "assets/visual362/plank.webp",
+    "assets/woods139.webp",
+    "assets/workers/worker-heavy233.webp",
+    "assets/workers/worker-regular233.webp",
+    "assets/wrestling-arena/announcer.ogg",
+    "assets/wrestling-arena/brandon-extra.avif",
+    "assets/wrestling-arena/brandon.avif",
+    "assets/wrestling-arena/concourse.avif",
+    "assets/wrestling-arena/fans.avif",
+    "assets/wrestling-arena/live.avif",
+    "assets/wrestling-arena/lobby.avif",
+    "assets/wrestling-arena/locker.avif",
+    "assets/wrestling-arena/pin-brandon.avif",
+    "assets/wrestling-arena/pin-heroes.avif",
+    "assets/wrestling-arena/pin-ref.avif",
+    "assets/wrestling-arena/pinfall.ogg",
+    "assets/wrestling-arena/ring.avif",
+    "assets/wrestling-arena/ringside.avif",
+    "assets/wrestling-arena/staff.avif",
+    "assets/wrestling-arena/street.avif",
+    "assets/yacht-rebuild/boarding.webp",
+    "assets/yacht-rebuild/entry.webp",
+    "assets/yacht-rebuild/harbor.webp",
+    "assets/yacht-rebuild/lounge.webp",
+    "assets/yacht-rebuild/salon.webp"
+  ],
+  "transforms": {
+    "assets/arthur195-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "2d70a15defb3f9706b76e6b96ac7a99d4a95596af5053e1ed50155ef87fc52f5",
+      "outSHA256": "ccc7cefa43b97027e8acad50b294b8b8b577cb29668659e8cc85b0dcb54544f4",
+      "dimensions": [
+        110,
+        261
+      ],
+      "outDimensions": [
+        110,
+        261
+      ],
+      "decodedRGBAHash": "2be8ca8d33a4b7a66fa4c83b7b76f72939a361e56207f07f7e22daae31ef6b8f"
+    },
+    "assets/arthur195-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "cd042b75f17d292b0e42859239c2d7f32484c41ed32de658f7f6435e96634de2",
+      "outSHA256": "d172fc4eb99da0bb996990faffeb1cfd5eb69b04a3fc678f97fb60a04b98c336",
+      "dimensions": [
+        203,
+        260
+      ],
+      "outDimensions": [
+        203,
+        260
+      ],
+      "decodedRGBAHash": "0ee5fc12f9b1ee5f57a7d1a48a5e3526ad32865866fc7952dce07236b75b9b4c"
+    },
+    "assets/arthur195-10.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "7556982483a15b4b6dc1d435dee0a5e06a4dbae10f741311bcc40a3b69917398",
+      "outSHA256": "6610bda504ebccd4f349a61d31a1bf1f1cbdfa5185d77404d8053e8149c84428",
+      "dimensions": [
+        303,
+        151
+      ],
+      "outDimensions": [
+        303,
+        151
+      ],
+      "decodedRGBAHash": "901c5a4025afdbaeb35df75d924c4c9461e1768773225169f8c43ed091718067"
+    },
+    "assets/arthur195-11.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "94c46baa84b9723016422d9da5eaaa6d7472039d8b52346012dabe996f758a03",
+      "outSHA256": "e1742a00db749f51012ac1214c3fc3f1b67165f50ddfb0de4b7208e7471dbf60",
+      "dimensions": [
+        217,
+        238
+      ],
+      "outDimensions": [
+        217,
+        238
+      ],
+      "decodedRGBAHash": "dba1abf5e61329d87130b7169cb59c46798fe932171c4ad4c64191e467cb95fb"
+    },
+    "assets/arthur195-12.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "7fb54f44fc5291c54cbf0d8b9638ffe289470fc972ed1f84e33f6994b6a4ae4c",
+      "outSHA256": "8bca86c2ff9e8a541691f1b36ba64f5ae4301f48d023f3a8d7955e861a38760e",
+      "dimensions": [
+        227,
+        232
+      ],
+      "outDimensions": [
+        227,
+        232
+      ],
+      "decodedRGBAHash": "b2519a5a2070fe5584ccd294ee6882a253a03b8abf68ac604c5fbc3c65364b78"
+    },
+    "assets/arthur195-13.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "49c9b40eb479eedfc6d3dc3527fe95ff8ee77d4dd3cb9c4d2125c6a6a48ed73b",
+      "outSHA256": "321770997d275d6f250fc1b5f39d711ec532e35f617d9a2f9202799567542bab",
+      "dimensions": [
+        190,
+        242
+      ],
+      "outDimensions": [
+        190,
+        242
+      ],
+      "decodedRGBAHash": "3f11a1144021f64c8f38aa5191ac2be1a29202cce6225a9dc1bec8e8f2243724"
+    },
+    "assets/arthur195-14.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "90fde755d2b67aacaba0ae4be83ceb025ac5a9ecb736cb7905f85346241ae685",
+      "outSHA256": "a828048c3ee9f5eed23d323646b8460bfebd9f84f3730e6dc9eac90e96b19ab8",
+      "dimensions": [
+        246,
+        239
+      ],
+      "outDimensions": [
+        246,
+        239
+      ],
+      "decodedRGBAHash": "e384cb75d333e048008346e3f93bdc5440c7f0b51acbe4c7251d0007c5edc6e9"
+    },
+    "assets/arthur195-15.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a9948d4c167374588afb0ce95725415ca869ff652a8149534ed5bb25aeb8ca1b",
+      "outSHA256": "48c3df5211360032d88712a3e570488b52acf79d759140d14bbc416ce2f95b55",
+      "dimensions": [
+        225,
+        265
+      ],
+      "outDimensions": [
+        225,
+        265
+      ],
+      "decodedRGBAHash": "43e3218662b3a1e34bb39989cba717d757d9e5130d577b5cc928497aa6e28df9"
+    },
+    "assets/arthur195-16.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "0016abbd076d3229d71ccc7b95159e81c889349abff28b0d7fbff23036108a02",
+      "outSHA256": "7517afd560c54ebd864dd9b51f01ca3c01cdebd4e2a545e8d97013e9fbfd8db2",
+      "dimensions": [
+        174,
+        220
+      ],
+      "outDimensions": [
+        174,
+        220
+      ],
+      "decodedRGBAHash": "e56b0d8767648e5ccb9f985a6fc95f35de59c3a411458b5178cb4805cab5d667"
+    },
+    "assets/arthur195-17.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "05f7b2357a35e7f626677dde5d313c4bd0608d5ccff75ee635985db8ebded78d",
+      "outSHA256": "1a15aea722c0c4d1913e76739fc58960eee7e9ec064bc9a35e17b585e7f9c0d5",
+      "dimensions": [
+        272,
+        87
+      ],
+      "outDimensions": [
+        272,
+        87
+      ],
+      "decodedRGBAHash": "16d51f9858948412308d4b0a79dbdf033fcd77d58cc5f2a79dba11c1e18f2042"
+    },
+    "assets/arthur195-18.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "2440c364f1499bd0137dd9452428f05f286bc69754dc65e5a00c15fdea0b6d6f",
+      "outSHA256": "c696842dbb76f9e198dff1b93b9dc4ffa74ac51c808b1ea918f5b0d26a68cc1c",
+      "dimensions": [
+        180,
+        174
+      ],
+      "outDimensions": [
+        180,
+        174
+      ],
+      "decodedRGBAHash": "32b691e32b1fb777028461f10f2270a3493efdaab43d39f8dbd7e9dcecd327ea"
+    },
+    "assets/arthur195-19.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "82eceaacd98ccd8b7c27f4167f3797bad28fa71e070b8e6d2f7038083eda134b",
+      "outSHA256": "22ffa96decefa899edc1fdc9247bc69f9b5d786cc4884c55c7e5699cc8f4032b",
+      "dimensions": [
+        209,
+        265
+      ],
+      "outDimensions": [
+        209,
+        265
+      ],
+      "decodedRGBAHash": "30f1df9e0bb41b5738eff0409e9f03e91cd884e0e0e6de7f980e17be652e0ee3"
+    },
+    "assets/arthur195-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "96b896e768ee74fc3e473bc8c9ba7d6bbda38d36772a8ee3b690ef3d8a4639fb",
+      "outSHA256": "f20c8d5673cdc9447a296218c998823b2b85bdfe4e1f36edf3765977397baf92",
+      "dimensions": [
+        161,
+        260
+      ],
+      "outDimensions": [
+        161,
+        260
+      ],
+      "decodedRGBAHash": "6a7194720407f76a6aa41cbfbf5661a6378375032576a780f1766f34e377a62a"
+    },
+    "assets/arthur195-3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "626d548cbbbf1aa9268dd6c6fc6efbebe33a4cdd07ecda655c69d59c8f462098",
+      "outSHA256": "60f6e0c5486e3d61df6dc02b753d0b0dd6f4897385fb61012dbc2cf5b505ddc5",
+      "dimensions": [
+        242,
+        260
+      ],
+      "outDimensions": [
+        242,
+        260
+      ],
+      "decodedRGBAHash": "c7f2f1aa50c94e7697cee339a0a88c99ed1776f9755052010345abaeabb54b56"
+    },
+    "assets/arthur195-4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "3e3aa85d7a24d05f5f20087ec37a71e0dd8a51c5a36d775c6053ca18ffc48e65",
+      "outSHA256": "bb6cdfbc67d04e0bd3b5d2e7e7f09f2cb8b1c06da2bda4008e5951d0b52fe407",
+      "dimensions": [
+        197,
+        236
+      ],
+      "outDimensions": [
+        197,
+        236
+      ],
+      "decodedRGBAHash": "66e5f5ce436f84d0d1a888a9db3a20c82c0eb8ed2a9c339179e85e7d781914db"
+    },
+    "assets/arthur195-5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "1a81fa05418bdaf2383eb4b03746f8165adbff93bc72670c5026c3af3717948f",
+      "outSHA256": "9eeecfcb379400752503a963c393aa4550861d133ba42972eeae5fde6658074b",
+      "dimensions": [
+        343,
+        231
+      ],
+      "outDimensions": [
+        343,
+        231
+      ],
+      "decodedRGBAHash": "081b51e6a5915811897b5b815206b3999c620b7b3dee51c13ea2c576f73391a6"
+    },
+    "assets/arthur195-6.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "074b0cf53d7195a201d7f53a78fb5d5118d013ea0593fa50cd4c027ec427bae0",
+      "outSHA256": "d4682f9eccaf86e926bc2abbdf5c6b688b93b201edd368a28f2c6283fa52c855",
+      "dimensions": [
+        185,
+        260
+      ],
+      "outDimensions": [
+        185,
+        260
+      ],
+      "decodedRGBAHash": "747bd787554d2990d29c71168463afe624248ebe2fc8e2d4429bdb9f4c4ed6d3"
+    },
+    "assets/arthur195-7.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "f80991caf76fbccaf48cb550e9cddb05687db7f2a347c05d7db65d3c4473f63d",
+      "outSHA256": "b3942eba483cc40117db759e617e680da0f2405ef55cb976d62e377e8322b766",
+      "dimensions": [
+        204,
+        272
+      ],
+      "outDimensions": [
+        204,
+        272
+      ],
+      "decodedRGBAHash": "c287596f7f282bb03f75a3bacaff12e5b8e15723449236cdf422e7104e7c60ad"
+    },
+    "assets/arthur195-8.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "28d770b531799da1f51299652eab761a843b8d86f4b1e6731d80003aee79fe37",
+      "outSHA256": "b6123ca5ef1716dc5d89c92aa0d4c9159255bf561a13d0e0c0bb65c37862a1c7",
+      "dimensions": [
+        191,
+        268
+      ],
+      "outDimensions": [
+        191,
+        268
+      ],
+      "decodedRGBAHash": "fc883134f9922f991863fa10b36a2bfb7d1b10dff5bf2b548fd2b030a966befe"
+    },
+    "assets/arthur195-9.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "2bc492fe78f67f2f32f0875e74a57690bd1098a2fad5fe0dc4995878ff756bd7",
+      "outSHA256": "93988f24e45997b247353f7d04eabf5b4aacd9594e1adbc4288e8219300d36f9",
+      "dimensions": [
+        230,
+        122
+      ],
+      "outDimensions": [
+        230,
+        122
+      ],
+      "decodedRGBAHash": "d35404ff48fdef916fec5a1373e79ad8da3b14bd36cda8d769ec973e23622799"
+    },
+    "assets/colt204-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "7da0a4f45e65d53ea3ac0762829983a8b51afd4118d5d3bd1de5a86d59160744",
+      "outSHA256": "97194da7f47ba0086fefa8a7bcc5367841845539aa0030acc6ba570599743aa9",
+      "dimensions": [
+        147,
+        297
+      ],
+      "outDimensions": [
+        147,
+        297
+      ],
+      "decodedRGBAHash": "8673c91613f8d3f7759a1093b3948d8d299d6ba19512dcc88bdef218c0af19ba"
+    },
+    "assets/colt204-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "afb222748c6ddde452206866ea90c682ee0e403ea4be9b756322b78f4553020b",
+      "outSHA256": "68fbe745c4ad79fede8ca22382a5244d6c6e447998d4618148caabf2e461e492",
+      "dimensions": [
+        203,
+        295
+      ],
+      "outDimensions": [
+        203,
+        295
+      ],
+      "decodedRGBAHash": "d13feb43318a14a6f06bdc10d970e1a82fbbdf262df89f71e038f85724275e74"
+    },
+    "assets/colt204-10.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "1a9b44966f9bbed6564f5d431bf9ee04900a83190e2f1468f0db77a1d23a1985",
+      "outSHA256": "8d83603d077bc344356bb6276454150726fc945606cc7d94c09ff70fab9e99d8",
+      "dimensions": [
+        220,
+        297
+      ],
+      "outDimensions": [
+        220,
+        297
+      ],
+      "decodedRGBAHash": "161707970bd5594c90e79458d325cf8919d6d1a17cf9a3e53b7218f13fd58ec5"
+    },
+    "assets/colt204-11.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "393e2e8f4926cb9a658ac1ca81e98a2fb4d627e4d639f8be688236c5f00bed0e",
+      "outSHA256": "28bafb3b34ceb57afeedd18a0258e7c08fc529c4f9122a1253c92ec722a41e7f",
+      "dimensions": [
+        295,
+        269
+      ],
+      "outDimensions": [
+        295,
+        269
+      ],
+      "decodedRGBAHash": "89ffe48895db7580f75a993b06d13a06cf58f0965e523f4f0f2605c41ac81f5c"
+    },
+    "assets/colt204-12.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "d31a47162ce528cecb4cc2f4e63ebbe83afdf6fbd47841cdb163502b9580223b",
+      "outSHA256": "9e5bf6e1afbdc9efe339bd7961dd780c79a898c53cb59c46fcc4b4cd87fa9053",
+      "dimensions": [
+        293,
+        277
+      ],
+      "outDimensions": [
+        293,
+        277
+      ],
+      "decodedRGBAHash": "f5682ac8eb1b62e22274c08bdeccf30a153d0d34c37bcd6e90d1b8340578e0de"
+    },
+    "assets/colt204-13.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "7cce3ce9b55f679eee03c79c72af6d8c339b2e7edb9a615e6afd1508131a5470",
+      "outSHA256": "81b8a7bc2d415789ff3e50b82ac92e3bd4362e27cb02a8e7fd8b56b7ce5edc45",
+      "dimensions": [
+        315,
+        282
+      ],
+      "outDimensions": [
+        315,
+        282
+      ],
+      "decodedRGBAHash": "697c3869353280cbe151369dc6d6dad050274c99c9760ebe29cd11795621b496"
+    },
+    "assets/colt204-14.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "435fc86faebd970e615f5a7d4160226f55435430b74d63830e82f84549c24180",
+      "outSHA256": "9bf212798719f49e45655b15697289ffe047398cf50affcc4301d5113dc1fe3c",
+      "dimensions": [
+        310,
+        105
+      ],
+      "outDimensions": [
+        310,
+        105
+      ],
+      "decodedRGBAHash": "92ab621072710d6140bd8b992d477cdce4088f70c7d3ba676f5e3ddc95c3ed3b"
+    },
+    "assets/colt204-15.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "33ca0c2f6293f75fe95b57690cba7fdab15bf92237d863205d62b076d1982e93",
+      "outSHA256": "f984b3d8becad55204c50156c9685e10634bc51892f7fb213585c8028f166a05",
+      "dimensions": [
+        231,
+        221
+      ],
+      "outDimensions": [
+        231,
+        221
+      ],
+      "decodedRGBAHash": "df1b13e5f85019e672a89ca8eb88e735f22566910ffff4e3b7bd12f4134c149b"
+    },
+    "assets/colt204-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "2432198cc9d77eabf212731130ecef6ebd75b47e3415a547981546d4c0a2d324",
+      "outSHA256": "9ef36e03d12ad78b2001658e9afc9f6ab2d136c1aa98d150ca488d844ca2a386",
+      "dimensions": [
+        184,
+        290
+      ],
+      "outDimensions": [
+        184,
+        290
+      ],
+      "decodedRGBAHash": "be05957aac7722720329b5c50f42d952f622dbd854e0192ba6263afb943034c8"
+    },
+    "assets/colt204-3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "cf38f753751189bb24b658e9bff2c94160cd06379e28700ed505b1cbd56f7785",
+      "outSHA256": "60035a0de1f5d10bcb1075363196ffe501265f3763d9715fca58899ad6e8f16a",
+      "dimensions": [
+        190,
+        294
+      ],
+      "outDimensions": [
+        190,
+        294
+      ],
+      "decodedRGBAHash": "261b65af8e88e92120f005f800a802ec9758653fb30f21c40a6d6db3c076d7f7"
+    },
+    "assets/colt204-4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "fc59b0172bf3125166c3c86e41141b7f4a1a6cd827c665678c3849148d5b03ee",
+      "outSHA256": "219b9cee68c09902714b3301a555a4373ac21f3f3f2eec07d9c6cf82631bff13",
+      "dimensions": [
+        223,
+        279
+      ],
+      "outDimensions": [
+        223,
+        279
+      ],
+      "decodedRGBAHash": "45e774bad73a5e4f5ceb3d42c19c6bc21268bb7cb03fd3a5a0597289188a494e"
+    },
+    "assets/colt204-5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "4aa0cadb65e0ae3a65da632ede33f07b3f7d929ff62597ff0d676eb2de3cf5f4",
+      "outSHA256": "16c2fa4184edc3787cc9f725c549ccc08fb5d172cf6fefdab0feec78dc661a88",
+      "dimensions": [
+        260,
+        280
+      ],
+      "outDimensions": [
+        260,
+        280
+      ],
+      "decodedRGBAHash": "f95100275ade3af7bd2aaad162db4a97a64dbff31997624ff7ef73bb094636c2"
+    },
+    "assets/colt204-6.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "4579106516962907f64845d7f0e6e8fac9d136f9406a07599459a64b22723817",
+      "outSHA256": "ee6bd742bd26f6028240cc9ca9ab1c648da39d43dc370b64713f3dae1f393bd3",
+      "dimensions": [
+        170,
+        287
+      ],
+      "outDimensions": [
+        170,
+        287
+      ],
+      "decodedRGBAHash": "500b0d8305ceed926059a722104a9ffd3441338701c91d8e271e7b9b94474971"
+    },
+    "assets/colt204-7.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "50140d03048c99be662ce33a2cfa5eec84ad5b71f385546f3ddb4696404d8631",
+      "outSHA256": "a874c5d2b74eb58ca40260a6283eae77704fa419e4f77594ce2786887ddeefcf",
+      "dimensions": [
+        282,
+        288
+      ],
+      "outDimensions": [
+        282,
+        288
+      ],
+      "decodedRGBAHash": "8b093791c360812bfead2596ed0eb93a3c5399a702072642248b3a012ed536d9"
+    },
+    "assets/colt204-8.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "2f6c6c2180aac0cf96e128da4a898b1330749b06a359f90587eeb158c34a5e37",
+      "outSHA256": "cd6c4445b11e344b2df6220c32cf1c475c3f7f649c9e9d11152d8077f4e9be99",
+      "dimensions": [
+        200,
+        287
+      ],
+      "outDimensions": [
+        200,
+        287
+      ],
+      "decodedRGBAHash": "ae4088e559220ff8296a6c3690a4f55ac6c0c8c759ab8c12e210494cfaf79d90"
+    },
+    "assets/colt204-9.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "135c814459152d48161cf2bae968a0b3156c096cb02b5ee64623a88568f9067f",
+      "outSHA256": "88a5d9f3775e75b4daf3d2e65368d1460e6489cf3c06802751f7e611a39b15f7",
+      "dimensions": [
+        270,
+        262
+      ],
+      "outDimensions": [
+        270,
+        262
+      ],
+      "decodedRGBAHash": "1748afccc78f41840cb252241c7d4871a2d0ddae95d934be7da6d9af5ebbba8c"
+    },
+    "assets/estates-citizens196-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "f3c125be9c93bdbb73d350483eb77bc5f0c0b4a971cc24c7f79a2680fb20d0f1",
+      "outSHA256": "afc093da1455250050cefb4035752b80aa7beb0e137831946bcc178ccf218dce",
+      "dimensions": [
+        272,
+        312
+      ],
+      "outDimensions": [
+        272,
+        312
+      ],
+      "decodedRGBAHash": "6621e2809794e64eb73a85c394f5e332e483b6862a1b2a854313f0724868e7d7"
+    },
+    "assets/estates-citizens196-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "5a0c7f49f908887a000ad1b832ec9b4d0735888c835a98c910801dc29c499a08",
+      "outSHA256": "a53d693eb289d26960e50336e71305f60ec078bacf15945846d02dd6fe1844f5",
+      "dimensions": [
+        229,
+        311
+      ],
+      "outDimensions": [
+        229,
+        311
+      ],
+      "decodedRGBAHash": "fe1ecf1832c742ccebe00b6bd51391e0fd22b0d21e59b0cf2c44001e7dc1295a"
+    },
+    "assets/estates-citizens196-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "bd4ea0f82e893fc8b0e2db4a8c09af337729ee9e21aac97fa2a49e7631e28fa4",
+      "outSHA256": "0ef32d2bae81e3f9294950f399a837d43be614c70b7c5ab4e5902469c954d67b",
+      "dimensions": [
+        235,
+        311
+      ],
+      "outDimensions": [
+        235,
+        311
+      ],
+      "decodedRGBAHash": "c5f50d06194cca14000edded7d5f04197841cfd805d7ecfdff29f4a3102d83bd"
+    },
+    "assets/estates-citizens196-3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "68cfc2e06c4bd124ed9bab1a8f4c8ee0019c688bed45139c47c7e43ea6cc6ce0",
+      "outSHA256": "332d781612c9e5bf5028b746470870d2cf38519ab55db30a72a52a6da4fae516",
+      "dimensions": [
+        235,
+        311
+      ],
+      "outDimensions": [
+        235,
+        311
+      ],
+      "decodedRGBAHash": "07d648a355c2b3f29bf44a374bab8f89c549946f65f05044098045d537c842cd"
+    },
+    "assets/estates-citizens196-4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "4168f23cf53a58b316bb75e3d3f86c32caa940e698070a520797d11cde3d8d6a",
+      "outSHA256": "8aa3945924431cad3ddd88657e9c4a3acf4472bfbc70eea53b9d6798a8dd7aa3",
+      "dimensions": [
+        266,
+        299
+      ],
+      "outDimensions": [
+        266,
+        299
+      ],
+      "decodedRGBAHash": "6465a175506c78cf0cddc94d32e25bc414b698bbca5d7a8c1d005c3c1c466f8e"
+    },
+    "assets/estates-citizens196-5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "55b98339dd483dd2ebb804f773d5b2d8eeab51f37909d6b17e15b1ba7dc1475f",
+      "outSHA256": "466f296c1ffca7955b84cc60019a834907aa805decd75a330c91df4acc7974ab",
+      "dimensions": [
+        227,
+        301
+      ],
+      "outDimensions": [
+        227,
+        301
+      ],
+      "decodedRGBAHash": "44c8486bc41f1944732737e2fe1dc4d9d2f8124dff33c1b771103198848657a9"
+    },
+    "assets/jameson193-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "02ac39f40abfde76f729a5bbf542df1d713e604db36eff9793391ea178da93ac",
+      "outSHA256": "aa95b2d0e79fc45080bb3931223b7f2391923f13efd60c58f06c028fc9921522",
+      "dimensions": [
+        173,
+        282
+      ],
+      "outDimensions": [
+        173,
+        282
+      ],
+      "decodedRGBAHash": "377db011e5a966d1fb2e645d86883115c1a1d3c587c9b6657d9e8c2a5351aa79"
+    },
+    "assets/jameson193-10.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "5b250ccbc0007d8505ff8cd702bd82f184d90dfc4dacc97b14e14f3794726b95",
+      "outSHA256": "51b6d58ea8df9741ea9426af02e1c2d11b3ecf190c9fb19140c312796d269154",
+      "dimensions": [
+        226,
+        255
+      ],
+      "outDimensions": [
+        226,
+        255
+      ],
+      "decodedRGBAHash": "1468a6316e92cf2cc2d816149abe76934e9f06aea651c0495cfb4c8f86727bf8"
+    },
+    "assets/jameson193-11.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "15c3479e01b832233bd713cc5bd8b013e33f3edf88b5d2f5c683c14fc1b92c14",
+      "outSHA256": "23232f7fde3c080a4d9c1e5a77265575829a8a3fb6e2cd7bc1caae963a075a35",
+      "dimensions": [
+        217,
+        281
+      ],
+      "outDimensions": [
+        217,
+        281
+      ],
+      "decodedRGBAHash": "3a13fe78696b84487716fcc75537d7d3a3624424f030bea5539208ab3b218f4e"
+    },
+    "assets/jameson193-12.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "074326e28e095f7d441bd80b72e3b309fcb597a0e692479155e02c591057fab2",
+      "outSHA256": "27a50c2db2b6773f82098c17820a0f793ee7a9c81c47db20adfc29bcc5be31a3",
+      "dimensions": [
+        201,
+        258
+      ],
+      "outDimensions": [
+        201,
+        258
+      ],
+      "decodedRGBAHash": "392cdadcf5a754dc7f025ab257b15a271c8b5d87affadee466b2cdcc958b0d53"
+    },
+    "assets/jameson193-13.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "0e594e05f308e47d6f22cb20f2e818b9e7e573d522fb1a3b01c9ce01cb41c563",
+      "outSHA256": "3d8d714e73204b427444516b131cc1b09e5fa25cceb0cd3ec5d1f65f243144d4",
+      "dimensions": [
+        223,
+        249
+      ],
+      "outDimensions": [
+        223,
+        249
+      ],
+      "decodedRGBAHash": "e20a0242a2bf6d3fbb50c63349861fbdf775d7ecc0f178e79472cb3bdf78f174"
+    },
+    "assets/jameson193-14.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "cfed6a00690ea4a489067f11d67c925916d7ff297f5eaeac1663bf2860aafb0a",
+      "outSHA256": "8523acc685023e561bab2f7fda81f07c3de0ec1403ef489622ab181f0e0e1bee",
+      "dimensions": [
+        253,
+        258
+      ],
+      "outDimensions": [
+        253,
+        258
+      ],
+      "decodedRGBAHash": "637b14055cc503e04b48907877fae60ef9255836798b7c8edbc792c57e508d56"
+    },
+    "assets/jameson193-15.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "28a15364ce7c47480062ddd267ef6509766f721e72ab1167ac2fdb3c24f8ceac",
+      "outSHA256": "917455554ebd1ab62fec57bf53c20443edf5e462d7b4f21f4b7a9ee8718d819c",
+      "dimensions": [
+        174,
+        245
+      ],
+      "outDimensions": [
+        174,
+        245
+      ],
+      "decodedRGBAHash": "ef432351ceba8d25eba7ede271481517624b4e5900bed78235504911226a3b0d"
+    },
+    "assets/jameson193-19.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "3fcfb21aa1be6849ab798eb760d09cdadeb651428d4528b74576a69c4781d0a7",
+      "outSHA256": "6a5341b3266384b0056499b40bfb5893b069c4ab991d4a5a9f268be17a8b8e91",
+      "dimensions": [
+        169,
+        194
+      ],
+      "outDimensions": [
+        169,
+        194
+      ],
+      "decodedRGBAHash": "cff143906758fce74ff11af5dbd0a4e985f9d2b2a2a2f5f235636d0aaecd02aa"
+    },
+    "assets/jameson193-4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "eb42067673ebca7d4035f2d283b0a7a5b9164e084a1c3d6501deba766663b3f1",
+      "outSHA256": "97efddf74e6cd481e4b48dfdac300bb47cd715cd2420d1cbe106314e9e7d4a50",
+      "dimensions": [
+        142,
+        268
+      ],
+      "outDimensions": [
+        142,
+        268
+      ],
+      "decodedRGBAHash": "ff3b369d26250b1e3986b5ea38531895feb65e2939ef2e13de88a4ac95c1ade8"
+    },
+    "assets/jameson193-5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "88ff51b52d7ed49fc96a0610b9fa1d0a8ecb81c37f169ddac4a492f7dbe9a8bb",
+      "outSHA256": "4e19652e0f5e664e06f5f7c09adc046104fab002c36d77b3725fb06f8c883cdd",
+      "dimensions": [
+        235,
+        257
+      ],
+      "outDimensions": [
+        235,
+        257
+      ],
+      "decodedRGBAHash": "534620a20c45acdda314ba89468a06b666d731230a445c4004be9fcd8c9e90b8"
+    },
+    "assets/jameson193-6.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "f9183c9470c6e4c98c01a4a2fe2f0305127be13c0784b4622541dc64275a1395",
+      "outSHA256": "ed63221d60670745c24ffba64d56e0537e322646eca8d2ef6104b74154916957",
+      "dimensions": [
+        255,
+        256
+      ],
+      "outDimensions": [
+        255,
+        256
+      ],
+      "decodedRGBAHash": "24d166bb3a371ecbc46c50b93ceb9e4c1fc1d40712dc7d2864376df8bcf0f73e"
+    },
+    "assets/jameson193-7.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "8ce1518f469c87b2eeabd785da362bda000783852ba70334d6f8dffd1607d94b",
+      "outSHA256": "3c80112d371fa77e5c0745975b8b1a15cdaf23e514e80a98e6bd0c3a960288c6",
+      "dimensions": [
+        266,
+        145
+      ],
+      "outDimensions": [
+        266,
+        145
+      ],
+      "decodedRGBAHash": "8fd4a83671ddb8e812a1da23331b64b26e72ae16d88c65604f0d7a43ab31b936"
+    },
+    "assets/jameson193-8.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a34f69920ec9b446b0c52e4248bc89f61969d4a2892520d5ab0bfe53d5a6d800",
+      "outSHA256": "b9882cb802eb8053292a9636169531d7192419acb51f77d94b7879733dd9db0c",
+      "dimensions": [
+        224,
+        194
+      ],
+      "outDimensions": [
+        224,
+        194
+      ],
+      "decodedRGBAHash": "16568a04f3172173cd84f2a926faeb6bc4e38a9ec6af065fa99e605311b4f1f4"
+    },
+    "assets/jameson193-9.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "88cc609b02ff84e974c2eae994ef9a2603974eeb25cc5faa916d21f187cd6017",
+      "outSHA256": "bade4cc7c6995046e13abe7d5698a287621ae576e7e90e9e72a5df991c58b1cd",
+      "dimensions": [
+        178,
+        264
+      ],
+      "outDimensions": [
+        178,
+        264
+      ],
+      "decodedRGBAHash": "fb12293d15ae69f6da9ba84bdef067b14a306315831c393b7d731297060ef0d5"
+    },
+    "assets/male193-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "50bf6abc103eb698d3031bf2e6b1c63bdf738034fe5e5b30f3fadf82b80fcfc9",
+      "outSHA256": "57dab6f9e54c2bef61261ba4d73f7710842d719ae7c4a63be63a3f49de6ff179",
+      "dimensions": [
+        319,
+        573
+      ],
+      "outDimensions": [
+        319,
+        573
+      ],
+      "decodedRGBAHash": "a5e72f0a405b199e8b96d7d42376d8236532d4cd432beb10aa58df5269307919"
+    },
+    "assets/male193-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "ee4e849c7199afa306045fbebaa967fe060d5cab24abd807624dd1ae398758dc",
+      "outSHA256": "ce709d04ad0ec344fcf5b618127a773e7e80a50b10479c9136177cd6cda97608",
+      "dimensions": [
+        317,
+        571
+      ],
+      "outDimensions": [
+        317,
+        571
+      ],
+      "decodedRGBAHash": "6fd31d1566fad05efb64aeba4524a4bae8f7d09224f14cd6f274d495242c4c8a"
+    },
+    "assets/male193-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "5e828864620dd437e80ac1fcb7925b5a3158238462b810eeae13a7eb49ce134f",
+      "outSHA256": "89aad4b9702bf3de14e9a5f2bf10fb2bc3e4b30488f0a90316611256c90fdfda",
+      "dimensions": [
+        322,
+        558
+      ],
+      "outDimensions": [
+        322,
+        558
+      ],
+      "decodedRGBAHash": "d5aebcee5e54a59ed7921d9d65330203460b0eaab105aaa5aaada8d714f2f0ab"
+    },
+    "assets/male193-3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "3e487ad76d5e98969e61f8cf273c84924b8b0474e41658cb525b44ee898bbcc9",
+      "outSHA256": "93c15c371a1030e6cefce28c4ea2300ad546151efc5d979f732826ddb7dbbe2f",
+      "dimensions": [
+        372,
+        625
+      ],
+      "outDimensions": [
+        372,
+        625
+      ],
+      "decodedRGBAHash": "acdaa8f3ef661bf1268ae32057ad40cf72547930f172f28ef6b9f892ba1fbc61"
+    },
+    "assets/male193-4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "ef8371468099e469a5e73a087a296157fbe3bd25d1b06485f132b401d4b04a99",
+      "outSHA256": "a4d9c498734091326a03ec00d2b205c2076a3bc3663b71ada99b36ac14436801",
+      "dimensions": [
+        363,
+        626
+      ],
+      "outDimensions": [
+        363,
+        626
+      ],
+      "decodedRGBAHash": "1933d54833e1c3ace719b7ab9d8a704ea46b34e0e5733b16ae5a19c3ea11ed0d"
+    },
+    "assets/male193-5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "5c58901c78507f2e1e5272c3259bfba83c46057c47f06d51b13f35457e4bab78",
+      "outSHA256": "62b26718728d197737cf628d60261fddd0b93f5d6fe67e192d473abf1a9e8afd",
+      "dimensions": [
+        362,
+        631
+      ],
+      "outDimensions": [
+        362,
+        631
+      ],
+      "decodedRGBAHash": "39fb9e2534c38e77ea663c83c76e21c260b72fc95dda26cc59afab327efb142d"
+    },
+    "assets/nova435/taunt.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "614fc964e7791276f4095ad2c3279fd6a1d3d2d3aff473b31df28ae0db99d906",
+      "outSHA256": "ee35de5ab381420d88f3e2733693f96292908de97a7aaefa98f1e2da35c0ca61",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "dd7d7f65ef7578db93faacdeb0fe82a81bfa26058b5e884df304566ae7cd5df1"
+    },
+    "assets/nova437/kip-up.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "da9206a30927c848772e57b6876d9824b87adf32819d09924ffa0bde520a5a11",
+      "outSHA256": "92aadd1d32cbd07263ca6f70f1aea218b2c0479ce5c388e4d02ced99edf85957",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "4da3f317c160f2c96071e0bdab5cd803c5b00471f879589cb6e7d440e859bf54"
+    },
+    "assets/ophelia193-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "98819e00fdc0fe553478a68d6c7bb8b70a4ee8dd63ca545712b7c2add4916eec",
+      "outSHA256": "b9f67ea2a6d5232e7386511f091b09e377d078539f4f0ea6210cac13914f625d",
+      "dimensions": [
+        177,
+        250
+      ],
+      "outDimensions": [
+        177,
+        250
+      ],
+      "decodedRGBAHash": "29e19a3cd7e3be6c5bd7c0c527df6359baeaa4458d57d9e0e41ba52b0c2f62e9"
+    },
+    "assets/ophelia193-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "6516d202d4ddbb1f764030c2818563e4902ad2fdb229bd959f7b03d30fbeda01",
+      "outSHA256": "81eca5be9157400194f5a6b16f59c4a68d0eaeb536021e397977c9f1d67884be",
+      "dimensions": [
+        178,
+        250
+      ],
+      "outDimensions": [
+        178,
+        250
+      ],
+      "decodedRGBAHash": "7b1965e2a2f81d07099f8da7374e5f83e15af02b7ed342a69654910f773f14bd"
+    },
+    "assets/ophelia193-10.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a272fec9b81937c7ffe7f91cc8585750620fdb4903629c26011a6d687f399eb2",
+      "outSHA256": "ad773b3c3064e750d09cf41d876eb4f848f2028e99dbac2093b5785f33001a14",
+      "dimensions": [
+        287,
+        179
+      ],
+      "outDimensions": [
+        287,
+        179
+      ],
+      "decodedRGBAHash": "7190ad920990634203cc3adfdaed81178bd5b0fea1e22c247172f90287963a7e"
+    },
+    "assets/ophelia193-11.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "785655e212a0b7c1b051becf9a30859cc5b65c74825c79e996b4a5cceab27a50",
+      "outSHA256": "4bf872fb67aebb106be317d0838c396732ecd55f79fdf0ae46e517c71018be76",
+      "dimensions": [
+        174,
+        238
+      ],
+      "outDimensions": [
+        174,
+        238
+      ],
+      "decodedRGBAHash": "bb46b68db7b9e219bc352c591f1f32e55bf7b5c248b6d9e1b6dacb78a7f68b0f"
+    },
+    "assets/ophelia193-12.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "46e3fd0aef215827dd1a205c99d451c249d7f4aaad6feeeeeb74fc8278fcde87",
+      "outSHA256": "61995e87d5fea9dccc5026378869b81cec101232083524eaa60778fd8f5d208e",
+      "dimensions": [
+        242,
+        178
+      ],
+      "outDimensions": [
+        242,
+        178
+      ],
+      "decodedRGBAHash": "2bb7edd8c20adf9b473b3025cc26472887706db8e138c09488b4c6c5902cbbd2"
+    },
+    "assets/ophelia193-13.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "0b1f62c95c22a956776922d0fe0aa225f089b863b6895ea72a17a41e6492aeed",
+      "outSHA256": "5c4ee791ea6a19bb74d7ca732573acc6a24550bbf4c8081c88706b7d095354eb",
+      "dimensions": [
+        380,
+        147
+      ],
+      "outDimensions": [
+        380,
+        147
+      ],
+      "decodedRGBAHash": "2a1b7b73f1817633164686d5bdaa273525a7701239e91fb0ac1cbf76f7c4c662"
+    },
+    "assets/ophelia193-14.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "5459dc0a548e87bf3de0fdf575f85be81263efdc150d560b72b79bebd2b33e8c",
+      "outSHA256": "cb083ebcbbe5440b9e5f0f1f248fa15e3df323c54733201e4ca199ab11d91461",
+      "dimensions": [
+        189,
+        193
+      ],
+      "outDimensions": [
+        189,
+        193
+      ],
+      "decodedRGBAHash": "68102667a95231a55038022dc755e69d477f7f8bcbeab2f9044c23cb0fc0201a"
+    },
+    "assets/ophelia193-15.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "53532a74a0521e743ec94199660ad7f2ada2a32be087f29b1974dd9e686d76b1",
+      "outSHA256": "7048ea6ace5d1e0b25bad6f47779bb8ee57779475edb7427a9b958a600c45ba8",
+      "dimensions": [
+        223,
+        185
+      ],
+      "outDimensions": [
+        223,
+        185
+      ],
+      "decodedRGBAHash": "ef5a0070eda9ea539361f85e52387680e4ab2a0f19c725a557d462bb0f0fc977"
+    },
+    "assets/ophelia193-16.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "4a4a577e992d5275cdc0e9248f6b5f280bfda243d13706abb1530fef4d4bfe6e",
+      "outSHA256": "9f1faeb41687026054968a84f40830f587fa25df513b0d1d383ac1b5c99f315d",
+      "dimensions": [
+        239,
+        187
+      ],
+      "outDimensions": [
+        239,
+        187
+      ],
+      "decodedRGBAHash": "8857c7ed3ac90ed2651752d1e86c92bb08dcc3e20d994f9060c96712c82f82eb"
+    },
+    "assets/ophelia193-17.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "9c7d6ac2460ced37d429811635781f35421a9feac54a8fdf1f948bcbbdc4d86c",
+      "outSHA256": "99ef9887a9a8b2f165f199ec200f2a71b3667145fc83765d94370f8af4be1595",
+      "dimensions": [
+        344,
+        100
+      ],
+      "outDimensions": [
+        344,
+        100
+      ],
+      "decodedRGBAHash": "4ce091ca38c27ce1ef2dbb39e4056df6ee3a43e449d4a840198a11b0ee6a5b21"
+    },
+    "assets/ophelia193-18.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "f26afd0fccd44a58cef8711108e25c87ea6ccc99c8899bd8f1523a1a9c08f765",
+      "outSHA256": "2a43c7cc53089054c8ae8daa50de159c43ccf4ecd10ece39b9d164435578dc14",
+      "dimensions": [
+        334,
+        123
+      ],
+      "outDimensions": [
+        334,
+        123
+      ],
+      "decodedRGBAHash": "927f61911519ab69f0d88154121e2b3c914a66483c536c496db1ffba6dd24f5c"
+    },
+    "assets/ophelia193-19.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "d89918501b6fe5921c87e85f0faf7b720193a5a2dd3280d70c891f3230c509aa",
+      "outSHA256": "1a6d0fc2841cddd55c199bcc7e065d8243eabd45efc3e934291237b67eb1fad8",
+      "dimensions": [
+        217,
+        190
+      ],
+      "outDimensions": [
+        217,
+        190
+      ],
+      "decodedRGBAHash": "a620f8244ee693667bceb6e19aca18b6b3890080e514f9b7294cfdb052ee1c8b"
+    },
+    "assets/ophelia193-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "8c1676f44ab2aa2135091aba8f1cfc9ef29952c33917093fe84e2c97dcd3006f",
+      "outSHA256": "ffd47e33b792732180f11b694c6aac27ac0263529aa2367c4fc56dc2f537f6f0",
+      "dimensions": [
+        199,
+        250
+      ],
+      "outDimensions": [
+        199,
+        250
+      ],
+      "decodedRGBAHash": "6c2caed3c9d0c62f65af9c883bba58dfc65de2a0a0ed10d876a83a5b50dd5b36"
+    },
+    "assets/ophelia193-3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "354b680b382198e541de846eb3989f2856dbc75c4a74b64dde2b59f7a96c2d0f",
+      "outSHA256": "9c5facb791c6e3def189aae8d8a595f6158d5046d96e06dedbdc33c29fa893cf",
+      "dimensions": [
+        209,
+        250
+      ],
+      "outDimensions": [
+        209,
+        250
+      ],
+      "decodedRGBAHash": "1e309e3d49b3e8f258799ff30a7f5d346633ccdf9b2197e4b1a791cae701362e"
+    },
+    "assets/ophelia193-4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "adcffb1e820eddbb7d2d24a0d9f734c9b91318b09659f6dc02e945582fd24d7b",
+      "outSHA256": "fa518b2fe7ec5c20d920173f2556f1eb0d823396eb2617d93425c418f29ff457",
+      "dimensions": [
+        205,
+        242
+      ],
+      "outDimensions": [
+        205,
+        242
+      ],
+      "decodedRGBAHash": "a624bd66a84a03d10480e392194abeccf24519a0dac530585119c83a422db856"
+    },
+    "assets/ophelia193-5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "5843d3bb036c0714e84f174b7d94c906ec2a0ece8a5e8be666d513a18f4e3cda",
+      "outSHA256": "f180f970ca09d6881a5ff1064f247094de6998446b17f325f6faf6288e5b6cb4",
+      "dimensions": [
+        280,
+        249
+      ],
+      "outDimensions": [
+        280,
+        249
+      ],
+      "decodedRGBAHash": "2ccc6aa840d70ad3e4952418e977d4f95a0a589f9e958fbcd8c47ef73c14d5e3"
+    },
+    "assets/ophelia193-6.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "09d12d302aa34b76559ef4fd3e25a473122b24e18e3c1331f70717909ed2a9d0",
+      "outSHA256": "58c8c0525a2e50345c7cdcb0a61b30d4bec702f3de419090cbd28d0fe962a5fb",
+      "dimensions": [
+        287,
+        247
+      ],
+      "outDimensions": [
+        287,
+        247
+      ],
+      "decodedRGBAHash": "b61f02a34bc72e32a6feff40b3e24f8a1542b97625a3b4a83db3987c4fecf62b"
+    },
+    "assets/ophelia193-7.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "fd63f88fa37e4c3defdd382fd262c61bf0db66479efca8785949e83ff224cdbf",
+      "outSHA256": "2b605e534f46b04e3e51bbff1d869c021d5def2675abf149589c24523dde6010",
+      "dimensions": [
+        167,
+        244
+      ],
+      "outDimensions": [
+        167,
+        244
+      ],
+      "decodedRGBAHash": "fcfd169344b07379532c35fb0e0d268c70ca73265bee5a614c21f269daac91bb"
+    },
+    "assets/ophelia193-8.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "5a7b8d19948892a8951189bbbef1ca54e463c96219fbcd37c5622d8fba49da10",
+      "outSHA256": "13f1ba9aec35a76fd382c6cbe7ab37a17a8f7f08fb208706649717c89f8f3f8c",
+      "dimensions": [
+        167,
+        239
+      ],
+      "outDimensions": [
+        167,
+        239
+      ],
+      "decodedRGBAHash": "66fcf6ff126ac3fec0a1987d30ec6b107d41ffff4e14e5a505ee1ab4ac5bddbc"
+    },
+    "assets/ophelia193-9.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c96a2422d315a21fcdbc9dff6587684a30fed5d006b1eec590496e25211e9fef",
+      "outSHA256": "10539b10bdb29fec47dbc98490d3a43263d9c55da4c7d3d22eaf0556fe75c058",
+      "dimensions": [
+        252,
+        240
+      ],
+      "outDimensions": [
+        252,
+        240
+      ],
+      "decodedRGBAHash": "0f15d5d6df1c0bfbec2be730ae6cce7ccee07084eac139affbb6a6e5826d9c67"
+    },
+    "assets/orion391/multislam.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "b0883667fc7a5f7ba657dc83692c00734a9ed26f4500651fc1c266d4c272e86b",
+      "outSHA256": "4d2afb0bb6b6d56c7d09574e05bac5ae7a48798baa09405da470ccb06ff0413c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "17827aad59756c4ee197b85f8a5581315779dfa8f1659a78127bb2de36cdc333"
+    },
+    "assets/pool-extra193-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "d1222f38ab5f76be0b7bfc4016f8bd63cebec77f97b7a97b19fa918ce625e463",
+      "outSHA256": "673fcb2fec6171d4f1295b1c1979fbc7bfea032bb3de29b73f4cfe80405262c0",
+      "dimensions": [
+        802,
+        566
+      ],
+      "outDimensions": [
+        802,
+        566
+      ],
+      "decodedRGBAHash": "42fde72fbbb74e6eefa92e30a765ce82779f3dddf5be336a07a7b1d37219cd31"
+    },
+    "assets/pool-extra193-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "1008e28612ed8778de41ede0dfa76fa83267e7a360aba34f6bcb8ac27ca7652e",
+      "outSHA256": "43148d4f98c18964a21c951a11d6e68b8a6e8b82e3d82319e25affee31bb6ddf",
+      "dimensions": [
+        663,
+        477
+      ],
+      "outDimensions": [
+        663,
+        477
+      ],
+      "decodedRGBAHash": "f024b19078ceee11d485e0e9749fb1a1d0b3700c2ae32981a92b576b8a0c86a3"
+    },
+    "assets/portraits443/boss.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "b25285f45d977d0faeb83b6e71ffa572386fc82f54b2ae9b6cd09719a8f66478",
+      "outSHA256": "806688e27e70db8e5225b8a3f25462a411306729d6d2647a7af070a669ab1498",
+      "dimensions": [
+        360,
+        350
+      ],
+      "outDimensions": [
+        360,
+        350
+      ],
+      "decodedRGBAHash": "89d75e462ffb423d13bd8ed372f61454e9b71e8a8a4d69c27b4817d0602402aa"
+    },
+    "assets/portraits443/enforcer.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "63b0e887a6ddf7208b389fc6da0efd984705c71554ba36b63f6a10a9248a7632",
+      "outSHA256": "42010616f5d9cef2806f21d5c910e1c7c7a76862dea43e0374856ed0563369ff",
+      "dimensions": [
+        240,
+        275
+      ],
+      "outDimensions": [
+        240,
+        275
+      ],
+      "decodedRGBAHash": "8c5cb29458f9547cf4a4008c531b36a1afaa579733a0e5bd7d3802e68f8ae130"
+    },
+    "assets/portraits443/thug.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "71452b2400c458cbdb6188cc330b9ed4976ec6f093bb3dde15b01e36bfeda891",
+      "outSHA256": "12e6f14c680295e39d508f6445aae00897f765cfeafd45112c99bcb928992c36",
+      "dimensions": [
+        245,
+        280
+      ],
+      "outDimensions": [
+        245,
+        280
+      ],
+      "decodedRGBAHash": "c373919f748d9fcf1bb604e7b16f884a5d16c6257b95e1e191a383a70b11d676"
+    },
+    "assets/route74-gus197-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "d3592a2c20b632f4de18131b15388d661b7b6f94e800f96db7e009aa5e22e3ac",
+      "outSHA256": "3a704a64ce8ad22671067e7c3449e93eccc8de84e01383b85289e0069cc8ab7a",
+      "dimensions": [
+        180,
+        288
+      ],
+      "outDimensions": [
+        180,
+        288
+      ],
+      "decodedRGBAHash": "7a4e45301197df157cb92fe9c57f98eff0ac3f329c568d781dc2ec7887d52f8b"
+    },
+    "assets/route74-gus197-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "05662510409437507da7a4e7b151fbe571ecd23d92dee9800f1ff0b448b170c4",
+      "outSHA256": "8928efeab2f3e809b4e1966df69b87ee9997e944cd352a14448d6e94a988c0b9",
+      "dimensions": [
+        183,
+        286
+      ],
+      "outDimensions": [
+        183,
+        286
+      ],
+      "decodedRGBAHash": "6be6fc7e5dcb1f204db36ef39f7c78c7b5543a801022c2e43e70dd6be019b6c6"
+    },
+    "assets/route74-gus197-10.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "bd3e235d1414a99acef496e3dab3e98c0b302974daa5aee5f2ee21c6ac152f25",
+      "outSHA256": "982186cc2e7a084f0d24f704e8b8318a996252b8509821935d3a293125be3c5c",
+      "dimensions": [
+        244,
+        283
+      ],
+      "outDimensions": [
+        244,
+        283
+      ],
+      "decodedRGBAHash": "3180ac8d533d84e1f12df3aa9315126651677de3e921698e59bd48f57253f29c"
+    },
+    "assets/route74-gus197-11.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "cdbf5c25922e2d09160801685b8b03e15ab256f8a158de46f4ec2208ad3b978a",
+      "outSHA256": "b9bd001db6a8487f09773cbe77303433c6f8ce4444869d69f194d3cf63d51d46",
+      "dimensions": [
+        199,
+        280
+      ],
+      "outDimensions": [
+        199,
+        280
+      ],
+      "decodedRGBAHash": "3d2f8f2eefc391b90dfa7d488527072f0700a24c0fdc1542ef47a761359c7e60"
+    },
+    "assets/route74-gus197-12.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a9420ed361424cd38df93525b6f9687ae79309511be8242f17032ea9d0713fae",
+      "outSHA256": "4e6c8924a6704f787a79b77bd6e34df0385c9d74e9127406e34c2e10c87b3b49",
+      "dimensions": [
+        210,
+        281
+      ],
+      "outDimensions": [
+        210,
+        281
+      ],
+      "decodedRGBAHash": "1e7414f493cf222869d9e7dd06c27b3702800af52ec77edacb521a4efc01701a"
+    },
+    "assets/route74-gus197-13.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "69e49b9e0d2f43e38820de9f80afb9805f010a2042d20a45e68bd092e6360ee9",
+      "outSHA256": "ba4ffd85749661f42593d9b6f8b48abc8d7d35891e015d196db2bfcccbaf6877",
+      "dimensions": [
+        313,
+        104
+      ],
+      "outDimensions": [
+        313,
+        104
+      ],
+      "decodedRGBAHash": "ebc182041bf4fd1547b4a40f0187e1e74a8d9ca06dcfe248a5fc319bb76c457e"
+    },
+    "assets/route74-gus197-14.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "6ca88882c0393d76ae3c4e00d1278ff7d817179e9a52685ba42f4e0c5f53df0d",
+      "outSHA256": "fb61945c0c261e1fac98996050fdec30a359fa91e30861fe347c6ca301436fa2",
+      "dimensions": [
+        237,
+        213
+      ],
+      "outDimensions": [
+        237,
+        213
+      ],
+      "decodedRGBAHash": "ba144cf38807d1fc48899535f4cd7d4a878b6c7194897d9dbf21ca021b845bd0"
+    },
+    "assets/route74-gus197-15.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "b032ccbd4f018c61b0db65cf03dcbbb5d4119aa1eb431e2c2ba10dcafb8f131e",
+      "outSHA256": "e0a801f2b31ebeee2fdb3984aa52b716f9377351951bf7c4c7258f75eb7bc2b8",
+      "dimensions": [
+        255,
+        295
+      ],
+      "outDimensions": [
+        255,
+        295
+      ],
+      "decodedRGBAHash": "e57a8d97c3e783ce1466b7f798ae51aee4b4467b13228ed42917d7456a8de14d"
+    },
+    "assets/route74-gus197-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "738bedb602f5f43c81be386a0a83e5da526cd19490e42c971ac723e69f0634a2",
+      "outSHA256": "ff6922c12a96b9d477a46416184ff9cbead7cff9b7ceea99945950e1a47843aa",
+      "dimensions": [
+        119,
+        286
+      ],
+      "outDimensions": [
+        119,
+        286
+      ],
+      "decodedRGBAHash": "022634be008107b9206f6371642fa0fd3a8fc3cf685c439680ce392cc8841379"
+    },
+    "assets/route74-gus197-3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "f7dc0de37e49a9eb5540e83a230fe0c3cad91fac4b6f77f39e99863bc9f6c8b6",
+      "outSHA256": "d8e05cd1e497e4f4178afdf3c4ddb6e33b3553bce7a00d86ada19d50372a5d8b",
+      "dimensions": [
+        221,
+        287
+      ],
+      "outDimensions": [
+        221,
+        287
+      ],
+      "decodedRGBAHash": "bb11c5961e752dcd243b9db317861f72803d4beaaa14466ec20daa323e6117bb"
+    },
+    "assets/route74-gus197-4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "cd221b0aace7670093b21ad926e2aa248e0f07002e526e792b8e05b1782321d4",
+      "outSHA256": "b2c8a9cf6a686543aa82110d22e1e511c1beaee8ae2b2ac388cd7fb526f90e03",
+      "dimensions": [
+        237,
+        275
+      ],
+      "outDimensions": [
+        237,
+        275
+      ],
+      "decodedRGBAHash": "418a7ddcd29d91d4fa8f5d356f55220e81588f5567169410fc4c440c1232cf4a"
+    },
+    "assets/route74-gus197-5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "86a3bef009ce6362bc03e057bcf585ffacef0d7c18556a860b33fc5246320e7c",
+      "outSHA256": "a59bcc9a7ff7df8d9020878dad53dd8ece0ca28267de641d3b872c60d8512118",
+      "dimensions": [
+        298,
+        273
+      ],
+      "outDimensions": [
+        298,
+        273
+      ],
+      "decodedRGBAHash": "ebe88780ebbe716ba88ee2f8b7b77e7aed605dcd4b8c4a9015ea4d1d27da466b"
+    },
+    "assets/route74-gus197-6.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "638b1eca59a8b53e0ad16c073afd54867842576c64cca770e980d5f697d8c8a9",
+      "outSHA256": "0b59be766122e150921df1f9ad7cdb4e4623b962ba5bbc5e4c71fcf03ecf8914",
+      "dimensions": [
+        168,
+        291
+      ],
+      "outDimensions": [
+        168,
+        291
+      ],
+      "decodedRGBAHash": "17e991ceec93aaaa249470d1b8d72b337b3f8b18124874a5220bd2ca79d044e8"
+    },
+    "assets/route74-gus197-7.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "70e7d860e46aaf1c00205ab92a13be988587b6032a0d4441cc5047f486c54d89",
+      "outSHA256": "f285807cc847ca714d4c16f72ba8e6614698f521dd1259d0da83c825ae97b9fb",
+      "dimensions": [
+        255,
+        285
+      ],
+      "outDimensions": [
+        255,
+        285
+      ],
+      "decodedRGBAHash": "166b77ec92ecea8786413b5db53e09ff260dfbc2996c81fcee76a0e9e1bfbc02"
+    },
+    "assets/route74-gus197-8.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "6364d9f9b5236a7bc46a674fd0f7349688c354a10f581b38b334b04e1b046cfb",
+      "outSHA256": "b65ff8a31608c87a486cf01560859c6a42e142c7fdf68fea77b5918fef96ba58",
+      "dimensions": [
+        265,
+        284
+      ],
+      "outDimensions": [
+        265,
+        284
+      ],
+      "decodedRGBAHash": "f35bc5a026436f1c928f9dc0bf51c81c7fc9237f28cb958589c91b991dacdf43"
+    },
+    "assets/route74-gus197-9.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "5247d4263709e246beae85d4b0e0cde7cd915bf12a10bb1ffb5a5ca6a2470097",
+      "outSHA256": "b6a371524e7f71f06566d3f60241f76d4d03af14bf7f11902f8e942ceea10533",
+      "dimensions": [
+        221,
+        263
+      ],
+      "outDimensions": [
+        221,
+        263
+      ],
+      "decodedRGBAHash": "88982f0b5d2042013d51e6b62aa7986c66d525d86c386bfc6481cedf9e278d26"
+    },
+    "assets/sprites/akari-base48-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "503ab22c54d119d4b784890dac23356455642b79f163c8fc36a9aa9bf6f31c0e",
+      "outSHA256": "ffe4f979709c8afea23e176fb23c53dacb1cf5762dd7dcb29353d5efc8ecec52",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "c18120c3e2e64d15fa2f2ab6032fb409ad834f139617ade479cb251af920265b"
+    },
+    "assets/sprites/akari-motion48-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "f32a864910e4c9bf6f3843a3c459fec1b3b6dc93f86d25ab087dc0d61076ad7a",
+      "outSHA256": "aa84fb2db3389d6ebfa9b71d4c7e8eb95b63534498ee88c7f4abb4111cfd9d3e",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "87d8170cf5ce6c8008ed183a38782b6a7a9ef23bfaa1c65041b360f974e7805d"
+    },
+    "assets/sprites/akari-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "31fe60a76017aa88c32cc22e7ea2d16f8269be5179395e156be06a48866947b4",
+      "outSHA256": "b198c629b87fcff48ecaf94da1b4a0241ef90fa56aed354c5e49c502fc8a5af5",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "dcd3f1d04354e965cbafb82968f18d846059da16604d097347fc15c104f1d605"
+    },
+    "assets/sprites/akari-walk52-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "2d1044ce417c280fc9372af105525286230a4e32744d7ad984e3219084861788",
+      "outSHA256": "14d656b2adaf86dde331fc5e5b672f3fe56d53fd98c6a8f4280ab3991213da3a",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "8ab01d60e129aba3774f8b191298e384ab7a0311a40e8a2030f4f70f40e81387"
+    },
+    "assets/sprites/animation-update-v31.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a175856015e838dac73a347ef32f5b892ce097fb03fc702e4c6328f610ff00f8",
+      "outSHA256": "eb6c67d86e13723b3f88e573ecce0b959366bccf6ab37495d28b420c4f315ccc",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "c790abfb127b1571c8eb3af5dba614e72c4ffd952da9db8d46224a40c2aefd48"
+    },
+    "assets/sprites/anti-air-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "6d1e467a80a8547c2f9cd57537fe51b35e1cef36c26c2bbfc92ea7fbb26dbbd3",
+      "outSHA256": "5ff282449de74142f03ed87c59fbbdfc94bcf362716475f917c83e817b93f925",
+      "dimensions": [
+        1402,
+        1122
+      ],
+      "outDimensions": [
+        1402,
+        1122
+      ],
+      "decodedRGBAHash": "1444748817e966061c1b49360f7cacbc2f7d2657f90f4f4e3ea9d0b974eec067"
+    },
+    "assets/sprites/axe-shock-getup-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "eb0d00a162e08c0205fe8d0b902a723873d24b00e79305e2cb069ef69b49e112",
+      "outSHA256": "c608f4ff84e212083c3ad4d2283b2116dc446e8c3ccb17879600a00a90b725f1",
+      "dimensions": [
+        1330,
+        1182
+      ],
+      "outDimensions": [
+        1330,
+        1182
+      ],
+      "decodedRGBAHash": "d4ca30d0366257e679b23d4e54e316a274f0543b89213f4c53157722893bbc4e"
+    },
+    "assets/sprites/bank-furniture-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "19ebb2fde637e7136d927d1f176e24d669b41935febbe7084b5e5f7e184b8ad9",
+      "outSHA256": "1b6b095e8e8372be36cf428fcc5c975888e32cce04b91e9d0871cb4caff4a830",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "3243d9ea5b6939710c58dcbe801d52bf97a56cb32ac923d6a11e08cf0602a359"
+    },
+    "assets/sprites/boss-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c7ace38f5a4012f4284abc1e4e348525fba5e211dbf3c27e451f13b201be6980",
+      "outSHA256": "f5208877e3717df85a475cf39009877635682636cd3c7901bfcbd9fcb10c85e3",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "e24c282c2eeab7552c03f83801806d360a1f6b65694150c8ead06e376beffa9b"
+    },
+    "assets/sprites/boss-walk-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "1ad2239de1a6f0f295fddb4599134495652ac3a98e57bb0a9034c80fc7638e2f",
+      "outSHA256": "05b97782472938629ac4f98d9dee574b8392f1f5715c700d113c1ce4dfab7227",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "55bab43da82c54d03864a4b49dfefea66ea14ef032acdbb1ef5a597e635bae07"
+    },
+    "assets/sprites/bouncer-walk52-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "df928804c2a05a776dfbb1bc5a085697630c2df319aea62b03c62b7f32656c7f",
+      "outSHA256": "c3accfc7f4247827ec6b9399c7aa9866c16d42d29167273140172e39b6d31880",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "bf1083cd9bb29bf6d4860d716782b577bffe8fb21883f4dc5f3364fb6f07191f"
+    },
+    "assets/sprites/brick-flat56.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "17137d946f3c7260169045d616252645cafa4d0faf18ae358768fb71bb9c84c9",
+      "outSHA256": "3b484bf5da085f0d1645450e493536dc9caa0128df5416b4a2c2e28414bee8e4",
+      "dimensions": [
+        1881,
+        836
+      ],
+      "outDimensions": [
+        1881,
+        836
+      ],
+      "decodedRGBAHash": "ec122a325fa1f8b931de9a9d76e73d314f9f17e5ae513f624b3c8b857a21dff9"
+    },
+    "assets/sprites/broxton-base-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c3f40903b4e92703941a829271a95237b51c04803a9435dacc1b7c1f28b15bf8",
+      "outSHA256": "28bdf92075a031149dd6a6ca902ec90b257f7bb1466c5379c6e5ee0d4525dc80",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "60560a68f0608c7a9d6bbe46c7bf47f804cbc043193c5488905cf1123693c8ff"
+    },
+    "assets/sprites/broxton-block48-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "841e6df4cc0baff5ce6837af49fcf4752247a3a67400d5a2e7da97c51ddae109",
+      "outSHA256": "5eed171f3710d346e0f80d24cae1d12f9dcf936a9d3be01683f4758c58e13729",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "7164f88910c863e1171f8034ed06a3ea7ace53b64c579be47cf3e9c05fc68939"
+    },
+    "assets/sprites/broxton-clinch-v4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "4a4362e287bf2e02565303cecfd236525ceeacd4453994aaeed41b6be8b64b12",
+      "outSHA256": "9014f987256f2bb43816b34598158c565436b03ae989d76548ac1b9a2b3f2aef",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "206917919cf93af70cbce7b0fc4dc0e8261f5fc15104f103bbb480b2de66ed99"
+    },
+    "assets/sprites/broxton-counters51-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "954777a03582046a991ad0c97c201415bcee78eb5e03379083a0bd46b86072a9",
+      "outSHA256": "89a47e17dd3621dbe8b17047694ebcbee979d6ad24314c4d89045c8504ff3b44",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "56ad6470585398dda167d405c34b4bd88234f9d074e84e7ad68980e9548bad64"
+    },
+    "assets/sprites/broxton-grapples-v2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "bd0eb5b3e6c484f95669ce7baba8f8b6601c94876a2e94fa963f1af155518af1",
+      "outSHA256": "30f06f011b602a25bd4523c5897a91b5e9faf58e1a0118d2c2dab0c486810402",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "0059e70091ff5cc966a992abe26b5273698923024adf930bd56c7b62711c816c"
+    },
+    "assets/sprites/broxton-locomotion-v5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "868d9eb5a9fc3ad087cf1db5799c57ec221e4cf02fbd73b5ed4e6a4c37d124f3",
+      "outSHA256": "d41076ac853e7a37b890e0ba2394f5e40f817e578740ee5ce6e71a6ad1fc74a4",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "c4c581c6a13a50429a83836184f8f64650240b3f1cfbbc6bf521c05230dee78e"
+    },
+    "assets/sprites/broxton-motion-v2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "8db8e885ca2321f6412db93592d008083237bb6d3832e8e20568a2a898910006",
+      "outSHA256": "d40f8de1cc52dfd00cd0a53dc5bc3aa84bac3aba2f327fa56c3684f34e78da92",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "410c4c2d9e4c7b94c52fc9a08f196c5bffa8971e819597dfbed7588bb35c7698"
+    },
+    "assets/sprites/broxton-spear137.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "b7b60d1d5975337b1fad28d4d15920270fc12b9bea9caa1e07e919fcd78747d9",
+      "outSHA256": "538d2445d4c8826bb4002b72dae384995c1d67590855bc6f82cd0d018a055345",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "1939cab2d1fb38382cb9ade79f238053c6bf709885eb94d863062b9bc1b1216c"
+    },
+    "assets/sprites/broxton-throw245-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "554663a7607fa96ecd88569babe979d6fc6145572857199925e90a1051482bfe",
+      "outSHA256": "cdcc2338e7fb9df280b1efb1302ae9a75b2f32e8bac4a9212aaf1a9a98801241",
+      "dimensions": [
+        304,
+        343
+      ],
+      "outDimensions": [
+        304,
+        343
+      ],
+      "decodedRGBAHash": "9617282536ce70c0bf5da3e7ce898edf7638ff44b446a9a2e3b7154503040a99"
+    },
+    "assets/sprites/broxton-throw245-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "5005a1433461ed6f6531ef1c67f1150366a3ef50c73843f120e7badd1920bf59",
+      "outSHA256": "132940d362ada0b12bbb9f2ce4fe68f4480a3397a18185d53840617c7b9a22c2",
+      "dimensions": [
+        293,
+        430
+      ],
+      "outDimensions": [
+        293,
+        430
+      ],
+      "decodedRGBAHash": "fe69646a65b1fb7f489ec2868181cca7eee928dd8ba736e9dd07c260f6c4d9db"
+    },
+    "assets/sprites/broxton-throw245-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "b483c0a5676429d19ad8c617d76b5b52c62e3a1801b3ebd7e0323431b8594e4a",
+      "outSHA256": "ca6c36b956e75e321a774a188c813f1978837e5b597637c334e3609586b51f9a",
+      "dimensions": [
+        302,
+        440
+      ],
+      "outDimensions": [
+        302,
+        440
+      ],
+      "decodedRGBAHash": "adb943856d3e222811bbcce8602017a284a95545ae6bec2b66fa95bd903b4382"
+    },
+    "assets/sprites/broxton-throw245-4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "69b724dc19d45724f832d63f6ec96fcee464d7e162f0385d8e1c712f3302688b",
+      "outSHA256": "9059aefe4c63410b13725f2c40142b8fe471d5364f0d25b057bcf56e07f83513",
+      "dimensions": [
+        389,
+        331
+      ],
+      "outDimensions": [
+        389,
+        331
+      ],
+      "decodedRGBAHash": "59502b3b487a8d45744b7b79ed174367db1daad2ea585ef45aa6b118da78da00"
+    },
+    "assets/sprites/broxton-throw245-5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "fce561f5b42e23c3302ed7a32af1fae61d0e1ee15ba99db4cd66e2341162f07c",
+      "outSHA256": "40cf35d1c39c84506382dc6dfc6364ac30c23ca337f2cc464b449a51b2bfe4e4",
+      "dimensions": [
+        395,
+        328
+      ],
+      "outDimensions": [
+        395,
+        328
+      ],
+      "decodedRGBAHash": "f242472411bd732250441d4f9af336758b2313d9e87d50f8a7dfd16f866db9be"
+    },
+    "assets/sprites/broxton-throw245-6.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "7de341b55bd6a1d99632f880d2593a19ce106ccd42a8db519543563b130e2e5f",
+      "outSHA256": "7cecd4a97ed6b45787715e60d26dc245b8deb08623b7b45eab624f4f64de117d",
+      "dimensions": [
+        331,
+        367
+      ],
+      "outDimensions": [
+        331,
+        367
+      ],
+      "decodedRGBAHash": "6639cb62a366696a8b1c6dc1ad69e7fee52909c958fec1ce379c08dc647e8b6b"
+    },
+    "assets/sprites/broxton-throw245-7.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "6f3bb5cda372e42deae2b326d5041c9f3dae1990656f90a83a1de29a5d7a55ee",
+      "outSHA256": "3fbec98fe8ee6b5d292e525794ce1d9b7dc2aff9eafb962dd2b7b43acee8942e",
+      "dimensions": [
+        316,
+        386
+      ],
+      "outDimensions": [
+        316,
+        386
+      ],
+      "decodedRGBAHash": "8c5143258005df8edc616aed2f366d06ab504582215ba9e1f0711261b847a3e1"
+    },
+    "assets/sprites/broxton-walk-v3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "efa4e3ee41b93b7e4fb52bf97923e3770dc8eead3de5185e6790b84cbdeadb4c",
+      "outSHA256": "9b3547cac8d5b139c0d70a5f5c10cc76ef8818bb6b588131f3111cf8b35e28a5",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "7ddf950b83582c4e37c02f4386a48cb64824d6dbef5c0b5065dc9409e17173c8"
+    },
+    "assets/sprites/broxton-walk52-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "d88a3e9819d5a2a75873ca34bf6fd1f1c033eda74bbd5dc10642556bb02a4066",
+      "outSHA256": "3121fd6633923bcfca953db09a21695515b4093ace98c94f25a2b53d0311b2a0",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "64013eb8b8990b64e7ebd1b7d3d6e79c74a4480431dbb1a963b76b11271a2485"
+    },
+    "assets/sprites/bruno-grapples49-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "ed1aa8f63d1b21c1fad1cd63fee560a7b26fbae3805781a64bb0fc91f245158c",
+      "outSHA256": "bc3cbb58bb6498c72bccccdb04d74afe411102e7901c674ca7e05766a5e6f848",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "6d3667f8d6031bef6e53a47c202dca5340de799fb878d30c843a4e957cd2d012"
+    },
+    "assets/sprites/bruno-held-v2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "6c7102470ceba514060e9240a05f5329ff0cfa32a5c23508a717a213aca17bde",
+      "outSHA256": "c784b1fd3dc2af34e67ca90bdb032aed9fcae196bcdef14253cd1fe09218e616",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "73916ef8ba4d266bc93a2325b17bc1bdd1b0b634d2009d6062c0f731a8434310"
+    },
+    "assets/sprites/bruno-paired-counter-v31.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "53ca21a5712579167a7f8bd879dc04fbee626b63c80904d98a369e46c98c54c8",
+      "outSHA256": "d08933d2e308e4ebd9853b92d46f6ebdbfb67fb32a05b8d6553711d7b75c87c8",
+      "dimensions": [
+        1870,
+        841
+      ],
+      "outDimensions": [
+        1870,
+        841
+      ],
+      "decodedRGBAHash": "9a69fb1496b46615c2f9444c0bd62aa450ca502c7836aa01eb8369f61b261221"
+    },
+    "assets/sprites/carmen-baton-takedown.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "e68935da4c1bd5cf7a559f1fc699087792716e2580e80efdc465227a3a95cd67",
+      "outSHA256": "4675aad09b14fcacc18fbcbb1b89be2c6a7acbd0ac02f7c040505a0418ce6498",
+      "dimensions": [
+        427,
+        420
+      ],
+      "outDimensions": [
+        427,
+        420
+      ],
+      "decodedRGBAHash": "b9a08e73812984a55fb986826e7246fd118f4154c1a11cd1ec4404add24a8600"
+    },
+    "assets/sprites/carmen-run57.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "648e43cbed982bfe16be16e972a3f1a56061cf1febc96654cca17385e9ec8c20",
+      "outSHA256": "2f1fc4cc3cec3bf0c7590a0293682eabccf1c78d6ebb785be00e71e08c850913",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "5b1f74540f995ab5aa18258d08f00ebc77f587fff6194e96d7ee6548d0f17299"
+    },
+    "assets/sprites/carmen-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "af8d913216088af5917d7fe0e925819c654292ffa1fb93cc31fa8f8974bcf3e0",
+      "outSHA256": "8d13ca1210c0f380d0494143da05bc67da95a9ae3afa12e03d980608e94b5a35",
+      "dimensions": [
+        1151,
+        1367
+      ],
+      "outDimensions": [
+        1151,
+        1367
+      ],
+      "decodedRGBAHash": "b14a206c42f654f4a6ce70bcaf8834b5c5e224baab0e2740a8142fdf48184847"
+    },
+    "assets/sprites/carmen-walk-v2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "52c97b36e70359501aae03432d4629cbd638874ecd72d79dbeb16c7f52a568fb",
+      "outSHA256": "c4ee6587609ba0068485b50e470ee63f030c1e73fcbc77b717fef121498bed9d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "da216a730e1930b83168594d82beab0c095906761c137d73edb8ab9ad41f60fb"
+    },
+    "assets/sprites/civilian-run-v31.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "859929b86a81575cf926188276fef2128393ad2f6210010216946c9281f37f69",
+      "outSHA256": "12d94ca02cf5db7cbd37619951ba9c5b24ccb22d0204be74051155ee610b69a2",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "5f7a864194be8eca02f19316b0dad7efb52196e06084212843f6f5f976c9725b"
+    },
+    "assets/sprites/cop-motion46-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "685a8d46f9475365347bb224f2be5e07af30cc61db1824735e900fc0f3837069",
+      "outSHA256": "fd27e6bd89dce20f52b957899e03ac6fcbeb44e6b6902e6431c30cdd7f60c82c",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "3c87d86725746700b1e7a549ad952218e1db80927b8cf5242e61af996364d9e9"
+    },
+    "assets/sprites/enforcer-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "f9b93456a3cc1103b6bacfd66ca01066b48a85a89fc1cb621bcebc33b6c9f09a",
+      "outSHA256": "9e8e190777c3dc5cab8289ddad3fb72227196830348565d0d70f8c2abab55568",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "dfad33210ee98b30872ebda8448446b4aea27782061de7a7b23b869b29e69cdd"
+    },
+    "assets/sprites/financial-enemies-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "bba116ad42190ac2f3d19b5f7ad4d3bc727bdf687dcb861e26517629499e380d",
+      "outSHA256": "3c9f867dbf77a9dcdd2dc899478dea0e28b25b6de58bf66ea8bb5f69aba500d1",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "b985085edeb1f7672732cdc0550d5eefbe9f2a1615ba047e463db3404a091ec9"
+    },
+    "assets/sprites/financial-held245-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a0eb918f2f7bf97dff420cca39f1a6cae2654175e447f67e3ae7fb0bdd3fb78d",
+      "outSHA256": "4386304f908e1caf02e0586ee456beb00186241305e7f0ea80312a296c0317cb",
+      "dimensions": [
+        313,
+        481
+      ],
+      "outDimensions": [
+        313,
+        481
+      ],
+      "decodedRGBAHash": "0af9a9e34b84c944a13eb5a312d358256e93dd0e4289349b29b167945022432f"
+    },
+    "assets/sprites/financial-held245-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "f593ad8636912cd16f957c16edf77e5b890d5f39c78bdc4a94b2ec8f17aa7e0a",
+      "outSHA256": "9a3ea552a84d5f89ca3c223f4f9575b909dfa9a424942cb1e7212bdb154d6db1",
+      "dimensions": [
+        265,
+        429
+      ],
+      "outDimensions": [
+        265,
+        429
+      ],
+      "decodedRGBAHash": "727e6a11b1afa43d877122e6b3b91b5ea74de56c9e90e6d1fa158ce7296a5e94"
+    },
+    "assets/sprites/financial-held245-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "e98aac3c6c486dfe9ffeec9b621bfa8e40014ca8b3c9da3f7b5e0d5e61ca5f89",
+      "outSHA256": "389d85830bb644cbdf2f3c260db91c10701fa022710d1e1689afb064e917f652",
+      "dimensions": [
+        311,
+        496
+      ],
+      "outDimensions": [
+        311,
+        496
+      ],
+      "decodedRGBAHash": "cc5f885b13622ab789b7a5741c8ab14f176136e539200596d7d12a14b8f9768c"
+    },
+    "assets/sprites/financial-held245-3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "09a1a3cf5f6e12343e9670541bb13780695d7dc3ac20fae303026abdc3d596bc",
+      "outSHA256": "030c54704fdd00bd68dd09db739fd421d1d8e0a8b3e46d25bb2f3dba729f4e10",
+      "dimensions": [
+        294,
+        433
+      ],
+      "outDimensions": [
+        294,
+        433
+      ],
+      "decodedRGBAHash": "fbfe64fa0307958c746765ed614580787f41db16ee9dc85b587a829c3c42f57f"
+    },
+    "assets/sprites/financial-held245-4.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a0681f9e18e23bad83288230922c68e9fb5233ae6f2e76f2e05f2ecf9f52c825",
+      "outSHA256": "e62a7d9bc4d9592751486cec05233c77b11893dbdc3c6ec2a68b374e9e741d49",
+      "dimensions": [
+        307,
+        506
+      ],
+      "outDimensions": [
+        307,
+        506
+      ],
+      "decodedRGBAHash": "0853e9684b5a67d7da618355b29862052c57253f51d0d8c7a1ae01c8df739f54"
+    },
+    "assets/sprites/financial-held245-5.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "139051ad67fdf9d1b8c4fe1dad40f3615e1a33a86e1e7b0b073825d08ce555d2",
+      "outSHA256": "880e75692460f7bf9bd7a386ebcd4d9d3681535312b75867e11dedb2479b8643",
+      "dimensions": [
+        285,
+        506
+      ],
+      "outDimensions": [
+        285,
+        506
+      ],
+      "decodedRGBAHash": "2bf08dfd5b5587e6869838289bd3219cde9c7c305b73dd1642b9cf7bf232afce"
+    },
+    "assets/sprites/financial-opening-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c36d77662fb6656ba8bb7c9e123a1d89e0a1956d8b5c8e981363067b00c3cc9f",
+      "outSHA256": "dce53c27b6d5a15e4b8a63d4a1f239d56b7724729abd08cddba39834d44eb065",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "305f69066fbcca4fa8f7c73567dcceb8e713bedf32e2ebe32c6ee5bb3f844c3f"
+    },
+    "assets/sprites/financial-tech-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "9bbb4876484e1f076ecffa78bb3716c7df6de11ca8f8160d36a1f9aa4633b3f2",
+      "outSHA256": "bd1089a986ac095b898bce537a069f75576f05ad043c2268535420d3bd43b653",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "b5b3f1288dcf207d74f1cc777ea265273b1ebd3d2591cf29d15ad1d6f9af2180"
+    },
+    "assets/sprites/flint-combat47-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "48ff863489192f657ac9bde27aa71610a26ac28669fc601201199f0d50db849b",
+      "outSHA256": "5cddd29b4f78653cf764a7740f74145ec0ceedef6ec96b2d91c4e280fac8a05a",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "outDimensions": [
+        2172,
+        724
+      ],
+      "decodedRGBAHash": "5fdee6a7096586afafe79c0bdaa0cc9c7c34cef2c4810bc3dd78be17c2319480"
+    },
+    "assets/sprites/flint-knife-walk62.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "436f3f8e16a06ddda540e2d202343fce8eca7b664b20afe25771c0ac9c5a8e0d",
+      "outSHA256": "717bf1b14217255e348ece6488dc9eb459c782c5f44dbe6db5934a4f3a19f18a",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "0628d94aa190f84e5fcb58af5a334fced647affc8b67ff6775e94bfd1fb7c47b"
+    },
+    "assets/sprites/flint-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "e9d03686315bfc78e0b39f81396a86799ee05ad906fa4cecb07732b72d247482",
+      "outSHA256": "86912841bee8dcfcf3caefd52343f8bdb3a9499899a702da3489e91d81c0336f",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "f5d49534f288688c9769311512ba9dc345394251a8f61c2bfc5dc08c76c7d4f0"
+    },
+    "assets/sprites/flint-walk70.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c8594f279fa274f168d8ebe852bb3c572be7752a6f1bacdc357fa561d8b24648",
+      "outSHA256": "cd322c6f608ccceac00eb393e908c6bcb3ebb6703d49b5206800b103609bb874",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "e7d64f6d02338cc4e328d501530f44c2757a3e03f2cd919656f6d6858da69018"
+    },
+    "assets/sprites/frankie-held245-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c5dfc283bd24e478dd2c32cf85de8b8be425b135b0738deb78acda3569e064f7",
+      "outSHA256": "663aac670af92c5eadfc7313e090d4eaa68f0accd2602136b60b13a848254bc1",
+      "dimensions": [
+        381,
+        659
+      ],
+      "outDimensions": [
+        381,
+        659
+      ],
+      "decodedRGBAHash": "0ed965f12affb44e8bbb0fa3e0cefffe1809b0636a4f7762b060a5a78f0d4d54"
+    },
+    "assets/sprites/frankie-held245-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "4de6edee31d1f854fbde66f6a62a37721827c1361ad05b197ae51694b47cff07",
+      "outSHA256": "9f11e38a3acda874ea79295d4fa3c5d8d66878a9e4757daa95b5d42c51fd4ead",
+      "dimensions": [
+        319,
+        590
+      ],
+      "outDimensions": [
+        319,
+        590
+      ],
+      "decodedRGBAHash": "472231cf2de14c23208634e6afbeff372799b36e97132465d224c5e0a74b3697"
+    },
+    "assets/sprites/frankie-held245-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "dbe9c0e19850d2204537c1498cd6b5aeb88e16d174281285c3ccdd4d6631821d",
+      "outSHA256": "0c5c8104e671ee206c6fe62662b48ffc0d43914d403306f4dae783ceb7029d9d",
+      "dimensions": [
+        381,
+        668
+      ],
+      "outDimensions": [
+        381,
+        668
+      ],
+      "decodedRGBAHash": "da1bf3700e9f630cb7765988ea59da941146d5a141e2a678bff43d1dcede4ff3"
+    },
+    "assets/sprites/frankie-held245-3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "3a816cf9a934fc694b123a9e47f044bd211242223ed7a527f5aa9347581f139d",
+      "outSHA256": "7e1cfc8906dc7d60091e7d874f2b1d3bdb9157d01ce7113258143a5de35b1f2f",
+      "dimensions": [
+        362,
+        621
+      ],
+      "outDimensions": [
+        362,
+        621
+      ],
+      "decodedRGBAHash": "435bbddac06a46a004c318be19e93a09351ef309cef9dae4b72f8c7434fc45a6"
+    },
+    "assets/sprites/frankie-knee-windup.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "6aef7d39ee1d235a8cdc98144f58f0188b6d9b6c412a82a34880248868a1b13d",
+      "outSHA256": "7698d4fabc522fb841440d6577746fabaafdeaa10d38bdc099a87305776d2806",
+      "dimensions": [
+        236,
+        420
+      ],
+      "outDimensions": [
+        236,
+        420
+      ],
+      "decodedRGBAHash": "e923652d95229101f026e49ad6473d30d8fedf50f2e09e6a2f6bcfb764803782"
+    },
+    "assets/sprites/frankie-mask167.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a9d1f3b7601220d7bc739ecab8d6e017c685ea3abb945c9fe348f65a8e1dbb29",
+      "outSHA256": "1f3bea9edaf87a6b9984826b8572a260718f249152eff7fe6f9450b2abd10b8e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "6a50498329523fc24ecc4be67c34809755fa2d0bc88e466ae692d642cbe82f35"
+    },
+    "assets/sprites/grip-transitions124.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "9c4a210694c372a57f5136fd7e3114a883ac368c1fdc0efd777a098bf8a9ba0f",
+      "outSHA256": "1e96c4ee1659115c8ebb6514786d84e678aa59778dbad7468319175918f379d0",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "28baff2778e17fe79d1de439497c022def75e4eb49b25884250374de2c3842b5"
+    },
+    "assets/sprites/jackal-held59.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "4a6ff0464dd9ad5cca458effb45139a4feb0fe4daef9c8adc5bf3ab629aa0de6",
+      "outSHA256": "4bb5b4ee241aa080b2b8ab57731f80ded642371b221e5b348fc2e3f84faa88d7",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "ffe8c0f1c0d2ee9f1edecfa67afba18baefbd97c3603bc39a6355fbef05923ab"
+    },
+    "assets/sprites/kevin-brick-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "72a3aa0e0c8a6fbee92d9291eee40d1c3a0fe8a4c6be25924d4a3f1270312c26",
+      "outSHA256": "66cf9f1ff4b4a308033fd8cc3e6eeff64566af4a3dc8e7dd39b7cfc230615d80",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "d1835722dd3f1d65dfbddbc6afe8fcf639f64ee2508347750e20d73926d6d9ff"
+    },
+    "assets/sprites/kevin-ground117.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "75b76f6da50a3d39a967bc85937635a1b1950339b28bf4e63c75c1543d935cc9",
+      "outSHA256": "59fff0dc9ea4cbde10dc3189eb2bd8980351fa55f3da53bda7410e47fdc05844",
+      "dimensions": [
+        2079,
+        756
+      ],
+      "outDimensions": [
+        2079,
+        756
+      ],
+      "decodedRGBAHash": "496b91688191f0b9a43215ac79d82dedb97dd34f547477a7f6c997e2e3d1c5a5"
+    },
+    "assets/sprites/kevin-held59.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "fee588bba95153d71666b58a401e7afb8517084dff456b1ef42a333899b6620b",
+      "outSHA256": "0c65ff5206ccae4bb7a525dddc63121d291c401020bf0428a2d5b87917c0154c",
+      "dimensions": [
+        1983,
+        793
+      ],
+      "outDimensions": [
+        1983,
+        793
+      ],
+      "decodedRGBAHash": "d3c379a3dddc1d9fc7df2b21c2ff6bd88573a203ed38b2f4afcf9a986670ff22"
+    },
+    "assets/sprites/leroy-ground106.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "89455edb803e9838e8c8225e3ccce8a64140b3000ad9c432d72ae784c0865c39",
+      "outSHA256": "fca1c7f3fd5b1efdd647a4e3dc65141a8f0e9b83896a6822365b05272c1fdb16",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "a01bb5f2e33212a696df296403e9776626114be36c50c52e560fa1bf43632e44"
+    },
+    "assets/sprites/leroy-recovery102.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "ea669430e5037f0a98537410e119fe4685f3b17d5aa3905edbb42edb256f3ba0",
+      "outSHA256": "e10010f3b17bd8d67f94b139b35254bb1a89766afcda9330d41c66cd9205ccdb",
+      "dimensions": [
+        2048,
+        768
+      ],
+      "outDimensions": [
+        2048,
+        768
+      ],
+      "decodedRGBAHash": "186ca1236b1c3cd08dc4eaf320214b2245a41f434ad59696a5d6ee080c59ec56"
+    },
+    "assets/sprites/leroy-walk62.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "e865a6d89ea44d44206ecec6cd14692b6f469911ab9770ca5e995ca69f4b9c39",
+      "outSHA256": "194d0b1e9207622a5eee8ad9004615f38aeb1d2624e0da94007ca83ca71a1fc9",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "b649fd694ff85b5535f64e3b4529e93a0d32aa9bdb5dfe7e3cfda89dfe82f7dd"
+    },
+    "assets/sprites/nova-acrobat81.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "72f225fc658a5ad61cd4abe9380a2370b7ce4a7b4511b9114bef22900f402a3b",
+      "outSHA256": "2f19c32cf76de7eb852e1a6e7a0e023d65784dee82421b4a391228f98ff556ce",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "outDimensions": [
+        2172,
+        724
+      ],
+      "decodedRGBAHash": "a68ddbd72569f6fc4389a9baa65e8a4900c0d4ab3433672826eeacfd3d3d9d45"
+    },
+    "assets/sprites/nova-air94.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "e670435c4de7e716d9e6ab1a2db8788df15811ac89b2f1c2f1b67c00ede31266",
+      "outSHA256": "b8b5dcb0f61d0cf6b62eb241a1ccdc29784ff713651633e9298ae5cee0b55493",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "32ae40de6fc598a86994c38e15fbe0f77d277011ac1b0c39f4649e75cd4cce30"
+    },
+    "assets/sprites/nova-attacks81.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "b349093575b17b7eb85b19655471814e3c18f7a835b9eb428a6b2fb5d5d8d1ab",
+      "outSHA256": "6626065dc689eb9d4cbb4d3b210f813bebe0ffb2e9f185ddc2a3bfa4c4ae250f",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "outDimensions": [
+        2172,
+        724
+      ],
+      "decodedRGBAHash": "3cb9a437a90c29ee86e8b315fa6eb70fc25922a553495df43cc4b2a7ebe0dd08"
+    },
+    "assets/sprites/nova-backthrow105.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "ee199bcea544fd79c025dc9ddf1a5706b0e2cf2d5a17722242872a342cdc8ecd",
+      "outSHA256": "ebf7e9f149c8ca7064d10afae518cf4747ef6ff71a010a00ad0c786b4cbcefaf",
+      "dimensions": [
+        2048,
+        768
+      ],
+      "outDimensions": [
+        2048,
+        768
+      ],
+      "decodedRGBAHash": "4fd82a7ec89fe605d2434d20cfb8a2f6bb327de92727123a2acdca66bcde531c"
+    },
+    "assets/sprites/nova-belly92.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "ca44b389847a59c3bf47f578e09e51d8dad05c287a213b6009b3377191f20676",
+      "outSHA256": "27a55032a8f5dd8617c8b7f15980d08170e6c6e05f10a0dc353d321c16818e1f",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "outDimensions": [
+        2172,
+        724
+      ],
+      "decodedRGBAHash": "01f1fd83d1eb94f397265808790b8170cd7bfc6c15e10b698f62c6b057f91c2a"
+    },
+    "assets/sprites/nova-clinch83.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "22cc3a438b5cf236317f2e522d3ffc4b540c74a570aa5c8b0258e28b5d6548ea",
+      "outSHA256": "3201b2112d682fa4820129935dd12137c3e6837e38d2e3d55007678592732c97",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "0fd58631b99aa0693cea867b570660b87df823db9f499d4c72ac03cfae02fd97"
+    },
+    "assets/sprites/nova-ddt90.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "81605c01112b8b1a184eebb60fcbedbbee97b33c79251da517951f4ed82055d3",
+      "outSHA256": "ac663a4c8eca5f9389dc2d97a6bade59fbc8632b8cc4ae72efdfd381d0abe25e",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "0f4b0fe66c6125fbc2fc7e641a1f35c463046daa1ba7b7b712375e1500209eaa"
+    },
+    "assets/sprites/nova-exploding128.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "0ceedb0491f7696bb343ed1e8875dd1fc394edc7aaf44cd44ae3dfa561541d61",
+      "outSHA256": "4812c42c9191ef955b9355b09b533fbd1c4e42f8577dec4655595ad0ba25cceb",
+      "dimensions": [
+        1315,
+        1196
+      ],
+      "outDimensions": [
+        1315,
+        1196
+      ],
+      "decodedRGBAHash": "e07eec7b453b67c70f49358338bec6580428b2a887655a54b080eb4bce9efcbb"
+    },
+    "assets/sprites/nova-face91.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c1f5e9a10c5b45d2e0468b6a681742e4b694b93dcf6ff6941b0e76f53b6c66e4",
+      "outSHA256": "58fdd418cefbd7d57696ed07461328c3674410244802ac1183d7aafb47741689",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "outDimensions": [
+        2172,
+        724
+      ],
+      "decodedRGBAHash": "8096eef2491fa375529dd77ad34418a7eba42070f639bdc21f0f40e8c6845a49"
+    },
+    "assets/sprites/nova-flex89.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "e8d1f69598e18d618b92d6f648b08a4041105aeef19588b0d83c1e433460387a",
+      "outSHA256": "fbe64ef2c2f38902e79446124050601165a4bc22940025f888996edd1aaca63f",
+      "dimensions": [
+        1283,
+        1226
+      ],
+      "outDimensions": [
+        1283,
+        1226
+      ],
+      "decodedRGBAHash": "9b2d32da373b08467e65bec553289deb7fddc9409c8e682c3517421cc06e63d5"
+    },
+    "assets/sprites/nova-gait97.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "62f9c5e0ecaed09c49767d0ac8d5f9abaa042d12a061a2d9950f639824140a38",
+      "outSHA256": "d3e7b6132d173f56980218e8be323a350ea008d1d1422d90c9132ae76f5a0b11",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "246aa2f2520f9447c764d940e22dae708a7d3c86d4879dd68ecbd23ba5becdd0"
+    },
+    "assets/sprites/nova-grapple81.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "cdb94710091f2ac6814611f655e1cbe02b185251934d4f98330de4d4c0461ab4",
+      "outSHA256": "77854d9824264671fd14b2c0f0759392342e93837e763fe7b7ea5ed0b38b0dba",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "outDimensions": [
+        2172,
+        724
+      ],
+      "decodedRGBAHash": "6d350e34b4fb6b9b5749b32aeb2c530104969544a87e504ba6036de559c3c639"
+    },
+    "assets/sprites/nova-hurricanrana85.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "4f8cbca01c47ef95cac8d374b5c7c8425fba0827a8f890f4b91c8c8bf8be95b0",
+      "outSHA256": "08cd3b52240e7b391539bb062a928e408ba3a17dec129a1e91a7ff33101b5dcb",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "916262a97fba42310d4a5ddc290b70796b03485153c5b06564c76826abfae8fa"
+    },
+    "assets/sprites/nova-idle83.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "1c64db77144c4819baef2a5f32fcdb25bdf9ea0be865eeb81fc41868bb730fb4",
+      "outSHA256": "29e251c1a2e98a04d4cf71f46cdc6193efa9b1c1dc35606034f58ba9e405555a",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "a979e8061bd2617f570c74995837081da413f2308ac7c3589cd2a6d6e133c1bc"
+    },
+    "assets/sprites/nova-knees93.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "8d7357783c658e39e6f6cf38e79861641d0e668dd5621e59d7ff7f9e3a5df427",
+      "outSHA256": "da8ab28b575e927f762bace73efde1da27a7dd05a43f41b9ead8a43a90acef96",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "cec336406264653b808b79072da4d122505d7dcb1d0ae64a7ec9e2d99c199a67"
+    },
+    "assets/sprites/nova-motion81.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "698bedbb4250eb69eb3a8d7feafd382c5a39472b5568e6d32ec2a6addbe2370d",
+      "outSHA256": "f6fddaab9624e5f1df511af95a7b584244e800a501ffbc57f2f3c74169a7d14c",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "359cdc70739ab76a8432eba2daf6991905f1ee0e015d9b45c0bc3868af9606e4"
+    },
+    "assets/sprites/nova-reactions102.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "83f5cb7aca44200e90619ea3501ee6e62e45be808bbbc49ce8e4923656e5456d",
+      "outSHA256": "95938b04fc5e6ec6a8ffbaa6e691a2d9cb99bf2d26ba98097aa6066ba67a1820",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "14beb0984685b4df402eef0f083de2c4ad2ac4c872c34cb6bce24b601edd29ca"
+    },
+    "assets/sprites/nova-recovery83.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "dc568c8c0c24919eeeb68947963c02b14d0e4dd36a6a401b49b8fef416b32b51",
+      "outSHA256": "202754ac9f1b4fbc8ea5c440dd1e5e7017e7b673e798ab1b38c41f77b122d570",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "4e7d22bafe94120f90045baf29327f988aad6bab2a3e19335174412070f3051e"
+    },
+    "assets/sprites/nova-shock130.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "8aec6d7ba6fccfe912ad03f4fc20136ad3c994e64746bffb1f4fec545f71bea9",
+      "outSHA256": "f976b8edd47d0d5dad3a139b24f1c1d648b10364a203616062069095ec32dfc5",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "outDimensions": [
+        2172,
+        724
+      ],
+      "decodedRGBAHash": "7e0f2bd1222ae8b7a19db4341b1ca9a12a46597a1f9777deb11ceab5e2cddbab"
+    },
+    "assets/sprites/nova-special97.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c17a160d15e2ad3c20b69aa4739aa3bb33d9aebd46296db91caab27d71abbddc",
+      "outSHA256": "9420d609c2c5d2950e583ed16f6876760868b0ced2b3ca2bb86b43b4f5915a6f",
+      "dimensions": [
+        2048,
+        768
+      ],
+      "outDimensions": [
+        2048,
+        768
+      ],
+      "decodedRGBAHash": "3214ca8f87301870cb23047728cb6952583f124995ad4c014b4d32f0af1dd994"
+    },
+    "assets/sprites/recovery-taser-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "f6a9eda8e0e2c2dc9b97171dc2b79b9e78e55e8dd5b6fd30deaf4cb73e1079de",
+      "outSHA256": "d91ca36373187f0c63d8b0ee3328ee8214141dcc50eebb88660f3cc778db4ffd",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "47e4978d84a42544ae61cd4629aee45aee9611eccf6da6a6d0801074dd46c6ca"
+    },
+    "assets/sprites/recovery-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "1178447d5b81cf59751d2263344ab84754e6eff246b2c7c72530c17612fafd17",
+      "outSHA256": "675ef45d4b00b21ff4a6238ced92e6644d426c735daca7636722cc1393cbbf31",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "aa59356b8b90105f69787a5f9efc7a79b8f5045e20c59f6df0b4919ad3fb5c9a"
+    },
+    "assets/sprites/reina-blitz-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "1a52c6a939fead69a317338d5dfe43fbe8cb77eb7818cb8f9ce4d3efd53a209e",
+      "outSHA256": "7325911e5839d8a7dff428ce8a1b33542b180f115f51621943dd8fdc6f4c50eb",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "outDimensions": [
+        2172,
+        724
+      ],
+      "decodedRGBAHash": "481e0eb28ce5c5c34640ca56cb2488db5c09440a72d5d2b409dd8626e6d361e3"
+    },
+    "assets/sprites/reina-combat45-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "8f8c4904c53d34580aebb610dd381457cd7e5c5f8f6821f91c14b13f16683cd1",
+      "outSHA256": "3c95c6b585bfb7b81c7f709d9d14054c3a17dd778842537fb8d89efba0f7c59b",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "5e22417aa56de1a66dae97c5c2a9935a8372e4313b0af62156274adaeecda6b7"
+    },
+    "assets/sprites/reina-combat47-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "7ad11ed331bd5da7af97a878cda0783ff6f960ba80e3a33caa3a1f0be1f14825",
+      "outSHA256": "4224635855782fc088593512f09704e44459f054db9b296c639c75d445ec6940",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "outDimensions": [
+        2172,
+        724
+      ],
+      "decodedRGBAHash": "b14b48e5199ca42e7016be34dbd353876a9b3e727e378d4f591ef56133baa33d"
+    },
+    "assets/sprites/reina-dragon121.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "9736b43434b39f0abb001e74f7ebf9d60624d17ae0bc27e74468b8d358aad8f6",
+      "outSHA256": "19474b8370ec88c352f071e198c630ecffa66f5343ab8a4e4e8596d17e640d4a",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "c8c18615c1c5332a5bf492a052bda9d4960ab63172f1e16a27c59a0b1d0f257b"
+    },
+    "assets/sprites/reina-german123.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "87fb044ad2be0ccf655a384bcae5f6476bf339d8895917049fa39cdc717fe6ef",
+      "outSHA256": "d84181fefb2d5253c8a2e9b88fdf29d286c902efa38dea1de38c236bf18303d4",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "4dc251e2287ef0a7b735795b279b178716203056af3ef7fe5060f7623f91211e"
+    },
+    "assets/sprites/reina-german130.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c7a42087b4a8ac1ca631aba6a09c5596ff55e8035c7f932e6b1bbb1d40af2e31",
+      "outSHA256": "0172bc3461cb4726944865b8e722f08fbf4ae25cfb817b3ed99e0ed694ce19a4",
+      "dimensions": [
+        1520,
+        1122
+      ],
+      "outDimensions": [
+        1520,
+        1122
+      ],
+      "decodedRGBAHash": "16291147d6b0df7d032ccf37f028c2616d55e12453dddd511c1ca93dd482f3ed"
+    },
+    "assets/sprites/reina-hip118.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "bb840bdc3677ce8347e69c4b10ff6465f35c01f1f4001e79a4ac0b83f6d0e6a7",
+      "outSHA256": "0011007838474b7c096f44232c30f3bd11835fcf815f17b582f4ff787ec4830c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "271a681877cd41101012370813e92a52ab6d08df292d99d4d4d1b8ee1cc5e9a7"
+    },
+    "assets/sprites/reina-neutral44-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "68bcd3d0cd846a1bfd37bfc4b753608a147939ba0344aa12b11a43d36a79d84a",
+      "outSHA256": "73d297f5c9da0b20ea26d6f2a621f84f81912f5f412628ff291debe5c079185d",
+      "dimensions": [
+        1881,
+        836
+      ],
+      "outDimensions": [
+        1881,
+        836
+      ],
+      "decodedRGBAHash": "562e703e5b153a811b04915af35a6c3c10b4880c5f81004527ad565c2d572fb3"
+    },
+    "assets/sprites/reina-reap119.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "0d2d58d27b70e628cee9ee233dd999b2e75d1b5a793d1206d00990e33ac52eed",
+      "outSHA256": "b40f4f300ac04fbe13d8295934c13aaef523060b986cad5940f8a0ec6b6d7430",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "a08de2591e4c5a588e0600d48d1493d764c3b3d27f17a28de239ae39d6d05b9d"
+    },
+    "assets/sprites/reina-rear-grab59.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "d6248ad228ed3803f3595179459972f26cf34888f3535fc43e4ece26bb90cbc6",
+      "outSHA256": "097272db7a5aebeca9d7d971816c9f8fc57a985976fc42ae031185125029cb45",
+      "dimensions": [
+        472,
+        576
+      ],
+      "outDimensions": [
+        472,
+        576
+      ],
+      "decodedRGBAHash": "14fc430b44e1c3ba9fd8ad84473cc872dd382902f34208436cdd7439f11c48ac"
+    },
+    "assets/sprites/reina-refined-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "3eeba841c8f59686322a10f1ca069d8f4135f957acefa1794040da9d185df645",
+      "outSHA256": "36774abcfac37bf1039da78ef1df9a1d6e5bfcdeb07352490ea87c25cc100e39",
+      "dimensions": [
+        1226,
+        1283
+      ],
+      "outDimensions": [
+        1226,
+        1283
+      ],
+      "decodedRGBAHash": "1a8c5901da1ab54f917d3cf6d0c9d20a3fb8ab0e399d1be658fba850559b6691"
+    },
+    "assets/sprites/reina-tech-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "c6dc82245294227a7d82985d517022c282d3860697c53cc154fddd671b4456f4",
+      "outSHA256": "a6e45098e05a1dc029688416682a205fc90b269fcc248dcd9831c90891cc887b",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "outDimensions": [
+        1024,
+        1536
+      ],
+      "decodedRGBAHash": "861b74d0d2d45d4817dcb4b1555d29c827ca189ae8e59d5ca453283ab5ccb4c7"
+    },
+    "assets/sprites/sato-motion46-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "be04e90823479ea262b50b028cfb018dd8a76d4c500e226bfa5c1bdb35076987",
+      "outSHA256": "b5b8c9095a2c95c43f01407a2379f2ccff6dc6a4e900536f98d68f4b64ca3335",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "outDimensions": [
+        1774,
+        887
+      ],
+      "decodedRGBAHash": "1cefc20e7dee4a7cc2198f42da8734444402145969bbed347560ab7b8569b18a"
+    },
+    "assets/sprites/sato-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "2cf8f241b389d61e28d37b87a2221784b174692ac6392b4aa314dac16613be7e",
+      "outSHA256": "aa047cf98901564e82780ddcf62f3f351afe62e0dc814f14fc7c4daa5b1f8d25",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "aa1c59f2358e5fc49b7a488369d1ff1a3a65e7e99a0977693f6dd4ea57a080af"
+    },
+    "assets/sprites/sato-walk52-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "dfb5f0e94456646df2a567a44f2b8571cf6837941f9d1ca09c065ed5d9e43831",
+      "outSHA256": "6f34c0cf8c5dfd6a331cb24aebfa46735515ac31f23ca0a6c05f6af9dcc6f26d",
+      "dimensions": [
+        1402,
+        1122
+      ],
+      "outDimensions": [
+        1402,
+        1122
+      ],
+      "decodedRGBAHash": "92c13985025060fd4f9213852997ffd1ff2c7f7a221c6a380d59d18f03f992af"
+    },
+    "assets/sprites/scientist-held245-0.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "8f9c65d184bdc442f95cfdaaf9d0c5dd3e0ae2e2643e2496587020b8655631e2",
+      "outSHA256": "5c587128b1dcea8aeaf83d2d37bc041d73901630a4f380f2626fc8cce9227568",
+      "dimensions": [
+        330,
+        569
+      ],
+      "outDimensions": [
+        330,
+        569
+      ],
+      "decodedRGBAHash": "13cda05e708b775dd07c8d33ddc33100582cd947a1e49622f79cbad50fe86ab5"
+    },
+    "assets/sprites/scientist-held245-1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "deb1c7e72e049780173b6ffc16912308cb54f38c77b677afe636d177f03a9da1",
+      "outSHA256": "cdf7f43c5f492eaabfeb730e0a9bd2e00df31a47f569007520cea47473e0ad37",
+      "dimensions": [
+        304,
+        510
+      ],
+      "outDimensions": [
+        304,
+        510
+      ],
+      "decodedRGBAHash": "a2580605517eeaa059281e99dce8173f793cc160a60c47901060e2ea47c05ef8"
+    },
+    "assets/sprites/scientist-held245-2.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "d136bc3bea779df1dfb9d6d3a42c805ff6f1ed12ea201511abb4901b8e3462ad",
+      "outSHA256": "858917d57fe11b3f9604f9b2eef79ec18253404021b855e0c50d43f4228860ba",
+      "dimensions": [
+        338,
+        575
+      ],
+      "outDimensions": [
+        338,
+        575
+      ],
+      "decodedRGBAHash": "b430b7dc962749339fba76b90356bb455ce3eedf31f33f0168f3db357d94aae0"
+    },
+    "assets/sprites/scientist-held245-3.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "e794fd74728aa0dd438d937a18a8383c251fc57e1dfa31f06a816c116286692a",
+      "outSHA256": "664c6df139729727a3360b69cd29be80a37e18ff7932eb13d08bccb0b7f91057",
+      "dimensions": [
+        304,
+        514
+      ],
+      "outDimensions": [
+        304,
+        514
+      ],
+      "decodedRGBAHash": "f6c4b6a01d5a334d31b88043709dcb7ba617d12d06d48612f9b7efcae36cb0e1"
+    },
+    "assets/sprites/shuffle-walk52-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "8b0822438c56833f0952a4728cd0c1fa77546394e40682fb56ea54b11cb584cd",
+      "outSHA256": "5c365f7465d3e4459740c4c3592e02180d8350c38cfe39a677a37a4065748ac0",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "b96147bb5bb5e37def5d4bd43adeafd5e0bfc214e3f9e1e1ce474b86359661e1"
+    },
+    "assets/sprites/throw-tech-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "0c0dc9857685e60ad4874e190007b9a78951b46a08cde52ad0ffd56361139897",
+      "outSHA256": "2584e67946c17ad6e27d05678f1a0620a70275542e81c0aa4f311c20923f6016",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "839597fab1c8f8fa566b568f41362649366116ce69bc0633619e6d01a12a8bdb"
+    },
+    "assets/sprites/thug-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "e3fb029293876218b070cd5349a33ef0760bee25ec02d21cacf04b8be97a9d00",
+      "outSHA256": "264bf531ff75b7640d7ddfb97f0f39f6086eff3026772abb62d9756e939b7b80",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "outDimensions": [
+        1448,
+        1086
+      ],
+      "decodedRGBAHash": "a94d172cbcd58287dee3379a4d924c2a1e828aa448933c30c37dedf076891069"
+    },
+    "assets/sprites/thug-walk-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a532bf0bebb7dd9a9b6dcee9d22c5338e5354483cad3973659b9f378d3a1c218",
+      "outSHA256": "b52662897def0b4397c57e6f5be48739a26e716890deb31c9460b5e3bc4f86ea",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "68ba5a319cbfa426416d79483d016e65dcecf75735ee4ced199e6eb073e25888"
+    },
+    "assets/sprites/velvet-patrons-v1.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "129c65a15e402a9a383bf4a6b71a8b2149068d6465b7855e8fa74c087cd2e63c",
+      "outSHA256": "c2292fd4137c57f5313862d76c45f7266357b6ef060c3fd940a0a7fc9721657d",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "f9386d90bc37955a80dd4295b5d5856b1e8737587f39f00ac246e2a83f6ac776"
+    },
+    "assets/sprites/velvet-patrons58.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "06e5dcc74084f775890e28ac15aed9686657ff28d964e87a969533523d2556d4",
+      "outSHA256": "99e504ba6f4fa5b386c48743d4b34133006e8cb42eea1e87b20b24fff046b29e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "b17353cf698e7cb94ee13187f03704f03cb7c5d6d77bcbd1e5008b457004968a"
+    },
+    "assets/sprites/velvet-woman-walk56.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "a6dd7ad90538654831bda16609db60f58d7c7a714e6d81e2bd8030975d7527c4",
+      "outSHA256": "eb091ecac4e0ddee0a1f54ae6e88aa7c8231f485de081e55d7faaa5af06a0d17",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "8565e8471268b5a75dd7e9fdc1b84690f2b3c08a5e26725abd76625830dabdd3"
+    },
+    "assets/traffic-vehicle-0155.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "6615f3ecfb4438e693269c2b3aab8cae5e41fd7966ba0da7e60017fa56944c31",
+      "outSHA256": "223914de4204922fee53a290d99b0b5424df06874c96c0466c16a8583086408c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "c4d8c5a56c963645df46dce76262ac373eec03a63a34bceebe6070b3bba9e583"
+    },
+    "assets/traffic-vehicle-1155.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "ac69a5097e69d97c748798633a1a26bcbe3ad26b6beb8b4c3ea63cea3f640db2",
+      "outSHA256": "e4e7fe9a36bb2a5a3afcc7fc193945fcb165ee6fecfa3a3fe2fbd99093931e5e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "8b92ab06b8cd3824566dcc34058f6ce6da526dc081e5da9bfe6d8a14a1b4781f"
+    },
+    "assets/traffic-vehicle-2155.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "4442b8187b7048d3b6a200e78c5eb86e52ce1f809715716224f2c46eadbb6206",
+      "outSHA256": "e94693f58592605b3e629905270adae563b4813d3e9918b19094b19669ec0fc9",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "82c9c5d9dba3b48758c01aa26f3691a354cfe1f779b557c672fda8af9325b70e"
+    },
+    "assets/traffic-vehicle-3155.webp": {
+      "kind": "lossless",
+      "sourceSHA256": "d7c16ae83019a97c30ff4493101200e1970e627f1a5a335029dd45ee9f4b2227",
+      "outSHA256": "6145a36325c8fcf654f95cb03abeb16b19c1fbc0f14071a26a685a92f1a310ad",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "024fed91c51fb969fd91375d9692c2ceeba21de6d1229c9c683c7c95111ae88f"
+    },
+    "assets/hotel-back-alley66.webp": {
+      "kind": "grandfathered-existing-alley",
+      "sourceSHA256": "4092d3ac7bc984e50cb19aab115dad8c514ea56cedddee7b9b994d11b0fea254",
+      "outSHA256": "c81f8898e920c62fa08f73a49e0444dc1121a3415e79d782d1d42cc26b03fda7",
+      "dimensions": [
+        2084,
+        754
+      ],
+      "outDimensions": [
+        2084,
+        754
+      ],
+      "decodedRGBAHash": "8b4b5b0db30e829da55ea670271118f4bda428fe32e6ae999d96a2ed233b5bc8",
+      "archive": "../../../outputs/Repair482/deployment.tar.gz",
+      "archiveSHA256": "514db0ebe1b0dcc78237d4b845e5f745241b8ea025efc7bc6b2cdecd16fbaae6",
+      "member": "dist/assets/hotel-back-alley66.webp",
+      "mse": 6.004100756723366,
+      "ownerArtApproval": "pending"
+    },
+    "assets/bank-interior-v2.webp": {
+      "kind": "grandfathered-live483-bank",
+      "sourceSHA256": "0001bb05403e1ab0b1267035cc7195d137336a6fe3e26dc6dd4b487c4edb8300",
+      "outSHA256": "418964ce85192815b3094a757555266e8e8d8530fdd8b2a57a5e150e2db8d7c3",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "outDimensions": [
+        1536,
+        1024
+      ],
+      "decodedRGBAHash": "eee1e371477a566ce06c2265a1f51a9d22ade4c26af0ce0a87bd0298580b87ab",
+      "recoveredFile": "../../../outputs/Repair484/live483-bank-interior-v2.webp",
+      "recoveredSHA256": "418964ce85192815b3094a757555266e8e8d8530fdd8b2a57a5e150e2db8d7c3",
+      "sourceCommit": "e1713e6835e671308ecafb885f23432ca2abb993",
+      "liveVersion": 483,
+      "savedVersionId": "appgprj_6adb9b94a3788191809a764c3e7bbb37~appgver_17157a897afc81918b905a231c70a4e7",
+      "recoveredURL": "https://neon-knuckle-arcade.spiritofsuccess.chatgpt.site/assets/bank-interior-v2.webp",
+      "mse": 4.5624194675021705,
+      "ownerArtApproval": "pending"
+    },
+    "assets/financial-alt76.webp": {
+      "kind": "grandfathered-live483-financial",
+      "sourceSHA256": "95acea2ac5cef191cbc7cdff8bc607c5593e1331d6ecb3865460985fb3df9715",
+      "outSHA256": "e583a50bd7e73cc8410c18adffc84a326531ba2631110f64710755f48d6b9374",
+      "dimensions": [
+        1983,
+        793
+      ],
+      "outDimensions": [
+        1983,
+        793
+      ],
+      "decodedRGBAHash": "0f9cb0d68944e22fd2d6bc058943c7cab237a2d9075f91bd4d55f631ec5ba01a",
+      "recoveredFile": "../../../outputs/Repair484/live483-financial-alt76.webp",
+      "recoveredSHA256": "e583a50bd7e73cc8410c18adffc84a326531ba2631110f64710755f48d6b9374",
+      "sourceCommit": "e1713e6835e671308ecafb885f23432ca2abb993",
+      "liveVersion": 483,
+      "savedVersionId": "appgprj_6adb9b94a3788191809a764c3e7bbb37~appgver_17157a897afc81918b905a231c70a4e7",
+      "recoveredURL": "https://neon-knuckle-arcade.spiritofsuccess.chatgpt.site/assets/financial-alt76.webp",
+      "mse": 1.9842263697078806,
+      "ownerArtApproval": "pending"
+    }
+  },
+  "historicalTransforms": {
+    "assets/bank-interior-v2.webp": [
+      {
+        "kind": "grandfathered-live482-bank",
+        "sourceSHA256": "0001bb05403e1ab0b1267035cc7195d137336a6fe3e26dc6dd4b487c4edb8300",
+        "outSHA256": "b0bd9bfad0483e247c7a931afbbfc6a873a13e22164605b338e3d56803242973",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "outDimensions": [
+          1536,
+          1024
+        ],
+        "decodedRGBAHash": "eee1e371477a566ce06c2265a1f51a9d22ade4c26af0ce0a87bd0298580b87ab",
+        "recoveredFile": "../../../outputs/Repair484/live482-bank-interior-v2.webp",
+        "sourceCommit": "8c2109f77b520286eaf0a10bcf0edf53e26e88ba",
+        "liveVersion": 482,
+        "savedVersionId": "appgprj_6adb9b94a3788191809a764c3e7bbb37~appgver_95d712254b188191a125879b6d7b54ba",
+        "recoveredURL": "https://neon-knuckle-arcade.spiritofsuccess.chatgpt.site/assets/bank-interior-v2.webp",
+        "mse": 4.5624194675021705,
+        "ownerArtApproval": "pending"
+      }
+    ]
+  },
+  "entrySources": {
+    "index.html": "downtown360.html",
+    "downtown360.html": "downtown360.html"
+  },
+  "entryPreservation": {
+    "index.html": {
+      "recoveredFile": "../../../outputs/Repair484/live491-index.html",
+      "sha256": "e25a2902db42e649077e7c33d69eaef6960399ca42ae9989c74b1249e6fc989c",
+      "actualPublishedVersion": 491,
+      "publishedSourceCommit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+      "savedVersionId": "appgprj_6adb9b94a3788191809a764c3e7bbb37~appgver_cd66637c96c8819198f9f45c9591513d",
+      "gatewayScriptSHA256": "976ae9eda691c5358e3e8329aac57871f7b575da011afcd25abada789405ffea",
+      "gatewayScriptChars": 1114,
+      "gatewayRule": "Remove only exact captured Cloudflare challenge script; retain every authored control and module"
+    },
+    "downtown360.html": {
+      "recoveredFile": "../../../outputs/Repair484/live491-downtown360.html",
+      "sha256": "04f93be5f133542b07ddf871ee6407211c3568d55593a8c4a52b63ec6994e00c",
+      "actualPublishedVersion": 491,
+      "publishedSourceCommit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+      "savedVersionId": "appgprj_6adb9b94a3788191809a764c3e7bbb37~appgver_cd66637c96c8819198f9f45c9591513d",
+      "gatewayScriptSHA256": "e7c62ccc42f4ac6c9cef2a2be57b65c4ecb585366c17c52841183c638bc6a0e9",
+      "gatewayScriptChars": 1114,
+      "gatewayRule": "Remove only exact captured Cloudflare challenge script; retain every authored control and module"
+    }
+  },
+  "historicalNativeAssets": [
+    {
+      "priorPackageCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+      "supersededBySourceCommit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+      "paths": [
+        {
+          "path": "assets/agent363/run.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "78d305536b876443c23e23fec49a2961215c936c80e76a5d26c518a92bb7d9ab",
+          "outSHA256": "78d305536b876443c23e23fec49a2961215c936c80e76a5d26c518a92bb7d9ab",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/agent363/walk.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "3536a8879577927f1a75779750138794e34ee8898ea7377857dd5b9433fc5d32",
+          "outSHA256": "3536a8879577927f1a75779750138794e34ee8898ea7377857dd5b9433fc5d32",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-0.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "b5aae936ee64620d67f4ae975b26d9e5d235fae56aafbb831735b25ec044c82c",
+          "outSHA256": "b5aae936ee64620d67f4ae975b26d9e5d235fae56aafbb831735b25ec044c82c",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-1.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "39fa3d7eab1d0d6757244ab45b733188cdf9ec7ae0d2bd622cae19e9849ae7db",
+          "outSHA256": "39fa3d7eab1d0d6757244ab45b733188cdf9ec7ae0d2bd622cae19e9849ae7db",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-10.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "d4e2602f3386ac759027b03cfdb7ec10cd240a68647bfd49097a1232f32b0455",
+          "outSHA256": "d4e2602f3386ac759027b03cfdb7ec10cd240a68647bfd49097a1232f32b0455",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-11.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "783f2475f00f4108789737a512c3b5acccbf00ee7174fa02c084966c80a9bcd0",
+          "outSHA256": "783f2475f00f4108789737a512c3b5acccbf00ee7174fa02c084966c80a9bcd0",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-12.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "7761d86894b2ec0ed014f5bb9343069b14f1f655f49aab71d1f6c0c21345c81e",
+          "outSHA256": "7761d86894b2ec0ed014f5bb9343069b14f1f655f49aab71d1f6c0c21345c81e",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-2.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "d8ed24adba1c45616ebf4f4391afb511083c0db573ab314334e7c12aa9fe45c5",
+          "outSHA256": "d8ed24adba1c45616ebf4f4391afb511083c0db573ab314334e7c12aa9fe45c5",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-3.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "40cc490caa432682b58e990e138a9977f508d402c13cba9577ee257ff8630532",
+          "outSHA256": "40cc490caa432682b58e990e138a9977f508d402c13cba9577ee257ff8630532",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-4.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "a2b263cf66f70d3d4b732d71d2a057cbb88560e128abe4c7709288b3ca2dd97a",
+          "outSHA256": "a2b263cf66f70d3d4b732d71d2a057cbb88560e128abe4c7709288b3ca2dd97a",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-5.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "cfaf1bdf5b1d0365c2ba01ce511aafa98c68c2d199156c9eeffa93489b8b1c9f",
+          "outSHA256": "cfaf1bdf5b1d0365c2ba01ce511aafa98c68c2d199156c9eeffa93489b8b1c9f",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-6.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "cfd9bf13a75ae4b3003d73b20aec99f55c6d54d80e17815188e97a2c86faee2d",
+          "outSHA256": "cfd9bf13a75ae4b3003d73b20aec99f55c6d54d80e17815188e97a2c86faee2d",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-7.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "929d7b8a14a1c1c4a142f78fa0ec277de1b34e166470e269c5b4c22c1fb9ba38",
+          "outSHA256": "929d7b8a14a1c1c4a142f78fa0ec277de1b34e166470e269c5b4c22c1fb9ba38",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-8.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "a2517dc444312c4fa619b52e7ec8cefc712e5d6b071d6b31d41bd3aa25e3c648",
+          "outSHA256": "a2517dc444312c4fa619b52e7ec8cefc712e5d6b071d6b31d41bd3aa25e3c648",
+          "retainedInGit": true
+        },
+        {
+          "path": "assets/nightshade360/poses-9.webp",
+          "sourceCommit": "c776e8c27c1d7b4fef25ccc27dcc0aca9b42382e",
+          "sourceSHA256": "e0e0752363a5af48a6e4848ab5c2ae1e1c839a9624b602f1527ae59dd90aabc2",
+          "outSHA256": "e0e0752363a5af48a6e4848ab5c2ae1e1c839a9624b602f1527ae59dd90aabc2",
+          "retainedInGit": true
+        }
+      ]
+    }
+  ],
+  "nativeAssetRefresh": {
+    "sourceCommit": "01f3c68b7cbb08ba491f6925db60a5a7bf49aec7",
+    "paths": {
+      "assets/agent363/run.webp": {
+        "sourceSHA256": "4d445481e27e2c27c668f403244f6a8e62e28dd544168787edd18b0982f03764",
+        "bytes": 229654
+      },
+      "assets/agent363/walk.webp": {
+        "sourceSHA256": "0f399cc212a146ce436df3dd24dd9889ce87adf43af793346a489e50b3b4892d",
+        "bytes": 222942
+      },
+      "assets/nightshade360/poses-0.webp": {
+        "sourceSHA256": "4b44d73d6acb17b5682d0f6610abf203a21ec4f9dfebad3f4a3b1dd38822b81c",
+        "bytes": 251096
+      },
+      "assets/nightshade360/poses-1.webp": {
+        "sourceSHA256": "f380f806fd92f9c615570558bdec452aa8de38d42b2e43387d803a6e371f6a9c",
+        "bytes": 286048
+      },
+      "assets/nightshade360/poses-10.webp": {
+        "sourceSHA256": "975c5aa48c6b644517b637c57f4eac70010f381fb41c26c89c301f5ccb3da035",
+        "bytes": 280770
+      },
+      "assets/nightshade360/poses-11.webp": {
+        "sourceSHA256": "af5fed986856b84b563f5c453bb344bf915d0fc3d152ee6d42667f4f6a53ab1e",
+        "bytes": 290470
+      },
+      "assets/nightshade360/poses-12.webp": {
+        "sourceSHA256": "c5135c12b0d486e52a493a39fd674386972bdb2a0ef5c64b67ff88eab835392a",
+        "bytes": 115346
+      },
+      "assets/nightshade360/poses-2.webp": {
+        "sourceSHA256": "8cca783ead4e0b31bc8ed675e19110b0ead05af99f7571e637c3d0d13eb9277a",
+        "bytes": 305100
+      },
+      "assets/nightshade360/poses-3.webp": {
+        "sourceSHA256": "16967d591d0ec417bdb4f0ca9b3ccb00486a150bc8f1645819abca5eed073c2b",
+        "bytes": 299876
+      },
+      "assets/nightshade360/poses-4.webp": {
+        "sourceSHA256": "2cad0725b291efba0187af8fe1b737a6a3c219b0f929acb5786214d767a739d6",
+        "bytes": 233348
+      },
+      "assets/nightshade360/poses-5.webp": {
+        "sourceSHA256": "2236bb1d84d64babaabbd722e489393773e80c0633f709027742990e29c28ab4",
+        "bytes": 275944
+      },
+      "assets/nightshade360/poses-6.webp": {
+        "sourceSHA256": "be6265958c9167188b790888f50f332e6003895ceccb9a45610b787d217e10d5",
+        "bytes": 322390
+      },
+      "assets/nightshade360/poses-7.webp": {
+        "sourceSHA256": "66334d16f7689c53931e593c698349f34c7c95df410b39735ac116afb1a3dacf",
+        "bytes": 260190
+      },
+      "assets/nightshade360/poses-8.webp": {
+        "sourceSHA256": "3f3df2b2dd01a205a5cac40b859f453ee851c334d04e7902b4bd78df1a62b81a",
+        "bytes": 275132
+      },
+      "assets/nightshade360/poses-9.webp": {
+        "sourceSHA256": "7f6a37d4d672c433bcdcf5fdd53d2e0ddfc1d337a4d7bb2b718cdaef4ff053b9",
+        "bytes": 260420
+      },
+      "assets/downtown351/kitchen.webp": {
+        "sourceSHA256": "b2a84ce21ca278e1b7d4084f843e3621e2e6242d5574bac075a3c7be79445867",
+        "bytes": 481682
+      },
+      "assets/flint493/getup.webp": {
+        "sourceSHA256": "b8add5c5356bd479bfc10ff7a74518640caca9ac6d811f3b3da17c738574e963",
+        "bytes": 326152
+      },
+      "assets/nightshade493/idle-hd.webp": {
+        "sourceSHA256": "f716ff204c2f336ee6717a03ccff0d1ff85f9668241665a71a552dbc96bc75d2",
+        "bytes": 199672
+      },
+      "assets/broxton-costumes/arena-pin.webp": {
+        "sourceSHA256": "7b13ea8051633d896e52fc192cf5b92760aad28d75f5fde357c2d25f94395c84",
+        "bytes": 9148
+      },
+      "assets/broxton-costumes/call.webp": {
+        "sourceSHA256": "9b8fbd70333cae2534bb208fda0d35b4dc5688728dd9b65ae4764acda12bafb6",
+        "bytes": 228454
+      },
+      "assets/broxton-costumes/idle.webp": {
+        "sourceSHA256": "16f9adb45a73d41b17953cd7d54cfa9186ea26092a2dcdda0a909677dac11570",
+        "bytes": 75460
+      },
+      "assets/broxton-costumes/pool.webp": {
+        "sourceSHA256": "50646b774f00f248f4843404f21f0ef87b374f65b8095c8901ee0b850d2f6049",
+        "bytes": 92266
+      },
+      "assets/broxton-costumes/poses-0.webp": {
+        "sourceSHA256": "859345a8adcbc3bdd2e87a8c4e8d95ee33e0d3ebc0eeadb2ec0cdf8c1b669bbf",
+        "bytes": 250146
+      },
+      "assets/broxton-costumes/poses-1.webp": {
+        "sourceSHA256": "625783c2374049e78f1b48f07ad14aed2fc1cccbe9366a97f8f90240bcdb8049",
+        "bytes": 265314
+      },
+      "assets/broxton-costumes/poses-2.webp": {
+        "sourceSHA256": "a43e1e20a07a7c9fffc3538fb14a492b5f599f73ecc7e4b911ca6dc50926c6c7",
+        "bytes": 259520
+      },
+      "assets/broxton-costumes/poses-3.webp": {
+        "sourceSHA256": "1e8061502b0b3aa6e92be24f34dedac42931d4d1d303d9df9f479cf1a8f71ba7",
+        "bytes": 262064
+      },
+      "assets/broxton-costumes/poses-4.webp": {
+        "sourceSHA256": "7c65c9cfc51053eef7cbb80788d41d72c18caadc0c93c09184933b7d51a06e85",
+        "bytes": 243380
+      },
+      "assets/broxton-costumes/poses-5.webp": {
+        "sourceSHA256": "0258ac6157804e80d79e794ffe178f6ad0980b7a2cda4c3f49d70a7ded7b4920",
+        "bytes": 154480
+      },
+      "assets/broxton-costumes/run.webp": {
+        "sourceSHA256": "5e5e90414cd24d9002bdc7028e572835fdec8d9e4655de3e464e7a2b17e43ed5",
+        "bytes": 205832
+      },
+      "assets/broxton-costumes/shirt-fix.webp": {
+        "sourceSHA256": "00616125335f790c33f8ca033fea41eebca93d28259f493fab0176ba20ec8b0d",
+        "bytes": 20216
+      },
+      "assets/broxton-costumes/walk.webp": {
+        "sourceSHA256": "7ee4de6864589f793d648ea2b9a3dc5e976cad444e1908727702f5e5840bc8cf",
+        "bytes": 199902
+      },
+      "assets/broxton359/pool.webp": {
+        "sourceSHA256": "e736ae2a462f01f89db7612b94eac12774e07e963cd6e34d1aaa8fda18d96564",
+        "bytes": 102126
+      },
+      "assets/broxton359/poses-0.webp": {
+        "sourceSHA256": "3449d140dbe1f77cd527d892ce134459039f730b9d1082d1390022c4eea2a828",
+        "bytes": 252012
+      },
+      "assets/broxton359/poses-1.webp": {
+        "sourceSHA256": "6d9915d61a921de88823226bb12ace7a66fb866c72cd6a040d6ce74261b3aad7",
+        "bytes": 258638
+      },
+      "assets/broxton359/poses-2.webp": {
+        "sourceSHA256": "ce97e58a063cfe1b74445dac16a345e3b8226fab301027b736b2ecd071f39353",
+        "bytes": 259176
+      },
+      "assets/broxton359/poses-3.webp": {
+        "sourceSHA256": "d72e734b0734c6a30485da05803c0ca0b0db9381960ff6895ea16b305651574b",
+        "bytes": 264630
+      },
+      "assets/broxton359/poses-4.webp": {
+        "sourceSHA256": "5afc097ce7e4972535c07d1b6604ac467e6b894e844ca6c9931882caa9fbb177",
+        "bytes": 240588
+      },
+      "assets/broxton359/poses-5.webp": {
+        "sourceSHA256": "b41e1b217d1c29a14e398a0e8026e04cdc3173b07ce7b3f48a277b8bc9db44e4",
+        "bytes": 173774
+      },
+      "assets/broxton359/shirt-fix.webp": {
+        "sourceSHA256": "c3293cb9921ea66b48bc90cc4228f968e85400c3b46bcc4e59473d3d60ac521e",
+        "bytes": 21172
+      },
+      "assets/broxton366/call.webp": {
+        "sourceSHA256": "58ca334da95ea65c9cfb2b30e185206f60b310dacec0df8bb9bad3a577631518",
+        "bytes": 272048
+      },
+      "assets/broxton369/idle.webp": {
+        "sourceSHA256": "5397ec09bcca931f38ea418dad71f3bd4ee4e78ad8eb14ddf23e978f717a7999",
+        "bytes": 104904
+      },
+      "assets/broxton369/run.webp": {
+        "sourceSHA256": "e0119a0144257dbfebc3471f9fdc7f5e22bfd2d3fd2775715ad94c0486f03575",
+        "bytes": 289354
+      },
+      "assets/broxton369/walk.webp": {
+        "sourceSHA256": "2e0b2ec59a0fb188920f0ce6ed9a6b089ef58fc59ef443a0076752408bea73d0",
+        "bytes": 279672
+      }
+    },
+    "note": "User-authorized replacement artwork; candidate visual acceptance remains pending. Existing unrelated encodings stay frozen."
+  },
+  "historicalEntryPreservation": [
+    {
+      "publishedVersion": 485,
+      "entries": {
+        "index.html": {
+          "recoveredFile": "../../../outputs/Repair484/live483-index.html",
+          "sha256": "3b64c2fe225e38c5d84fc0f5fa460ad03230f7e0ff1c7464d1803384078d92a0",
+          "actualPublishedVersion": 485,
+          "publishedSourceCommit": "15ab04f6334fa6471f015855c6c7d41d18bad068",
+          "currentSourceCommit": "242b5bc96b499d0e7339329f1272fbba2066838a",
+          "captureFileLabel": "Originally requested as483; HTTP reflects subsequently published485 Nightshade work",
+          "gatewayScriptSHA256": "34088bdde0921876f53d2a42e2547b9381740089dd09fa50637279e889c40049",
+          "gatewayScriptChars": 1114,
+          "gatewayRule": "Remove only exact captured Cloudflare challenge script; retain every authored control and module"
+        },
+        "downtown360.html": {
+          "recoveredFile": "../../../outputs/Repair484/live483-downtown360.html",
+          "sha256": "5f827d557a83c010edf7bb41750be391140011a07c2dacac3b8dcf954e4bcf59",
+          "actualPublishedVersion": 485,
+          "publishedSourceCommit": "15ab04f6334fa6471f015855c6c7d41d18bad068",
+          "currentSourceCommit": "242b5bc96b499d0e7339329f1272fbba2066838a",
+          "captureFileLabel": "Originally requested as483; HTTP reflects subsequently published485 Nightshade work",
+          "gatewayScriptSHA256": "092f47d518964282c525a0c6fb76c6a66ce50e551da861d7c420158c531cf8c7",
+          "gatewayScriptChars": 1114,
+          "gatewayRule": "Remove only exact captured Cloudflare challenge script; retain every authored control and module"
+        }
+      }
+    }
+  ],
+  "publishedVersion": 491,
+  "authorizedEntryRepair": {
+    "baseCommit": "8f919ce7236a9595940048b6ed7fc1ba451a623a",
+    "scope": "User-authorized shared defense and Nightshade counters; all495costumes retained, no artwork changed."
+  },
+  "repairCandidate": "defense496",
+  "allowedRootDirectories": [
+    "assets"
+  ],
+  "priorContractSHA256": "96da7c88ceea79789a1a255e1ea446e96284ba95c5e8373b01a6343e942ad763"
+}

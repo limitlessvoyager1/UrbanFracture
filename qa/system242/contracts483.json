@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "baseCommit": "f646cc58058728f497b650b21e232a3378c23449",
+  "previousContractsSha256": "03de66fc7883cf8ddebc75c40b7a21bfda98aeaf4602083d17d9471f1d9a6ad7",
+  "commands": {
+    "worker-regular233": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/worker-suite.cjs",
+      "workers233-regular.cjs"
+    ],
+    "worker-heavy233": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/worker-suite.cjs",
+      "workers233-heavy.cjs"
+    ],
+    "worker-grabs233": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/worker-suite.cjs",
+      "workers233-grabs.cjs"
+    ],
+    "worker-integration233": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/worker-suite.cjs",
+      "workers233-integration.cjs"
+    ],
+    "worker-reaction246": [
+      "python",
+      "tools/qa483/worker-reaction.py"
+    ],
+    "qa460-door": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/bridge.cjs",
+      "qa460-door"
+    ],
+    "repair461-gates": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/bridge.cjs",
+      "repair461-gates"
+    ],
+    "audit472-preservation": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/bridge.cjs",
+      "audit472-preservation"
+    ],
+    "repair476-preservation": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/bridge.cjs",
+      "repair476-preservation"
+    ],
+    "repair477-preservation": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/bridge.cjs",
+      "repair477-preservation"
+    ],
+    "repair478-floor": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/bridge.cjs",
+      "repair478-floor"
+    ],
+    "repair478-preservation": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/bridge.cjs",
+      "repair478-preservation"
+    ],
+    "repair479-preservation": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tools/qa481/bridge.cjs",
+      "repair479-preservation"
+    ],
+    "qa481-production": [
+      "node",
+      "tools/qa483/current.cjs",
+      "tests/qa481-production.cjs"
+    ],
+    "qa481-contracts": [
+      "node",
+      "tools/qa483/contracts.cjs"
+    ],
+    "lab-scientists166": [
+      "node",
+      "tools/qa483/scientists.cjs"
+    ],
+    "qa460-contracts": [
+      "node",
+      "tools/qa483/contracts.cjs"
+    ]
+  },
+  "history": [
+    {
+      "id": "lab-scientists166",
+      "status": "failed",
+      "commit": "f646cc58058728f497b650b21e232a3378c23449",
+      "runId": "20261122T043728885Z-364c7693",
+      "log": "qa/system242/frozen483/lab-scientists166.log",
+      "sha256": "afc6bc97a3c53ed5a3ac4154ff7713272533c324025d740e896fc0260f2b9e3b"
+    },
+    {
+      "id": "fighter-render-prerequisites",
+      "status": "failed",
+      "commit": "f646cc58058728f497b650b21e232a3378c23449",
+      "runId": "20261122T043728885Z-364c7693",
+      "log": "qa/system242/frozen483/fighter-render-prerequisites.log",
+      "sha256": "9ad8d3cc7fb29ff5ccdd12482e44737446a46a5c6462919f8f22cf51d5c95daf"
+    },
+    {
+      "id": "qa481-production",
+      "status": "failed",
+      "commit": "f646cc58058728f497b650b21e232a3378c23449",
+      "runId": "20261122T043728885Z-364c7693",
+      "log": "qa/system242/frozen483/qa481-production.log",
+      "sha256": "c584b1e27c034b96f886b8f44ce20b73b209abad0d223965960dcea794c4667d"
+    },
+    {
+      "id": "qa460-contracts",
+      "status": "failed",
+      "commit": "d9011cd87ce98fc0d768cbfcc993392d84f19abe",
+      "runId": "20261122T155740320Z-b92c2555",
+      "log": "qa/system242/frozen483/qa460-contracts-current.log",
+      "sha256": "55b9ea33d850b87bc5bc90b55c3935cd90f9b3d1aeb4e39151351d423d2fbc20"
+    }
+  ],
+  "scientistsOriginal": "tools/repair456/scientists.cjs",
+  "scientistsSha256": "6ebe986fc70032e660d74d6ea7c662160b91bd16828398c66e486f116bb336b9",
+  "gameCertified": false,
+  "ownerEvidence": "pending",
+  "priorContractTestSha256": "d9730f99a1f3085cecdbc0be32b1aeebff9a9850e40da8185f7d726b0b2f19f4",
+  "implementation": {
+    "tools/qa483/contracts.cjs": "8f3f4e9e40c93f70af129c57ba0756b4ecd26a6fd43a5113dd5bb7c5c8a82fcc",
+    "tools/qa483/current.cjs": "b86b6d0e58b69680b5a3b91db4a8210df0cfa9c36d9c3e522a7fa8a19a9e5d49",
+    "tools/qa483/preload.cjs": "d7f4f1ab3396bbc1b56006f824993436b9a30cc3bbe1be83bcc989601e12979c",
+    "tools/qa483/preserved.cjs": "ec2a11c263f2738e5752a568a4e28ef0bf2f02b5659c55813c9f3e3d2054f979",
+    "tools/qa483/production.json": "5504d3d347ebe2e2974ec281dea536f22b62ee8f081fb9d83f4579cf70dc1a16",
+    "tools/qa483/scientists.cjs": "bc6b6b5a446967a72db93e8747dfd82137e0779937a54890cf9f6b9fbc0bc19c",
+    "tools/qa483/verify-origin.cjs": "1c8ec15632c24e520fccd1267c3ff3207c0ef75832485fb44903e64b6dcfc229",
+    "tools/qa483/worker-reaction.py": "12fc1abe6eea8608587fae80b5a9b282e09bef9967dfa0b86320cce95f3c92d8"
+  },
+  "priorPolicyContractTestSha256": "6dba7f8b8649cd8a0405f9d7d1e4a7c656428cd64b9e65914ccec7f46b5f8a34",
+  "previousPolicyContractsSha256": "42c7446646aca887a56b57f2076837f8c0d028a0960d879b1c6071633491fbd8"
+}

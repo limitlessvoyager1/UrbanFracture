@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "id": "district443",
+  "description": "Repair sixteen authored scenery joins, Government/Casino exterior glazing and dojo frame exclusions; restore decoded Reina atlas dependencies through exact HUD face-crop packaging. Existing source art/combat/controller/Hype/timing unchanged. Uncertified live candidate; prior failures visible.",
+  "files": [
+    "dist/casino-art-view.js",
+    "dist/chinatown-art-view.js",
+    "dist/downtown360.html",
+    "dist/environment-view156.js",
+    "dist/game360.js",
+    "dist/government-art-view.js",
+    "dist/stage-panels.js",
+    "dist/style.css",
+    "qa/system242/features.json",
+    "qa/system242/suites.json",
+    "dist/assets/district-joins443/casino-0-1.webp",
+    "dist/assets/district-joins443/casino-0-2.webp",
+    "dist/assets/district-joins443/casino-0-3.webp",
+    "dist/assets/district-joins443/casino-1-1.webp",
+    "dist/assets/district-joins443/casino-1-2.webp",
+    "dist/assets/district-joins443/casino-2-1.webp",
+    "dist/assets/district-joins443/chinatown-0-1.webp",
+    "dist/assets/district-joins443/chinatown-1-1.webp",
+    "dist/assets/district-joins443/chinatown-1-2.webp",
+    "dist/assets/district-joins443/chinatown-2-1.webp",
+    "dist/assets/district-joins443/government-0-1.webp",
+    "dist/assets/district-joins443/government-0-2.webp",
+    "dist/assets/district-joins443/government-1-1.webp",
+    "dist/assets/district-joins443/government-2-1.webp",
+    "dist/assets/district-joins443/government-5-1.webp",
+    "dist/assets/district-joins443/government-6-1.webp",
+    "dist/assets/portraits443/boss.webp",
+    "dist/assets/portraits443/enforcer.webp",
+    "dist/assets/portraits443/thug.webp",
+    "source-art/district443/before/casino-art-view.js",
+    "source-art/district443/before/chinatown-art-view.js",
+    "source-art/district443/before/downtown360.html",
+    "source-art/district443/before/environment-view156.js",
+    "source-art/district443/before/game360.js",
+    "source-art/district443/before/government-art-view.js",
+    "source-art/district443/before/manifest.json",
+    "source-art/district443/before/stage-panels.js",
+    "source-art/district443/before/style.css",
+    "source-art/district443/masters/casino-0-1.png",
+    "source-art/district443/masters/casino-0-2.png",
+    "source-art/district443/masters/casino-0-3.png",
+    "source-art/district443/masters/casino-1-1.png",
+    "source-art/district443/masters/casino-1-2.png",
+    "source-art/district443/masters/casino-2-1.png",
+    "source-art/district443/masters/chinatown-0-1.png",
+    "source-art/district443/masters/chinatown-1-1.png",
+    "source-art/district443/masters/chinatown-1-2.png",
+    "source-art/district443/masters/chinatown-2-1.png",
+    "source-art/district443/masters/government-0-1.png",
+    "source-art/district443/masters/government-0-2.png",
+    "source-art/district443/masters/government-1-1.png",
+    "source-art/district443/masters/government-2-1.png",
+    "source-art/district443/masters/government-5-1.png",
+    "source-art/district443/masters/government-6-1.png",
+    "source-art/district443/portrait-crops.json",
+    "source-art/district443/provenance.json",
+    "source-art/district443/targets/casino-0-1.jpg",
+    "source-art/district443/targets/casino-0-2.jpg",
+    "source-art/district443/targets/casino-0-3.jpg",
+    "source-art/district443/targets/casino-1-1.jpg",
+    "source-art/district443/targets/casino-1-2.jpg",
+    "source-art/district443/targets/casino-2-1.jpg",
+    "source-art/district443/targets/chinatown-0-1.jpg",
+    "source-art/district443/targets/chinatown-1-1.jpg",
+    "source-art/district443/targets/chinatown-1-2.jpg",
+    "source-art/district443/targets/chinatown-2-1.jpg",
+    "source-art/district443/targets/government-0-1.jpg",
+    "source-art/district443/targets/government-0-2.jpg",
+    "source-art/district443/targets/government-1-1.jpg",
+    "source-art/district443/targets/government-2-1.jpg",
+    "source-art/district443/targets/government-5-1.jpg",
+    "source-art/district443/targets/government-6-1.jpg",
+    "tests/district443.cjs",
+    "tests/package443.cjs",
+    "tools/district443/build.py",
+    "tools/district443/fixture.cjs",
+    "tools/district443/import.py",
+    "tools/district443/verify.py",
+    "qa/system242/changes/district443.json",
+    "qa/system242/district443-assets.json"
+  ],
+  "features": [
+    "campaign-world",
+    "shared-fighter-rendering",
+    "runtime-ui-diagnostics",
+    "qa242"
+  ],
+  "entities": {
+    "characters": [
+      "all-fighters"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "campaign-world",
+      "shared-fighter-rendering",
+      "runtime-ui-diagnostics",
+      "qa242",
+      "fighter-rendering",
+      "asset-loading"
+    ],
+    "levels": [
+      "government-sector",
+      "government-front",
+      "government-cells",
+      "government-approach",
+      "government-dirk",
+      "government-tunnels",
+      "government-building",
+      "government-office",
+      "chinatown-gate",
+      "chinatown-market",
+      "chinatown-approach",
+      "chinatown-dojo",
+      "casino-floor",
+      "casino-penthouse",
+      "casino-pool",
+      "all-rendered-scenes"
+    ]
+  },
+  "newContent": [
+    {
+      "id": "district443-government-0-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-government-0-1"
+      ]
+    },
+    {
+      "id": "district443-government-0-2",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-government-0-2"
+      ]
+    },
+    {
+      "id": "district443-government-1-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-government-1-1"
+      ]
+    },
+    {
+      "id": "district443-government-2-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-government-2-1"
+      ]
+    },
+    {
+      "id": "district443-government-5-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-government-5-1"
+      ]
+    },
+    {
+      "id": "district443-government-6-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-government-6-1"
+      ]
+    },
+    {
+      "id": "district443-chinatown-0-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-chinatown-0-1"
+      ]
+    },
+    {
+      "id": "district443-chinatown-1-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-chinatown-1-1"
+      ]
+    },
+    {
+      "id": "district443-chinatown-1-2",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-chinatown-1-2"
+      ]
+    },
+    {
+      "id": "district443-chinatown-2-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-chinatown-2-1"
+      ]
+    },
+    {
+      "id": "district443-casino-0-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-casino-0-1"
+      ]
+    },
+    {
+      "id": "district443-casino-0-2",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-casino-0-2"
+      ]
+    },
+    {
+      "id": "district443-casino-0-3",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-casino-0-3"
+      ]
+    },
+    {
+      "id": "district443-casino-1-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-casino-1-1"
+      ]
+    },
+    {
+      "id": "district443-casino-1-2",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-casino-1-2"
+      ]
+    },
+    {
+      "id": "district443-casino-2-1",
+      "type": "asset",
+      "spec": "source-art/district443/provenance.json",
+      "suites": [
+        "district443-render-state"
+      ],
+      "visualScenarios": [
+        "district443-casino-2-1"
+      ]
+    },
+    {
+      "id": "portrait443-thug",
+      "type": "asset",
+      "spec": "source-art/district443/portrait-crops.json",
+      "suites": [
+        "district443-package-dependencies"
+      ],
+      "visualScenarios": [
+        "portrait443-thug"
+      ]
+    },
+    {
+      "id": "portrait443-enforcer",
+      "type": "asset",
+      "spec": "source-art/district443/portrait-crops.json",
+      "suites": [
+        "district443-package-dependencies"
+      ],
+      "visualScenarios": [
+        "portrait443-enforcer"
+      ]
+    },
+    {
+      "id": "portrait443-boss",
+      "type": "asset",
+      "spec": "source-art/district443/portrait-crops.json",
+      "suites": [
+        "district443-package-dependencies"
+      ],
+      "visualScenarios": [
+        "portrait443-boss"
+      ]
+    }
+  ],
+  "risks": {
+    "visual": true,
+    "performance": true,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "BOOT-442-001",
+    "GOV-STATE-442-001",
+    "CAS-STATE-442-001",
+    "GOV-VIS-442-001",
+    "CHI-VIS-442-001",
+    "CAS-VIS-442-001",
+    "CHI-GLASS-442-001"
+  ]
+}

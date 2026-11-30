@@ -1,0 +1,5 @@
+# Forest primary and Marcus paired-edge repair 558
+
+Register a separate six-pose primary owner from the new transparent Forest source. Keep rigid blade length, fixed anatomical scale/boot anchors, native range/damage/timing and unchanged five-unit contact margin. Do not register or rewrite the frozen disabled518 draft. Verify actual raster metal at endpoints, native three-hit combo at30/60/120Hz both facings and render-state/RNG preservation.
+
+Cache cleanup of exterior red/yellow contamination and detached extraction speckles in Marcus543 paired textures, preserving interior body RGBA, source dimensions and native choreography. Do not claim Niko's ankle/release speckles or all artistic findings are repaired. Run all15 current render proof modules and preserve all previous artwork bytes. Retain initial failed fixture runs and the original six substantive/history/artistic holds. Current proof is not owner, hardware, performance or full-game certification. Never merge the GitHub stack.

@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/446
+ok 1 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/446
+  ---
+  duration_ms: 80.179
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/470
+ok 2 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/470
+  ---
+  duration_ms: 27.522
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/504
+ok 3 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/-1/504
+  ---
+  duration_ms: 22.8465
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/446
+ok 4 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/446
+  ---
+  duration_ms: 29.1806
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/470
+ok 5 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/470
+  ---
+  duration_ms: 35.6727
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/504
+ok 6 - 595 grounded silhouette clears without hero displacement or an accelerated step 30/1/504
+  ---
+  duration_ms: 26.7486
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/446
+ok 7 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/446
+  ---
+  duration_ms: 43.4719
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/470
+ok 8 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/470
+  ---
+  duration_ms: 34.8369
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/504
+ok 9 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/-1/504
+  ---
+  duration_ms: 33.498
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/446
+ok 10 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/446
+  ---
+  duration_ms: 31.3444
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/470
+ok 11 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/470
+  ---
+  duration_ms: 30.8351
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/504
+ok 12 - 595 grounded silhouette clears without hero displacement or an accelerated step 60/1/504
+  ---
+  duration_ms: 33.7673
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/446
+ok 13 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/446
+  ---
+  duration_ms: 77.9187
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/470
+ok 14 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/470
+  ---
+  duration_ms: 64.4254
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/504
+ok 15 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/-1/504
+  ---
+  duration_ms: 66.4327
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/446
+ok 16 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/446
+  ---
+  duration_ms: 65.7696
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/470
+ok 17 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/470
+  ---
+  duration_ms: 64.2278
+  type: 'test'
+  ...
+# Subtest: 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/504
+ok 18 - 595 grounded silhouette clears without hero displacement or an accelerated step 120/1/504
+  ---
+  duration_ms: 69.7454
+  type: 'test'
+  ...
+# Subtest: 595 separation respects walls rather than crossing them to clear the body
+ok 19 - 595 separation respects walls rather than crossing them to clear the body
+  ---
+  duration_ms: 33.8538
+  type: 'test'
+  ...
+# Subtest: 595 committed attacks, recovery and owned grapples cannot be repositioned
+ok 20 - 595 committed attacks, recovery and owned grapples cannot be repositioned
+  ---
+  duration_ms: 15.0767
+  type: 'test'
+  ...
+# Subtest: 595 downed-only eligibility excludes flights, synchronized grapples, death and other heroes
+ok 21 - 595 downed-only eligibility excludes flights, synchronized grapples, death and other heroes
+  ---
+  duration_ms: 9.0479
+  type: 'test'
+  ...
+# Subtest: 595 actual natural Bruno knockdown clears before get-up without changing damage or down duration
+ok 22 - 595 actual natural Bruno knockdown clears before get-up without changing damage or down duration
+  ---
+  duration_ms: 5.1118
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1321.7655

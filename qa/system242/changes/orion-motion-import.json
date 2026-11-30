@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "orion-motion-import",
+  "description": "ORION-003: source-bound explicit motion crops and fixed get-up sequence scales; all runtime JavaScript and native combat clocks unchanged. Scoped visual repair, not certification.",
+  "files": [
+    "ORION384-MOTION-REPAIR.md",
+    "dist/assets/orion384/motion.webp",
+    "qa/system242/suites.json",
+    "qa/system242/changes/orion-motion-import.json",
+    "reports384/import.json",
+    "reports384/motion-atlas.png",
+    "reports384/package.json",
+    "reports384/package-verification.json",
+    "source-art/orion384/motion-layout.json",
+    "tests/orion384-import.py",
+    "tools/orion384/motion_import.py",
+    "tools/orion384/pack.py"
+  ],
+  "features": [
+    "qa242",
+    "shared-fighter-rendering"
+  ],
+  "entities": {
+    "characters": [
+      "orion"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "qa242",
+      "fighter-rendering",
+      "asset-loading"
+    ],
+    "levels": [
+      "all-rendered-scenes"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "performance": false,
+    "visual": true,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "ORION-003"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "gameBuild": 590,
+  "rows": [
+    {
+      "kind": "legacy279-root44-to62",
+      "type": "thug",
+      "dir": -1,
+      "from": 508.6660431344,
+      "to": 508.6660431344,
+      "delta": 0,
+      "action": "throw",
+      "expectedByFrozenTest": 0
+    },
+    {
+      "kind": "legacy279-root44-to62",
+      "type": "enforcer",
+      "dir": -1,
+      "from": 599.5500171152,
+      "to": 603.84698437532,
+      "delta": 4.296967260119914,
+      "action": "reap",
+      "expectedByFrozenTest": 0
+    },
+    {
+      "kind": "legacy279-root44-to62",
+      "type": "biker",
+      "dir": -1,
+      "from": 498.1755236684,
+      "to": 498.1755236684,
+      "delta": 0,
+      "action": "throw",
+      "expectedByFrozenTest": 0
+    },
+    {
+      "kind": "legacy279-root44-to62",
+      "type": "flint",
+      "dir": -1,
+      "from": 498.1755236684,
+      "to": 498.1755236684,
+      "delta": 0,
+      "action": "throw",
+      "expectedByFrozenTest": 0
+    },
+    {
+      "kind": "legacy279-root44-to62",
+      "type": "thug",
+      "dir": 1,
+      "from": 691.3339568656,
+      "to": 691.3339568656,
+      "delta": 0,
+      "action": "throw",
+      "expectedByFrozenTest": 0
+    },
+    {
+      "kind": "legacy279-root44-to62",
+      "type": "enforcer",
+      "dir": 1,
+      "from": 600.4499828848,
+      "to": 596.15301562468,
+      "delta": -4.296967260119914,
+      "action": "reap",
+      "expectedByFrozenTest": 0
+    },
+    {
+      "kind": "legacy279-root44-to62",
+      "type": "biker",
+      "dir": 1,
+      "from": 701.8244763316001,
+      "to": 701.8244763316001,
+      "delta": 0,
+      "action": "throw",
+      "expectedByFrozenTest": 0
+    },
+    {
+      "kind": "legacy279-root44-to62",
+      "type": "flint",
+      "dir": 1,
+      "from": 701.8244763316001,
+      "to": 701.8244763316001,
+      "delta": 0,
+      "action": "throw",
+      "expectedByFrozenTest": 0
+    },
+    {
+      "kind": "legacy378-R2",
+      "accepted": true,
+      "instantAction": null,
+      "debug": {
+        "assignment": 4,
+        "rosterImplemented": true,
+        "support370": {
+          "assignment": 4,
+          "registeredRoles": [
+            "bruiser",
+            "gunner",
+            "hammer",
+            "enforcer",
+            "cutter"
+          ],
+          "lastRole": null,
+          "owner": null,
+          "actors": [],
+          "events": [
+            {
+              "type": "cleanup",
+              "at": 0,
+              "reason": "reset"
+            },
+            {
+              "type": "cleanup",
+              "at": 0,
+              "reason": "reset"
+            }
+          ]
+        },
+        "phase": null,
+        "frame": null,
+        "energy": 40,
+        "cooldown": 0,
+        "retry": 0,
+        "request": null,
+        "events": []
+      },
+      "currentContract": "Tap/hold gesture and contact eligibility precede call; frozen378 expects immediate backup365 action."
+    },
+    {
+      "kind": "spacing",
+      "currentSeparate": 48,
+      "overlapEscapeMultiplier": 3,
+      "frozenPerTickMaximum": 0.801,
+      "currentEscapePerTick": 2.4,
+      "scope": "Exact authored crowd303 overlap-escape branch; remaining dense overlap and motion require visual review."
+    },
+    {
+      "kind": "animation-phase",
+      "missingFamilies": [
+        "charge",
+        "chain-sweep",
+        "stance-rise",
+        "stance-sweep",
+        "stance-spin",
+        "stance-crescent",
+        "weapon-knife",
+        "throw-knife",
+        "weapon-pipe",
+        "throw-pipe",
+        "weapon-crowbar",
+        "throw-crowbar",
+        "weapon-plank",
+        "throw-plank",
+        "weapon-chain",
+        "throw-chain",
+        "weapon-baton",
+        "throw-baton"
+      ],
+      "scope": "Historical missing contact/recovery coverage remains; no empty phases accepted."
+    }
+  ],
+  "waivers": [],
+  "gameplayChanged": false
+}

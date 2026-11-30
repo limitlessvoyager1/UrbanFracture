@@ -1,0 +1,5 @@
+const fs=require('fs');exports.run=async function(r){const rows=[];
+ for(const name of ['proof','core-proof','forest-proof','niko-proof','contact-proof','ankle-proof','held-proof','dog-proof','wet-proof','sequence-proof','maul-proof']){try{await require('../repair552/'+name+'.cjs').run(r);rows.push({name,status:'pass'});}catch(e){rows.push({name,status:'failed',error:e.stack});console.error(name,e.stack);}}
+ for(const name of ['forest-body','rear-maul']){try{await require('../repair554/'+name+'.cjs').run(r);rows.push({name,status:'pass'});}catch(e){rows.push({name,status:'failed',error:e.stack});console.error(name,e.stack);}}
+ for(const [name,file]of [['marcus-kick','../repair557/marcus-proof.cjs'],['primary-contact','./primary-proof.cjs']]){try{await require(file).run(r);rows.push({name,status:'pass'});}catch(e){rows.push({name,status:'failed',error:e.stack});console.error(name,e.stack);}}
+ fs.writeFileSync('reports558/reconciled/result.json',JSON.stringify({rows,source:r.renderMetadata.published,fullCertification:false},null,2)+'\n');console.log(JSON.stringify(rows));process.exitCode=rows.some(q=>q.status==='failed')?1:0;};

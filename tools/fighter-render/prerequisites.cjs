@@ -14,7 +14,7 @@ function canvasCheck(resolve=()=>require.resolve('@napi-rs/canvas'),load=require
   return{status:'passed',expected,actual:metadata.version,file,node:process.version,platform:process.platform,arch:process.arch};
  }catch(error){return{status:['MODULE_NOT_FOUND','ERR_DLOPEN_FAILED'].includes(error.code)||/Cannot find native binding|Failed to load native binding/.test(error.message)?'unavailable':'failed',expected,file,reason:error.message};}
 }
-function indexScripts(){return[...fs.readFileSync(path.join(root,'dist/index.html'),'utf8').matchAll(/<script src="([^"?]+)\?v=/g)].map(m=>m[1]);}
+function indexScripts(){return[...fs.readFileSync(path.join(root,'dist/index.html'),'utf8').matchAll(/<script\s+src="([^"?]+)(?:\?[^\"]*)?"/g)].map(m=>m[1]);}
 function sourceFingerprint(){const hash=crypto.createHash('sha256');for(const file of ['dist/index.html',...indexScripts().map(f=>'dist/'+f),'tools/fighter-render/manifest.json','tools/fighter-render/package-lock.json','tools/fighter-render/load.cjs','tools/fighter-render/cases.cjs'])hash.update(file+'\0').update(fs.readFileSync(path.join(root,file)));return hash.digest('hex');}
 function selectScripts(scripts=indexScripts(),m=manifest){
  const start=scripts.indexOf(m.start),end=scripts.indexOf(m.end);

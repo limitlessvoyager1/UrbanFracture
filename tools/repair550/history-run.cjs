@@ -1,0 +1,5 @@
+'use strict';const fs=require('fs'),path=require('path'),Module=require('module'),cp=require('child_process'),A=require('assert/strict'),history=require('./history.cjs');
+const target=process.argv[2];A.equal(target,'tools/gunner518/source.test.cjs','Only frozen518 source comparison is adapted');
+const filename=path.resolve(target),source=fs.readFileSync(filename,'utf8'),mod=new Module(filename);mod.filename=filename;mod.paths=Module._nodeModulePaths(path.dirname(filename));const load=mod.require.bind(mod);
+mod.require=function(id){if(['child_process','node:child_process'].includes(id))return{...cp,execFileSync(command,args,options){if(command==='git'&&args[0]==='show'&&Object.hasOwn(history.manifest.requests,args[1])){const bytes=history.read(args[1]);return options?.encoding?bytes.toString(options.encoding):bytes;}return cp.execFileSync(command,args,options);}};return load(id);};
+console.log('Exact historical Git commit/tree/blob path proofs; original source assertions unchanged');mod._compile(source,filename);

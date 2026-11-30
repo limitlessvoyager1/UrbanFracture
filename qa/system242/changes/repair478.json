@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "id": "repair478",
+  "description": "Structural press joins without sign, rail-mounted lift sign, clear floor overlays; preserve native gameplay and artwork.",
+  "files": [
+    "dist/game.js",
+    "dist/game360.js",
+    "dist/industrial-view317.js",
+    "dist/industrial-plants428-view.js",
+    "qa/system242/suites.json",
+    "qa/system242/features.json",
+    "qa/system242/changes/repair478.json",
+    "reports478/REPORT.md",
+    "reports478/package.json",
+    "tests/repair478-floor.cjs",
+    "tests/repair478-preservation.cjs",
+    "tools/repair478/package.py",
+    "tools/repair478/register.cjs",
+    "tools/repair478/verify.py",
+    "dist/assets/workers/worker-heavy233.webp",
+    "dist/assets/workers/worker-regular233.webp",
+    "dist/worker-heavy233-data.js",
+    "dist/worker-regular233-data.js",
+    "dist/workers-view233.js",
+    "tools/repair478/components.cjs",
+    "tools/repair478/repack-workers.cjs",
+    "reports478/worker-import.json"
+  ],
+  "features": [
+    "qa242",
+    "shared-fighter-rendering",
+    "campaign-world"
+  ],
+  "entities": {
+    "characters": [
+      "all-fighters"
+    ],
+    "moves": [
+      "all-rendered-actions"
+    ],
+    "systems": [
+      "qa242",
+      "fighter-rendering",
+      "asset-loading",
+      "campaign-world"
+    ],
+    "levels": [
+      "all-rendered-scenes",
+      "route74-woods",
+      "route74-stop",
+      "route74-homes",
+      "slums-street",
+      "slums-store",
+      "slums-floor1",
+      "slums-floor2",
+      "slums-floor3",
+      "slums-floor4",
+      "slums-floor5",
+      "slums-roof",
+      "slums-store-departments",
+      "slums-store-receiving",
+      "slums-loading-street",
+      "slums-marian-merge",
+      "slums-arnell-way",
+      "slums-neighbor-roof",
+      "slums-descent5",
+      "slums-descent4",
+      "slums-descent3",
+      "slums-descent2",
+      "slums-descent1",
+      "slums-marian-street",
+      "slums-tavern",
+      "slums-arnell-street",
+      "slums-colt",
+      "prison-yard",
+      "prison-recreation",
+      "prison-mess",
+      "prison-hall",
+      "prison-infirmary",
+      "prison-commissary",
+      "prison-laundry",
+      "prison-checkpoint",
+      "prison-security",
+      "prison-armory",
+      "prison-block-c",
+      "prison-block-b",
+      "prison-block-a",
+      "prison-administration",
+      "prison-warden",
+      "subway-arrival",
+      "subway-maintenance",
+      "subway-departure",
+      "subway-car",
+      "subway-tunnel",
+      "cache-store-rivermere-open",
+      "cache-store-chinese",
+      "cache-store-game-shop"
+    ]
+  },
+  "newContent": [],
+  "risks": {
+    "visual": true,
+    "performance": false,
+    "majorIntegration": false,
+    "physicalController": false
+  },
+  "issues": [
+    "REPAIR478-STRUCTURE",
+    "REPAIR478-FLOOR-OCCLUSION"
+  ]
+}

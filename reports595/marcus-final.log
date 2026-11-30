@@ -1,0 +1,107 @@
+Current installed590 Native script order; all authored enemy assertions unchanged.
+TAP version 13
+# Subtest: measured AI favors the close combo and closes distance over dashing at mid range
+ok 1 - measured AI favors the close combo and closes distance over dashing at mid range
+  ---
+  duration_ms: 133.1773
+  type: 'test'
+  ...
+# Subtest: outside the shortened dash range Marcus approaches and cannot fall back to the old hook
+ok 2 - outside the shortened dash range Marcus approaches and cannot fall back to the old hook
+  ---
+  duration_ms: 0.8614
+  type: 'test'
+  ...
+# Subtest: Normal adds a short reengagement interval after a completed enemy attack
+ok 3 - Normal adds a short reengagement interval after a completed enemy attack
+  ---
+  duration_ms: 180.8803
+  type: 'test'
+  ...
+# Subtest: Marcus stays unarmed at low HP while Kevin can still use his knife
+ok 4 - Marcus stays unarmed at low HP while Kevin can still use his knife
+  ---
+  duration_ms: 3.8859
+  type: 'test'
+  ...
+# Subtest: the combo resolves three independent contacts and cancels on interruption
+ok 5 - the combo resolves three independent contacts and cancels on interruption
+  ---
+  duration_ms: 69.248
+  type: 'test'
+  ...
+# Subtest: the hook commits direction, obeys its cooldown and whiffs off lane
+ok 6 - the hook commits direction, obeys its cooldown and whiffs off lane
+  ---
+  duration_ms: 21.428
+  type: 'test'
+  ...
+# Subtest: hooks hit on-lane, then enter shorter recovery, and cannot hit through a wall
+ok 7 - hooks hit on-lane, then enter shorter recovery, and cannot hit through a wall
+  ---
+  duration_ms: 45.3915
+  type: 'test'
+  ...
+# Subtest: dash telegraph starts before travel and sidesteps entered 250–350 ms later avoid the hit
+ok 8 - dash telegraph starts before travel and sidesteps entered 250–350 ms later avoid the hit
+  ---
+  duration_ms: 84.1727
+  type: 'test'
+  ...
+# Subtest: Marcus rushes toward a downed hero, stops short and never starts a dash on the ground
+ok 9 - Marcus rushes toward a downed hero, stops short and never starts a dash on the ground
+  ---
+  duration_ms: 36.9547
+  type: 'test'
+  ...
+# Subtest: a true throw opens one vulnerable backstep opportunity and preserves technical grab locks
+ok 10 - a true throw opens one vulnerable backstep opportunity and preserves technical grab locks
+  ---
+  duration_ms: 70.5244
+  type: 'test'
+  ...
+# Subtest: backstep rolls vary by personality and do not replace protected enemy grab rules
+ok 11 - backstep rolls vary by personality and do not replace protected enemy grab rules
+  ---
+  duration_ms: 4.0484
+  type: 'test'
+  ...
+# Subtest: normal group play respects Director commitment limits
+ok 12 - normal group play respects Director commitment limits
+  ---
+  duration_ms: 1114.1515
+  type: 'test'
+  ...
+# Subtest: only a resolved whiff can trigger the extended stumble recovery
+ok 13 - only a resolved whiff can trigger the extended stumble recovery
+  ---
+  duration_ms: 43.1576
+  type: 'test'
+  ...
+# Subtest: the opener can land at the edge of the close-range decision band
+ok 14 - the opener can land at the edge of the close-range decision band
+  ---
+  duration_ms: 9.3084
+  type: 'test'
+  ...
+# Subtest: walking toward a throw-recovered Marcus can trigger a backstep in the normal tick
+ok 15 - walking toward a throw-recovered Marcus can trigger a backstep in the normal tick
+  ---
+  duration_ms: 44.4719
+  type: 'test'
+  ...
+# Subtest: the three combo contacts use distinct approved Marcus atlas poses
+ok 16 - the three combo contacts use distinct approved Marcus atlas poses
+  ---
+  duration_ms: 1.6248
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1876.7148

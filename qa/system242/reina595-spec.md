@@ -1,0 +1,5 @@
+# Primary Marcus approach to grounded Reina
+
+Correct594 regression: permitting a free primary to settle anywhere inside180 units prematurely stopped Marcus's authored wake-up approach. Require a nearby legal staging position before settling. Redirect only the free primary Marcus's already established Native displacement, inside210 units, toward a collision-free position beside the prone footprint (119 horizontal,29 depth). Never add movement budget, bypass scenery/other actors, change hero clocks/damage, or admit attacks during down/wake protection. If direct goals are blocked, preserve ordinary collision handling and separation. Existing Bruno152/28 clearance and alternate-costume repairs stay intact.
+
+Run all16 original Marcus assertions unchanged, fresh595 Native1872 action comparisons, previous ground/standing-wake regressions, both facings/frame rates/floor edges and protected states. Fresh renderer evidence must identify595, and frozen594 evidence must remain historical through an explicit exact archive. Keep the four legacy575 failures and any new failures visible. No merge, deployment, or full artistic/hardware/performance certification.

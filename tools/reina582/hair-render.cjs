@@ -1,0 +1,6 @@
+'use strict';const fs=require('fs'),M=require('../reina576/matrix.cjs');
+exports.run=async r=>{const q=M.setup(r,'thug',1,M.specs.find(x=>x.id==='combo')),cv=r.createCanvas(2400,1800),c=cv.getContext('2d'),fc=r.fighterContext(q.g,c),rows=[];let i=0;
+function capture(label){const col=i%8,row=Math.floor(i/8);c.save();c.translate(col*300+100-q.p.x+q.g.camera,row*300+270-q.p.y);fc.drawActor(q.p);if(q.p.hold||q.v.heldBy)fc.drawActor(q.v);r.sb.Reap575View.foreground(c,q.g);c.restore();c.fillStyle='white';c.font='14px sans-serif';c.fillText(label,col*300+4,row*300+18);rows.push({label,attack:q.p.attackVisual297,render382:q.p.render382,render381:q.p.render381});i++;}
+M.begin(q);for(let n=0;n<125;n++){q.g.tick(1/60,{attack:true});if(n%4===0&&i<32)capture('combo tick'+n+' move'+(q.p.act?.combo||''));}
+for(const rear of[false,true]){const p=M.setup(r,'thug',1,M.specs.find(x=>x.id=== (rear?'rear-forward':'front-strikes')));Object.assign(q,p);q.g.acquireGrab(q.v,rear);capture(rear?'rear hold':'front hold');}
+fs.writeFileSync('reports582/reina-hair-before.png',cv.toBuffer('image/png'));fs.writeFileSync('reports582/hair-selection.json',JSON.stringify(rows,null,2));console.log('HAIR582 '+rows.length);};

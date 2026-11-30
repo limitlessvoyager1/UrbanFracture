@@ -1,0 +1,5 @@
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),dir=__dirname;
+const proxy=fs.readFileSync(path.join(dir,'proxy.cjs'),'utf8'),view=fs.readFileSync(path.join(dir,'view.cjs'),'utf8');
+const source='/* Generated only from owned505 purefactory sources; no automatic install. */\n(function(root){\n\'use strict\';if(root.Gunner505Factory)return;\nconst Proxy505=(function(){\n'+proxy.replace(/module\.exports=\{resolve\};\s*$/,'return {resolve};')+'\n})();\n'+view.replaceAll("require('./proxy.cjs').resolve",'Proxy505.resolve').replace(/module\.exports=\{create\};\s*$/,'root.Gunner505Factory={create};')+'\n})(globalThis);\n';
+fs.writeFileSync(path.join(dir,'browser-factory.js'),source);fs.writeFileSync(path.join(dir,'browser-factory-sources.json'),JSON.stringify({proxySHA256:crypto.createHash('sha256').update(proxy).digest('hex'),viewSHA256:crypto.createHash('sha256').update(view).digest('hex'),bundleSHA256:crypto.createHash('sha256').update(source).digest('hex'),scope:'No renderer installation, Native namespace/flags/prototype changes or data approval. Root integrates reviewed source-only factory.'},null,2));

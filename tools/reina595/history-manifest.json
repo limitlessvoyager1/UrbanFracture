@@ -1,0 +1,10 @@
+{
+  "crowdSHA256": "4d04bf4294ba1b31da22008f9e45080ea2811019df903a9ffdbcbe5ec0805496",
+  "command": [
+    "node",
+    "--test",
+    "tests/reina594-ground.cjs",
+    "tests/reina594-evidence.cjs",
+    "tests/reina594-costume.cjs"
+  ]
+}
